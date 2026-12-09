@@ -5,6 +5,11 @@ ext {
     // ==================
 
     files = [
+            // 项目依赖仓库配置
+            build_repositories_gradle     : "file/gradle/build/build_repositories.gradle",
+            // JitPack 独占模块配置
+            jitpack_repository_gradle     : "file/gradle/build/repositories/jitpack_repository.gradle",
+
             // Android 项目构建配置
             build_app_gradle              : "file/gradle/build/build_app.gradle",
             // Android Kotlin Lib 通用配置

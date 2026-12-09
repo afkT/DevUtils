@@ -1,0 +1,27 @@
+// 仅将已确认来自 JitPack 的模块定向到 JitPack，包含 XPopup 使用的 EasyAdapter
+ext.configureJitPackModules = { repositoryHandler
+    ->
+    repositoryHandler.exclusiveContent {
+        forRepository {
+            repositoryHandler.maven {
+                name = "JitPackVerifiedModules"
+                url = uri("https://jitpack.io")
+            }
+        }
+        filter {
+            includeModule("com.github.Gavin-ZYX", "StickyDecoration")
+            includeModule("com.github.JessYanCoding", "AndroidAutoSize")
+            includeModule("com.github.elmliu", "loadingdrawable")
+            includeModule("com.github.getActivity", "DeviceCompat")
+            includeModule("com.github.getActivity", "TitleBar")
+            includeModule("com.github.getActivity", "Toaster")
+            includeModule("com.github.getActivity", "XXPermissions")
+            includeModule("com.github.kongzue.DialogX", "DialogX")
+            includeModule("com.github.li-xiaojun", "EasyAdapter")
+            includeModule("com.github.li-xiaojun", "XPopup")
+            includeModule("com.github.lihangleo2", "ShadowLayout")
+            includeModule("com.github.michaellee123", "LiveEventBus")
+            includeModule("com.github.williamyyu", "SimpleRatingBar")
+        }
+    }
+}

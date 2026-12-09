@@ -1,0 +1,85 @@
+// Google Maven 无需查询这些已确认从 Maven Central 解析的依赖
+def excludeCentralGroups = { content
+    ->
+    content.excludeGroupAndSubgroups("com.squareup")
+    content.excludeGroup("com.google.code.gson")
+    content.excludeGroup("com.github.bumptech.glide")
+    content.excludeGroup("com.github.rubensousa")
+    content.excludeGroupAndSubgroups("org.jetbrains.kotlin")
+    content.excludeGroupAndSubgroups("org.jetbrains.kotlinx")
+}
+
+// Maven Central 无需查询这些已确认从 Google Maven 解析的依赖
+def excludeGoogleGroups = { content
+    ->
+    content.excludeGroupAndSubgroups("androidx")
+    content.excludeGroupAndSubgroups("com.android.tools")
+    content.excludeGroupAndSubgroups("com.android.databinding")
+    content.excludeGroup("com.google.android.material")
+    content.excludeGroup("com.google.android.flexbox")
+}
+
+// 加载 JitPack 独占规则，供下方各项目的仓库配置使用
+apply from: rootProject.file(rootProject.ext.files.jitpack_repository_gradle)
+
+def configureJitPackModules = rootProject.ext.configureJitPackModules
+
+
+// 该 repositories 用于 app、module dependencies 第三方库 implementation 等依赖加载
+allprojects { targetProject
+    ->
+    targetProject.repositories {
+        // io.github.afkt 仅从阿里云 Central 仓库解析，不参与其它仓库查找
+        exclusiveContent {
+            forRepository {
+                maven {
+                    name = "AliyunDevUtils"
+                    url = uri("https://maven.aliyun.com/repository/central")
+                }
+            }
+            filter {
+                includeGroup("io.github.afkt")
+            }
+        }
+
+        // 名单中的模块只从 JitPack 解析，名单维护在 jitpack_repository.gradle
+        configureJitPackModules(targetProject.repositories)
+
+        // 优先查询官方仓库，后面的阿里云镜像沿用对应的过滤规则
+        google {
+            content { excludeCentralGroups(it) }
+        }
+        mavenCentral {
+            content { excludeGoogleGroups(it) }
+        }
+
+        // AliRepo 阿里仓库服务 https://maven.aliyun.com/mvn/view
+        // 官方仓库之后按依赖来源查询对应镜像
+        maven {
+            url = uri("https://maven.aliyun.com/repository/google")
+            content { excludeCentralGroups(it) }
+        }
+        maven {
+            url = uri("https://maven.aliyun.com/repository/central")
+            content { excludeGoogleGroups(it) }
+        }
+
+        // 保留旧版依赖的仓库来源
+        maven { url = "https://maven.aliyun.com/repository/public" }
+        maven { url = "https://maven.aliyun.com/repository/gradle-plugin" }
+        maven { url = "https://maven.aliyun.com/repository/jcenter" }
+
+        // JitPack 普通仓库用于独占名单之外的依赖
+        maven { url = "https://jitpack.io" }
+        maven { url = "https://plugins.gradle.org/m2" }
+
+        maven {
+            url = uri("https://maven.aliyun.com/repository/apache-snapshots")
+            mavenContent { snapshotsOnly() }
+        }
+        maven {
+            url = uri("https://oss.sonatype.org/content/repositories/snapshots")
+            mavenContent { snapshotsOnly() }
+        }
+    }
+}

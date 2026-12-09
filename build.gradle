@@ -8,22 +8,9 @@ buildscript {
         google()
         mavenCentral()
 
-        // AliRepo 阿里仓库服务 https://maven.aliyun.com/mvn/view
+        // 构建插件及其传递依赖使用 Google Maven 和 Maven Central
         maven { url = "https://maven.aliyun.com/repository/central" }
-        maven { url = "https://maven.aliyun.com/repository/public" }
         maven { url = "https://maven.aliyun.com/repository/google" }
-        maven { url = "https://maven.aliyun.com/repository/gradle-plugin" }
-        maven { url = "https://maven.aliyun.com/repository/apache-snapshots" }
-        maven { url = "https://maven.aliyun.com/repository/jcenter" }
-
-        // jitpack maven
-        maven { url = "https://jitpack.io" }
-
-        maven { url = "https://plugins.gradle.org/m2" }
-
-        maven { url = "https://oss.sonatype.org/content/repositories/snapshots" }
-
-        maven { url = "https://repo1.maven.org/maven2/" }
     }
 
     dependencies {
@@ -45,43 +32,10 @@ subprojects {
     apply from: rootProject.file("file/gradle/config_files.gradle")
 }
 
-allprojects {
-    repositories { // 该 repositories 用于 app、module dependencies 第三方库 implementation 等依赖加载
+// 加载各项目的依赖仓库及来源过滤规则
+apply from: rootProject.file(files.build_repositories_gradle)
 
-        // io.github.afkt 仅从阿里云 Central 仓库解析，不参与其它仓库查找
-        exclusiveContent {
-            forRepository {
-                maven {
-                    url = uri("https://maven.aliyun.com/repository/central")
-                }
-            }
-            filter {
-                includeGroup("io.github.afkt")
-            }
-        }
-
-        google()
-        mavenCentral()
-
-        // AliRepo 阿里仓库服务 https://maven.aliyun.com/mvn/view
-        maven { url = "https://maven.aliyun.com/repository/central" }
-        maven { url = "https://maven.aliyun.com/repository/public" }
-        maven { url = "https://maven.aliyun.com/repository/google" }
-        maven { url = "https://maven.aliyun.com/repository/gradle-plugin" }
-        maven { url = "https://maven.aliyun.com/repository/apache-snapshots" }
-        maven { url = "https://maven.aliyun.com/repository/jcenter" }
-
-        // jitpack maven
-        maven { url = "https://jitpack.io" }
-
-        maven { url = "https://plugins.gradle.org/m2" }
-
-        maven { url = "https://oss.sonatype.org/content/repositories/snapshots" }
-
-        maven { url = "https://repo1.maven.org/maven2/" }
-    }
-}
-
+// 清理根项目的构建输出目录
 tasks.register('clean', Delete) {
     delete rootProject.buildDir
 }
