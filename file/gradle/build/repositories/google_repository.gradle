@@ -7,6 +7,18 @@ def excludeCentralGroups = { content
     content.excludeGroup("com.github.rubensousa")
     content.excludeGroupAndSubgroups("org.jetbrains.kotlin")
     content.excludeGroupAndSubgroups("org.jetbrains.kotlinx")
+
+    // Google Maven 未收录以下 group，跳过这些 Central 依赖的查询
+    content.excludeGroup("com.google.guava")
+    content.excludeGroup("com.google.errorprone")
+    content.excludeGroup("io.github.scwang90")
+    content.excludeGroup("io.github.lucksiege")
+
+    // 已验证这些依赖从 Central 解析，跳过两个 Google 仓库的无效查询
+    content.excludeGroup("me.tatarka.bindingcollectionadapter2")
+    content.excludeGroup("com.google.j2objc")
+    content.excludeGroup("org.checkerframework")
+    content.excludeModule("org.jetbrains", "annotations")
 }
 
 ext.googleMavenRepositories = [

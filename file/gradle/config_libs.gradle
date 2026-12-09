@@ -115,8 +115,7 @@ ext {
                     markwon_ext_tables : "io.noties.markwon:ext-tables:4.6.2",
                     markwon_html       : "io.noties.markwon:html:4.6.2",
                     markwon_linkify    : "io.noties.markwon:linkify:4.6.2",
-                    // https://mvnrepository.com/artifact/com.google.zxing/core
-                    // https://mvnrepository.com/artifact/com.google.zxing/android-core
+                    // https://mvnrepository.com/artifact/com.google.zxing
                     // 二维码 ZXing https://github.com/zxing/zxing
                     zxing_code         : "com.google.zxing:core:3.5.4",
                     zxing_android_code : "com.google.zxing:android-core:3.3.0",
@@ -246,8 +245,7 @@ ext {
 
                     // 微信开源的资源混淆库 AndResGuard https://github.com/shwenzhang/AndResGuard/blob/master/README.zh-cn.md
                     and_res_guard_gradle_plugin: "com.tencent.mm:AndResGuard-gradle-plugin:1.2.21",
-                    // https://mvnrepository.com/artifact/com.tencent.bugly/crashreport
-                    // https://mvnrepository.com/artifact/com.tencent.bugly/nativecrashreport
+                    // https://mvnrepository.com/artifact/com.tencent.bugly
                     // Bugly https://bugly.qq.com
                     bugly                      : "com.tencent.bugly:crashreport:4.1.9.3",
                     // 饿了么 UETool https://github.com/eleme/UETool/blob/master/README_zh.md
@@ -285,7 +283,6 @@ ext {
                     therouter_apt        : "cn.therouter:apt:1.4.0-rc1",
                     therouter_router     : "cn.therouter:router:1.4.0-rc1",
                     therouter_plugin     : "cn.therouter:plugin:1.4.0-rc1",
-                    therouter_plugin_agp8: "cn.therouter:plugin-agp8:1.4.0-rc1",
             ],
             "database"      : [
 
@@ -293,15 +290,11 @@ ext {
                     // = 数据库相关 =
                     // ============
 
-                    // https://mvnrepository.com/artifact/androidx.room/room-runtime
-                    // https://mvnrepository.com/artifact/androidx.room/room-compiler
-                    // https://mvnrepository.com/artifact/androidx.room/room-ktx
-                    // Room 持久性库 https://developer.android.com/training/data-storage/room
+                    // https://mvnrepository.com/artifact/androidx.room
+                    // Room 持久性库
                     room_runtime          : "androidx.room:room-runtime:2.8.4",
                     room_compiler         : "androidx.room:room-compiler:2.8.4",
-                    room                  : "androidx.room:room-ktx:2.8.4",
-                    // https://mvnrepository.com/artifact/org.greenrobot/greendao
-                    // https://mvnrepository.com/artifact/org.greenrobot/greendao-gradle-plugin
+                    // https://mvnrepository.com/artifact/org.greenrobot
                     // GreenDAO ORM 框架 https://github.com/greenrobot/greenDAO
                     greenDAO              : "org.greenrobot:greendao:3.3.0",
                     greenDAO_gradle_plugin: "org.greenrobot:greendao-gradle-plugin:3.3.1",
@@ -322,8 +315,7 @@ ext {
                     // MQTT 通讯库 https://github.com/mayzs/paho.mqtt.android
                     paho_mqtt_android   : "io.github.mayzs:paho.mqtt.android:1.2.7",
 
-                    // https://mvnrepository.com/artifact/org.eclipse.paho/org.eclipse.paho.android.service
-                    // https://mvnrepository.com/artifact/org.eclipse.paho/org.eclipse.paho.client.mqttv3
+                    // https://mvnrepository.com/artifact/org.eclipse.paho
                     // Eclipse Paho MQTT（Android Service + MQTTv3 客户端，与 EMQX MQTT 3.1.1 对齐）
                     // MQTT 通讯库 https://github.com/eclipse-paho/paho.mqtt.android
                     paho_android_service: "org.eclipse.paho:org.eclipse.paho.android.service:1.1.1",

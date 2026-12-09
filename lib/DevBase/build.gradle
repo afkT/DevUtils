@@ -26,21 +26,31 @@ android {
 def isPublishing = false
 
 dependencies {
+
+    // ==========
+    // = kotlin =
+    // ==========
+
+    api deps_kotlin.stdlib
+    api deps_kotlin.coroutines
+
+    // ============
+    // = androidx =
+    // ============
+
+    api deps_androidx.core
+    api deps_androidx.lifecycle_runtime
+    api deps_androidx.lifecycle_viewmodel
+    api deps_androidx.lifecycle_livedata
+    api deps_androidx.lifecycle_viewmodel_savedstate
+    api deps_androidx.activity
+    api deps_androidx.fragment
     api deps_androidx.design
     api deps_androidx.appcompat
-    api deps_kotlin.activity
-    api deps_kotlin.fragment
-    api deps_kotlin.stdlib
-    api deps_kotlin.core
-    api deps_kotlin.coroutines
-    api deps_kotlin.lifecycle_runtime
-    api deps_kotlin.lifecycle_viewmodel
-    api deps_kotlin.lifecycle_livedata
-    api deps_kotlin.lifecycle_viewmodel_savedstate
 
     if (isPublishing) {
         // 打包时使用
-        api deps.dev.dev_app
+        api deps.afkt.dev_app
     } else {
         // 编译时使用
         api project(':DevApp')

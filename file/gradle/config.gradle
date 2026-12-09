@@ -29,10 +29,8 @@ ext {
             // = Dev 系列开发库 =
             // ================
 
-            "dev"  : [
+            "afkt"  : [
                     // https://github.com/afkT/DevUtils
-                    // https://search.maven.org/search?q=io.github.afkt
-                    // https://repo1.maven.org/maven2/io/github/afkt
                     // https://mvnrepository.com/search?q=io.github.afkt
 
                     // DevApp - Android 工具类库

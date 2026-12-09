@@ -22,7 +22,7 @@ dependencies {
     // ================
 
 //    // DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
-//    api deps.dev.dev_http_manager
+//    api deps.afkt.dev_http_manager
 
     // DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
     api project(':DevHttpManager')

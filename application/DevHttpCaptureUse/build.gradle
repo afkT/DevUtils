@@ -22,10 +22,10 @@ dependencies {
     // ================
 
 //    // DevHttpCapture - OkHttp 抓包工具库
-//    api deps.dev.dev_http_capture
+//    api deps.afkt.dev_http_capture
 //    // DevHttpCaptureCompiler - OkHttp 抓包工具库 ( 可视化功能 )
-//    debugImplementation deps.dev.dev_http_capture_compiler
-//    releaseImplementation deps.dev.dev_http_capture_compiler_release
+//    debugImplementation deps.afkt.dev_http_capture_compiler
+//    releaseImplementation deps.afkt.dev_http_capture_compiler_release
 
     // DevHttpCapture - OkHttp 抓包工具库
     api project(':DevHttpCapture')

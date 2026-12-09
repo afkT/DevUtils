@@ -7,15 +7,20 @@ import afkt.project.databinding.FragmentUiEffectPalettePagerBinding
 import android.graphics.Bitmap
 import android.os.Bundle
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.lifecycle.MutableLiveData
+import androidx.lifecycle.lifecycleScope
 import androidx.palette.graphics.Palette
 import dev.base.simple.FragmentVMType
 import dev.utils.DevFinal
+import dev.utils.LogPrintUtils
 import dev.utils.app.ResourceUtils
 import dev.utils.app.helper.quick.QuickHelper
 import dev.utils.app.image.ImageUtils
 import dev.utils.common.ColorUtils
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.lang.ref.WeakReference
 
 class PaletteViewModel : AppViewModel() {
@@ -38,7 +43,9 @@ class PaletteViewModel : AppViewModel() {
 // =====================================
 
 fun newPalettePagerFragment(position: Int) = PalettePagerFragment().apply {
-    arguments = bundleOf(DevFinal.STR.POSITION to position)
+    arguments = Bundle().apply {
+        putInt(DevFinal.STR.POSITION, position)
+    }
 }
 
 class PalettePagerFragment : AppFragment<FragmentUiEffectPalettePagerBinding, PaletteViewModel>(
@@ -76,33 +83,43 @@ class PalettePagerFragment : AppFragment<FragmentUiEffectPalettePagerBinding, Pa
     }
 
     private fun loadPalette() {
-        if (palette == null) {
-            Palette.from(getBitmap()).generate {
-                palette = it
-                refreshUI()
+        viewLifecycleOwner.lifecycleScope.launch {
+            val bitmap: Bitmap
+            val result: Palette
+            try {
+                bitmap = getBitmap() ?: return@launch
+                result = palette ?: withContext(Dispatchers.Default) {
+                    Palette.from(bitmap).generate()
+                }
+            } catch (exception: CancellationException) {
+                throw exception
+            } catch (exception: Exception) {
+                LogPrintUtils.eTag("PalettePagerFragment", exception, "loadPalette")
+                return@launch
             }
-        } else {
-            refreshUI()
+
+            palette = result
+            refreshUI(bitmap)
         }
     }
 
-    private fun getBitmap(): Bitmap {
-        var bitmap = wallpaper?.get()
-        if (bitmap != null) return bitmap
+    private suspend fun getBitmap(): Bitmap? {
+        wallpaper?.get()?.let { return it }
         val rawId = ResourceUtils.getRawId("wallpaper_${position}")
-        val stream = ResourceUtils.openRawResource(rawId)
-        bitmap = ImageUtils.decodeStream(stream)
-        wallpaper = WeakReference<Bitmap>(bitmap)
+        val bitmap = withContext(Dispatchers.IO) {
+            ResourceUtils.openRawResource(rawId)?.use { ImageUtils.decodeStream(it) }
+        } ?: return null
+        wallpaper = WeakReference(bitmap)
         return bitmap
     }
 
-    private fun refreshUI() {
+    private fun refreshUI(bitmap: Bitmap) {
         palette?.let {
             if (position == viewModel.itemPosition.value) {
                 viewModel.postPalette(it)
             }
             // 设置图片
-            binding.vidBgIv.setImageBitmap(getBitmap())
+            binding.vidBgIv.setImageBitmap(bitmap)
 
 //            // 获取某种特性颜色的样品
 //            it.vibrantSwatch?.run {

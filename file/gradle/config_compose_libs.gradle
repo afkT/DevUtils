@@ -89,7 +89,7 @@ ext {
                     coil_svg           : "io.coil-kt.coil3:coil-svg:3.6.1",
                     // Glide 的 Compose 集成 GlideImage ( 配合 deps_lib.common.glide, 官方仍为 beta )
                     // https://github.com/bumptech/glide
-                    glide_compose      : "com.github.bumptech.glide:compose:1.0.0-beta010",
+                    glide_compose      : "com.github.bumptech.glide:compose:1.0.0-beta10",
                     // 大图缩放 / 平移 ( 适配 Coil3, View 版 PhotoView 的 Compose 替代 ) https://github.com/saket/telephoto
                     telephoto          : "me.saket.telephoto:zoomable-image-coil3:0.19.0",
             ],

@@ -11,7 +11,6 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.os.Bundle
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.fragment.app.Fragment
 import androidx.viewpager2.adapter.FragmentStateAdapter
 import androidx.viewpager2.widget.ViewPager2
@@ -140,7 +139,9 @@ class ViewPager2DirectionMenuPopup(
 // ========================================
 
 fun newPagerFragment(position: Int) = PagerFragment().apply {
-    arguments = bundleOf(DevFinal.STR.POSITION to position)
+    arguments = Bundle().apply {
+        putInt(DevFinal.STR.POSITION, position)
+    }
 }
 
 class PagerFragment : AppFragment<FragmentUiEffectViewpager2PagerBinding, AppViewModel>(

@@ -22,7 +22,7 @@ dependencies {
     // ================
 
 //    // DevRetrofit - Retrofit + Kotlin Coroutines 封装
-//    api deps.dev.dev_retrofit
+//    api deps.afkt.dev_retrofit
 
     // DevRetrofit - Retrofit + Kotlin Coroutines 封装
     api project(':DevRetrofit')

@@ -18,7 +18,7 @@ def isPublishing = false
 dependencies {
     if (isPublishing) {
         // 打包时使用
-        api deps.dev.dev_environment_base
+        api deps.afkt.dev_environment_base
     } else {
         // 编译时使用
         api project(':DevEnvironmentBase')

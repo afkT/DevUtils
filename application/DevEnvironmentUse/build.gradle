@@ -22,9 +22,9 @@ dependencies {
     // ================
 
 //    // DevEnvironment - Android 环境配置切换库
-//    api deps.dev.dev_environment
-//    kaptDebug deps.dev.dev_environment_compiler // debugAnnotationProcessor
-//    kaptRelease deps.dev.dev_environment_compiler_release // releaseAnnotationProcessor
+//    api deps.afkt.dev_environment
+//    kaptDebug deps.afkt.dev_environment_compiler // debugAnnotationProcessor
+//    kaptRelease deps.afkt.dev_environment_compiler_release // releaseAnnotationProcessor
 
     // DevEnvironment - Android 环境配置切换库
     api project(':DevEnvironment')

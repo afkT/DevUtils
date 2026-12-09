@@ -20,11 +20,11 @@ def isPublishing = false
 
 dependencies {
     // AndroidX Lifecycle LiveData
-    api deps_kotlin.lifecycle_livedata
+    api deps_androidx.lifecycle_livedata
 
     if (isPublishing) {
         // 打包时使用
-        api deps.dev.dev_app
+        api deps.afkt.dev_app
     } else {
         // 编译时使用
         api project(':DevApp')

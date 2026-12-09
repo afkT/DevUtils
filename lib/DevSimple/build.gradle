@@ -39,11 +39,11 @@ def isPublishing = false
 dependencies {
     if (isPublishing) {
         // 打包时使用
-        api deps.dev.dev_assist
-        api deps.dev.dev_base
-        api deps.dev.dev_engine
-        api deps.dev.dev_widget
-        api deps.dev.dev_retrofit
+        api deps.afkt.dev_assist
+        api deps.afkt.dev_base
+        api deps.afkt.dev_engine
+        api deps.afkt.dev_widget
+        api deps.afkt.dev_retrofit
     } else {
         // 编译时使用
         api project(':DevAssist')

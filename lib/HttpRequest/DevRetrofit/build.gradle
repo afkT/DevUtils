@@ -17,11 +17,21 @@ android {
 def isPublishing = false
 
 dependencies {
-    api deps_kotlin.core
+
+    // ==========
+    // = kotlin =
+    // ==========
+
     api deps_kotlin.coroutines
-    api deps_kotlin.lifecycle_runtime
-    api deps_kotlin.lifecycle_viewmodel
-    api deps_kotlin.lifecycle_livedata
+
+    // ============
+    // = androidx =
+    // ============
+
+    api deps_androidx.core
+    api deps_androidx.lifecycle_runtime
+    api deps_androidx.lifecycle_viewmodel
+    api deps_androidx.lifecycle_livedata
 }
 
 // tasks-build-assemble
