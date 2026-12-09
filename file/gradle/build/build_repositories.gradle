@@ -1,23 +1,12 @@
-// Google Maven 无需查询这些已确认从 Maven Central 解析的依赖
-def excludeCentralGroups = { content
-    ->
-    content.excludeGroupAndSubgroups("com.squareup")
-    content.excludeGroup("com.google.code.gson")
-    content.excludeGroup("com.github.bumptech.glide")
-    content.excludeGroup("com.github.rubensousa")
-    content.excludeGroupAndSubgroups("org.jetbrains.kotlin")
-    content.excludeGroupAndSubgroups("org.jetbrains.kotlinx")
-}
+// 加载 Google Maven 仓库配置
+apply from: rootProject.file(rootProject.ext.files.google_repository_gradle)
+// 取得官方 Google Maven 和阿里云 Google 镜像的注册入口
+def googleMavenRepositories = rootProject.ext.googleMavenRepositories
 
-// Maven Central 无需查询这些已确认从 Google Maven 解析的依赖
-def excludeGoogleGroups = { content
-    ->
-    content.excludeGroupAndSubgroups("androidx")
-    content.excludeGroupAndSubgroups("com.android.tools")
-    content.excludeGroupAndSubgroups("com.android.databinding")
-    content.excludeGroup("com.google.android.material")
-    content.excludeGroup("com.google.android.flexbox")
-}
+// 加载 Maven Central 仓库配置
+apply from: rootProject.file(rootProject.ext.files.maven_central_repository_gradle)
+// 取得官方 Maven Central 和阿里云 Central 镜像的注册入口
+def mavenCentralRepositories = rootProject.ext.mavenCentralRepositories
 
 // 加载 JitPack 独占规则，供下方各项目的仓库配置使用
 apply from: rootProject.file(rootProject.ext.files.jitpack_repository_gradle)
@@ -54,23 +43,13 @@ allprojects { targetProject
         configureLegacyModules(targetProject.repositories)
 
         // 优先查询官方仓库，后面的阿里云镜像沿用对应的过滤规则
-        google {
-            content { excludeCentralGroups(it) }
-        }
-        mavenCentral {
-            content { excludeGoogleGroups(it) }
-        }
+        googleMavenRepositories.official.call(targetProject.repositories)
+        mavenCentralRepositories.official.call(targetProject.repositories)
 
         // AliRepo 阿里仓库服务 https://maven.aliyun.com/mvn/view
         // 官方仓库之后按依赖来源查询对应镜像
-        maven {
-            url = uri("https://maven.aliyun.com/repository/google")
-            content { excludeCentralGroups(it) }
-        }
-        maven {
-            url = uri("https://maven.aliyun.com/repository/central")
-            content { excludeGoogleGroups(it) }
-        }
+        googleMavenRepositories.aliyunMirror.call(targetProject.repositories)
+        mavenCentralRepositories.aliyunMirror.call(targetProject.repositories)
 
         // 保留旧版依赖的仓库来源
         maven { url = "https://maven.aliyun.com/repository/public" }

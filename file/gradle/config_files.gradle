@@ -6,60 +6,64 @@ ext {
 
     files = [
             // 项目依赖仓库配置
-            build_repositories_gradle     : "file/gradle/build/build_repositories.gradle",
+            build_repositories_gradle      : "file/gradle/build/build_repositories.gradle",
+            // Google Maven 仓库配置
+            google_repository_gradle       : "file/gradle/build/repositories/google_repository.gradle",
+            // Maven Central 仓库配置
+            maven_central_repository_gradle: "file/gradle/build/repositories/maven_central_repository.gradle",
             // JitPack 独占模块配置
-            jitpack_repository_gradle     : "file/gradle/build/repositories/jitpack_repository.gradle",
+            jitpack_repository_gradle      : "file/gradle/build/repositories/jitpack_repository.gradle",
             // 旧版依赖仓库配置
-            legacy_repository_gradle      : "file/gradle/build/repositories/legacy_repository.gradle",
+            legacy_repository_gradle       : "file/gradle/build/repositories/legacy_repository.gradle",
 
             // Android 项目构建配置
-            build_app_gradle              : "file/gradle/build/build_app.gradle",
+            build_app_gradle               : "file/gradle/build/build_app.gradle",
             // Android Kotlin Lib 通用配置
-            lib_app_gradle                : "file/gradle/build/lib_app.gradle",
+            lib_app_gradle                 : "file/gradle/build/lib_app.gradle",
             // Android Java Lib 通用配置
-            lib_app_java_gradle           : "file/gradle/build/lib_app_java.gradle",
+            lib_app_java_gradle            : "file/gradle/build/lib_app_java.gradle",
 
             // Java Lib 通用配置
-            lib_java_gradle               : "file/gradle/build/lib_java.gradle",
+            lib_java_gradle                : "file/gradle/build/lib_java.gradle",
             // Sonatype Config
-            sonatype_config               : "file/gradle/upload/sonatype/sonatypeConfig.gradle",
+            sonatype_config                : "file/gradle/upload/sonatype/sonatypeConfig.gradle",
             // Java Sonatype Upload
-            sonatype_upload_java          : "file/gradle/upload/sonatype/sonatypeUploadJava.gradle",
+            sonatype_upload_java           : "file/gradle/upload/sonatype/sonatypeUploadJava.gradle",
             // Android Sonatype Upload
-            sonatype_upload_android       : "file/gradle/upload/sonatype/sonatypeUploadAndroid.gradle",
+            sonatype_upload_android        : "file/gradle/upload/sonatype/sonatypeUploadAndroid.gradle",
 
             // ==========
             // = Router =
             // ==========
 
             // Router App 构建配置
-            build_router_app_gradle       : "file/gradle/build/router/build_router_app.gradle",
+            build_router_app_gradle        : "file/gradle/build/router/build_router_app.gradle",
             // Router Module 构建配置
-            build_router_module_gradle    : "file/gradle/build/router/build_router_module.gradle",
+            build_router_module_gradle     : "file/gradle/build/router/build_router_module.gradle",
 
             // ARouter App 构建配置
-            build_arouter_app_gradle      : "file/gradle/build/router/arouter/build_arouter_app.gradle",
+            build_arouter_app_gradle       : "file/gradle/build/router/arouter/build_arouter_app.gradle",
             // ARouter Module 构建配置
-            build_arouter_module_gradle   : "file/gradle/build/router/arouter/build_arouter_module.gradle",
+            build_arouter_module_gradle    : "file/gradle/build/router/arouter/build_arouter_module.gradle",
 
             // TheRouter App 构建配置
-            build_therouter_app_gradle    : "file/gradle/build/router/therouter/build_therouter_app.gradle",
+            build_therouter_app_gradle     : "file/gradle/build/router/therouter/build_therouter_app.gradle",
             // TheRouter Module 构建配置
-            build_therouter_module_gradle : "file/gradle/build/router/therouter/build_therouter_module.gradle",
+            build_therouter_module_gradle  : "file/gradle/build/router/therouter/build_therouter_module.gradle",
 
             // ===========
             // = Unified =
             // ===========
 
             // 第三方库版本强制统一处理
-            unified_library_config_gradle : "file/gradle/build/unified/unified_library_config.gradle",
+            unified_library_config_gradle  : "file/gradle/build/unified/unified_library_config.gradle",
 
             // ===============
             // = Gradle Task =
             // ===============
 
             // 生成依赖库 deps 文件信息任务
-            task_generate_deps_file_gradle: "file/gradle/task/task_generate_deps_file.gradle",
+            task_generate_deps_file_gradle : "file/gradle/task/task_generate_deps_file.gradle",
     ]
 
     deps_maven = [

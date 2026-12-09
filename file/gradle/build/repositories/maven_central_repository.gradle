@@ -1,0 +1,25 @@
+// Maven Central 无需查询这些已确认从 Google Maven 解析的依赖
+def excludeGoogleGroups = { content
+    ->
+    content.excludeGroupAndSubgroups("androidx")
+    content.excludeGroupAndSubgroups("com.android.tools")
+    content.excludeGroupAndSubgroups("com.android.databinding")
+    content.excludeGroup("com.google.android.material")
+    content.excludeGroup("com.google.android.flexbox")
+}
+
+ext.mavenCentralRepositories = [
+        official    : { repositoryHandler
+            ->
+            repositoryHandler.mavenCentral {
+                content { excludeGoogleGroups(it) }
+            }
+        },
+        aliyunMirror: { repositoryHandler
+            ->
+            repositoryHandler.maven {
+                url = uri("https://maven.aliyun.com/repository/central")
+                content { excludeGoogleGroups(it) }
+            }
+        },
+]

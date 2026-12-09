@@ -1,0 +1,26 @@
+// Google Maven 无需查询这些已确认从 Maven Central 解析的依赖
+def excludeCentralGroups = { content
+    ->
+    content.excludeGroupAndSubgroups("com.squareup")
+    content.excludeGroup("com.google.code.gson")
+    content.excludeGroup("com.github.bumptech.glide")
+    content.excludeGroup("com.github.rubensousa")
+    content.excludeGroupAndSubgroups("org.jetbrains.kotlin")
+    content.excludeGroupAndSubgroups("org.jetbrains.kotlinx")
+}
+
+ext.googleMavenRepositories = [
+        official    : { repositoryHandler
+            ->
+            repositoryHandler.google {
+                content { excludeCentralGroups(it) }
+            }
+        },
+        aliyunMirror: { repositoryHandler
+            ->
+            repositoryHandler.maven {
+                url = uri("https://maven.aliyun.com/repository/google")
+                content { excludeCentralGroups(it) }
+            }
+        },
+]
