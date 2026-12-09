@@ -21,8 +21,13 @@ def excludeGoogleGroups = { content
 
 // 加载 JitPack 独占规则，供下方各项目的仓库配置使用
 apply from: rootProject.file(rootProject.ext.files.jitpack_repository_gradle)
-
+// 取得 JitPack 仓库配置闭包
 def configureJitPackModules = rootProject.ext.configureJitPackModules
+
+// 加载旧版依赖的仓库规则
+apply from: rootProject.file(rootProject.ext.files.legacy_repository_gradle)
+// 取得旧版依赖的仓库配置闭包
+def configureLegacyModules = rootProject.ext.configureLegacyModules
 
 
 // 该 repositories 用于 app、module dependencies 第三方库 implementation 等依赖加载
@@ -44,6 +49,9 @@ allprojects { targetProject
 
         // 名单中的模块只从 JitPack 解析，名单维护在 jitpack_repository.gradle
         configureJitPackModules(targetProject.repositories)
+
+        // 旧版 Luban 优先从阿里云 public 解析，jcenter 作为次选
+        configureLegacyModules(targetProject.repositories)
 
         // 优先查询官方仓库，后面的阿里云镜像沿用对应的过滤规则
         google {

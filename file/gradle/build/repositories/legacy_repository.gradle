@@ -1,0 +1,19 @@
+// 旧版 Luban 使用独立仓库，避免查询其他仓库
+ext.configureLegacyModules = { repositoryHandler
+    ->
+    def publicRepository = repositoryHandler.maven {
+        name = "AliyunLegacyPublic"
+        url = uri("https://maven.aliyun.com/repository/public")
+    }
+    def jcenterRepository = repositoryHandler.maven {
+        name = "AliyunLegacyJCenter"
+        url = uri("https://maven.aliyun.com/repository/jcenter")
+    }
+
+    repositoryHandler.exclusiveContent {
+        forRepositories(publicRepository, jcenterRepository)
+        filter {
+            includeModule("top.zibin", "Luban")
+        }
+    }
+}
