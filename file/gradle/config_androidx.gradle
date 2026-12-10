@@ -25,7 +25,7 @@ ext {
             // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
             appcompat                     : "androidx.appcompat:appcompat:1.8.0",
             appcompat_resources           : "androidx.appcompat:appcompat-resources:1.8.0",
-            // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core
+            // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core/core
             core                          : "androidx.core:core:1.19.0",
             // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
             lifecycle_runtime             : "androidx.lifecycle:lifecycle-runtime:2.11.0",

@@ -29,7 +29,7 @@ dependencies {
     // = androidx =
     // ============
 
-    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core
+    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core/core
     api deps_androidx.core
     // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
     api deps_androidx.lifecycle_runtime

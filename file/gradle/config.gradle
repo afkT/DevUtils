@@ -22,7 +22,7 @@ ext {
                     // Maven Publish Plugin ( 配置构件发布, 签名与 POM ) https://github.com/vanniktech/gradle-maven-publish-plugin
                     gradle_maven_publish_plugin: "com.vanniktech:gradle-maven-publish-plugin:0.37.0",
                     // Dokka Gradle 插件 ( 生成 Kotlin 与 Java API 文档 ) https://github.com/Kotlin/dokka
-                    dokka_gradle_plugin        : "org.jetbrains.dokka:dokka-gradle-plugin:2.2.0",
+                    dokka_gradle_plugin        : "org.jetbrains.dokka:dokka-gradle-plugin:2.3.1",
             ],
 
             // ================

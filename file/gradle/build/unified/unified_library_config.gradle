@@ -16,9 +16,9 @@ allprojects {
 
                     // = kotlin =
 
-                    // Kotlin JVM 元数据 https://mvnrepository.com/artifact/org.jetbrains.kotlin
+                    // Kotlin JVM 元数据 https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-metadata-jvm
                     "org.jetbrains.kotlin:kotlin-metadata-jvm:2.4.20-RC2",
-                    // Kotlin 标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin
+                    // Kotlin 标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-stdlib
                     "org.jetbrains.kotlin:kotlin-stdlib:2.4.20-RC2",
                     // Kotlin 协程核心库 https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
                     "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0",
@@ -35,7 +35,7 @@ allprojects {
                     // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
                     "androidx.appcompat:appcompat:1.8.0",
                     "androidx.appcompat:appcompat-resources:1.8.0",
-                    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core
+                    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core/core-ktx
                     "androidx.core:core-ktx:1.19.0",
                     // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
                     "androidx.lifecycle:lifecycle-runtime-ktx:2.11.0",

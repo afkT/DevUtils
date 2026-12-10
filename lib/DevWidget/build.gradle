@@ -20,7 +20,7 @@ def isPublishing = false
 
 dependencies {
 
-    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
+    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat/appcompat
     api deps_androidx.appcompat
     // ConstraintLayout 约束布局 https://mvnrepository.com/artifact/androidx.constraintlayout/constraintlayout
     api deps_androidx.constraint_layout

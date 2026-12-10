@@ -5,7 +5,7 @@ dependencies {
     // = kotlin =
     // ==========
 
-    // Kotlin 标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin
+    // Kotlin 标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-stdlib
     api deps_kotlin.stdlib
     // Kotlin 协程核心库 https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
     api deps_kotlin.coroutines
@@ -24,7 +24,7 @@ dependencies {
     // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
     api deps_androidx.appcompat
     api deps_androidx.appcompat_resources
-    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core
+    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core/core
     api deps_androidx.core
     // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
     api deps_androidx.lifecycle_runtime

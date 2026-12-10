@@ -20,7 +20,7 @@ def isPublishing = false
 
 dependencies {
 
-    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
+    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat/appcompat
     api deps_androidx.appcompat
     // 图片 EXIF 标记读写 https://mvnrepository.com/artifact/androidx.exifinterface/exifinterface
     api deps_androidx.exifinterface
