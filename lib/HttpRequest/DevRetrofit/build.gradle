@@ -22,13 +22,16 @@ dependencies {
     // = kotlin =
     // ==========
 
+    // Kotlin 协程核心库 https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
     api deps_kotlin.coroutines
 
     // ============
     // = androidx =
     // ============
 
+    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core
     api deps_androidx.core
+    // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
     api deps_androidx.lifecycle_runtime
     api deps_androidx.lifecycle_viewmodel
     api deps_androidx.lifecycle_livedata

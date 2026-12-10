@@ -68,58 +68,58 @@
 ```
 - lib                                            | 根目录
    - DevApp                                      | Android 工具类库
-   - DevAssist                                   | 封装逻辑代码, 实现多个快捷功能辅助类、以及 Engine 兼容框架等
-   - DevBase                                     | DevBase - Base ( Activity、Fragment ) MVP、MVVM 基类库
-   - DevEngine                                   | 第三方框架解耦、一键替换第三方库、同类库多 Engine 组件化混合使用
-   - DevSimple                                   | 简单敏捷开发库
-   - DevWidget                                   | 自定义 View UI 库
-   - DevDeprecated                               | Dev 系列库弃用代码统一存储库
-   - Environment                                 | Android 环境配置切换库
-      - DevEnvironment                           | 环境切换可视化 UI 操作
+   - DevAssist                                   | 快捷功能辅助类与 Engine 兼容框架
+   - DevBase                                     | Activity 和 Fragment 基类 ( MVP, MVVM )
+   - DevEngine                                   | 第三方库解耦与替换 ( 支持同类 Engine 混合使用 )
+   - DevSimple                                   | Android 敏捷开发基础封装
+   - DevWidget                                   | Android 自定义 View 组件
+   - DevDeprecated                               | 集中存放 Dev 系列已弃用代码
+   - Environment                                 | Android 环境配置切换
+      - DevEnvironment                           | Android 环境配置切换界面
       - DevEnvironmentBase                       | 注解类、实体类、监听事件等通用基础
       - DevEnvironmentCompiler                   | Debug ( 打包 / 编译 ) 生成实现代码
       - DevEnvironmentCompilerRelease            | Release ( 打包 / 编译 ) 生成实现代码
-   - HttpCapture                                 | Android 抓包库
-      - DevHttpCapture                           | OkHttp 抓包工具库
-      - DevHttpCaptureCompiler                   | Debug ( 打包 / 编译 ) 实现代码 ( 可视化 UI 操作 )
-      - DevHttpCaptureCompilerRelease            | Release ( 打包 / 编译 ) 实现代码
+   - HttpCapture                                 | OkHttp 抓包与可视化组件
+      - DevHttpCapture                           | OkHttp 抓包功能
+      - DevHttpCaptureCompiler                   | Debug 抓包可视化
+      - DevHttpCaptureCompilerRelease            | Release 占位实现
    - HttpRequest                                 | Android 网络请求库
-      - DevRetrofit                              | Retrofit + Kotlin Coroutines 封装
-      - DevHttpManager                           | OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
-   - DevJava                                     | Java 工具类库 ( 不依赖 android api )
+      - DevRetrofit                              | Retrofit 与 Kotlin 协程封装
+      - DevHttpManager                           | OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )
+   - DevJava                                     | Java 工具类库 ( 不依赖 Android API )
 ```
 
 
 ## API 文档
 
 - **[DevApp - Android 工具类库][DevApp API]**
-- [DevAssist - 封装逻辑代码, 实现多个快捷功能辅助类、以及 Engine 兼容框架等][DevAssist API]
-- [DevBase - Base ( Activity、Fragment ) MVP、MVVM 基类库][DevBase API]
-- [DevEngine - 第三方框架解耦、一键替换第三方库、同类库多 Engine 组件化混合使用][DevEngine API]
-- [DevSimple - 简单敏捷开发库][DevSimple API]
-- [DevWidget - 自定义 View UI 库][DevWidget API]
-- [DevRetrofit - Retrofit + Kotlin Coroutines 封装][DevRetrofit API]
-- [DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )][DevHttpManager API]
-- [DevHttpCapture - OkHttp 抓包工具库][DevHttpCapture API]
-- [DevEnvironment - Android 环境配置切换库][DevEnvironment API]
-- [DevDeprecated - Dev 系列库弃用代码统一存储库][DevDeprecated API]
-- [DevJava - Java 工具类库 ( 不依赖 android api )][DevJava API]
+- [DevAssist - 快捷功能辅助类与 Engine 兼容框架][DevAssist API]
+- [DevBase - Activity 和 Fragment 基类 ( MVP, MVVM )][DevBase API]
+- [DevEngine - 第三方库解耦与替换 ( 支持同类 Engine 混合使用 )][DevEngine API]
+- [DevSimple - Android 敏捷开发基础封装][DevSimple API]
+- [DevWidget - Android 自定义 View 组件][DevWidget API]
+- [DevRetrofit - Retrofit 与 Kotlin 协程封装][DevRetrofit API]
+- [DevHttpManager - OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )][DevHttpManager API]
+- [DevHttpCapture - OkHttp 抓包与可视化组件][DevHttpCapture API]
+- [DevEnvironment - Android 环境配置切换][DevEnvironment API]
+- [DevDeprecated - 集中存放 Dev 系列已弃用代码][DevDeprecated API]
+- [DevJava - Java 工具类库 ( 不依赖 Android API )][DevJava API]
 
 
 ## ChangeLog 更新日志
 
 - **[DevApp - Android 工具类库][DevApp ChangeLog]**
-- [DevAssist - 封装逻辑代码, 实现多个快捷功能辅助类、以及 Engine 兼容框架等][DevAssist ChangeLog]
-- [DevBase - Base ( Activity、Fragment ) MVP、MVVM 基类库][DevBase ChangeLog]
-- [DevEngine - 第三方框架解耦、一键替换第三方库、同类库多 Engine 组件化混合使用][DevEngine ChangeLog]
-- [DevSimple - 简单敏捷开发库][DevSimple ChangeLog]
-- [DevWidget - 自定义 View UI 库][DevWidget ChangeLog]
-- [DevRetrofit - Retrofit + Kotlin Coroutines 封装][DevRetrofit ChangeLog]
-- [DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )][DevHttpManager ChangeLog]
-- [DevHttpCapture - OkHttp 抓包工具库][DevHttpCapture ChangeLog]
-- [DevEnvironment - Android 环境配置切换库][DevEnvironment ChangeLog]
-- [DevDeprecated - Dev 系列库弃用代码统一存储库][DevDeprecated ChangeLog]
-- [DevJava - Java 工具类库 ( 不依赖 android api )][DevJava ChangeLog]
+- [DevAssist - 快捷功能辅助类与 Engine 兼容框架][DevAssist ChangeLog]
+- [DevBase - Activity 和 Fragment 基类 ( MVP, MVVM )][DevBase ChangeLog]
+- [DevEngine - 第三方库解耦与替换 ( 支持同类 Engine 混合使用 )][DevEngine ChangeLog]
+- [DevSimple - Android 敏捷开发基础封装][DevSimple ChangeLog]
+- [DevWidget - Android 自定义 View 组件][DevWidget ChangeLog]
+- [DevRetrofit - Retrofit 与 Kotlin 协程封装][DevRetrofit ChangeLog]
+- [DevHttpManager - OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )][DevHttpManager ChangeLog]
+- [DevHttpCapture - OkHttp 抓包与可视化组件][DevHttpCapture ChangeLog]
+- [DevEnvironment - Android 环境配置切换][DevEnvironment ChangeLog]
+- [DevDeprecated - 集中存放 Dev 系列已弃用代码][DevDeprecated ChangeLog]
+- [DevJava - Java 工具类库 ( 不依赖 Android API )][DevJava ChangeLog]
 
 
 ## 其他
@@ -144,7 +144,7 @@
 
 ## Download 预览
 
-[DevWidget - 自定义 View UI 库部分效果预览][DevWidget Preview]
+[DevWidget 自定义 View 效果预览][DevWidget Preview]
 
 
 ## Dev 系列开发库全部 Lib Gradle
@@ -154,44 +154,45 @@
 // DevApp - Android 工具类库
 implementation 'io.github.afkt:DevAppX:2.5.3'
 
-// DevAssist - 封装逻辑代码, 实现多个快捷功能辅助类、以及 Engine 兼容框架等
+// DevAssist - 快捷功能辅助类与 Engine 兼容框架
 implementation 'io.github.afkt:DevAssist:1.4.7'
 
-// DevBase - Base ( Activity、Fragment ) MVP、MVVM 基类库
+// DevBase - Activity 和 Fragment 基类 ( MVP, MVVM )
 implementation 'io.github.afkt:DevBase:1.2.3'
 
-// DevEngine - 第三方框架解耦、一键替换第三方库、同类库多 Engine 组件化混合使用
+// DevEngine - 第三方库解耦与替换 ( 支持同类 Engine 混合使用 )
 implementation 'io.github.afkt:DevEngine:1.1.9'
 
-// DevSimple - 简单敏捷开发库
+// DevSimple - Android 敏捷开发基础封装
 implementation 'io.github.afkt:DevSimple:1.0.8'
 
-// DevWidget - 自定义 View UI 库
+// DevWidget - Android 自定义 View 组件
 implementation 'io.github.afkt:DevWidgetX:1.2.8'
 
-// DevRetrofit - Retrofit + Kotlin Coroutines 封装
+// DevRetrofit - Retrofit 与 Kotlin 协程封装
 implementation 'io.github.afkt:DevRetrofit:1.1.0'
 
-// DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
+// DevHttpManager - OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )
 implementation 'io.github.afkt:DevHttpManager:1.1.1'
 
-// DevHttpCapture - OkHttp 抓包工具库
+// DevHttpCapture - OkHttp 抓包与可视化组件
 implementation 'io.github.afkt:DevHttpCapture:1.2.2'
 
-// DevHttpCaptureCompiler - OkHttp 抓包工具库 ( 可视化功能 )
+// DevHttpCaptureCompiler - Debug 抓包可视化
 debugImplementation 'io.github.afkt:DevHttpCaptureCompiler:1.2.2'
+// DevHttpCaptureCompilerRelease - Release 占位实现
 releaseImplementation 'io.github.afkt:DevHttpCaptureCompilerRelease:1.2.2'
 
-// DevEnvironment - Android 环境配置切换库
+// DevEnvironment - Android 环境配置切换
 implementation 'io.github.afkt:DevEnvironment:1.2.0'
 debugAnnotationProcessor 'io.github.afkt:DevEnvironmentCompiler:1.2.0' // kaptDebug
 releaseAnnotationProcessor 'io.github.afkt:DevEnvironmentCompilerRelease:1.2.0' // kaptRelease
 //annotationProcessor 'io.github.afkt:DevEnvironmentCompiler:1.2.0' // kapt
 
-// DevDeprecated - Dev 系列库弃用代码统一存储库
+// DevDeprecated - 集中存放 Dev 系列已弃用代码
 implementation 'io.github.afkt:DevDeprecated:1.0.3'
 
-// DevJava - Java 工具类库 ( 不依赖 android api )
+// DevJava - Java 工具类库 ( 不依赖 Android API )
 implementation 'io.github.afkt:DevJava:1.5.6'
 ```
 

@@ -1258,14 +1258,14 @@ AS 已帮你集成了一些注释模板，我们只需要直接使用即可，�
 
 
 [Package by features，not layers]: https://medium.com/@cesarmcferreira/package-by-features-not-layers-2d076df1964d#.mp782izhh
-[todo-mvp]: https://github.com/googlesamples/android-architecture/tree/todo-mvp/
+[todo-mvp]: https://github.com/googlesamples/android-architecture
 [Android 开发者工具]: http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2017/0526/7973.html
 [Android Studio 下对资源进行分包]: https://www.jianshu.com/p/f5a49d54e16e
 [可绘制对象资源类型]: https://developer.android.com/guide/topics/resources/drawable-resource.html
 [Android 开发之版本统一规范]: https://www.jianshu.com/p/5d1a84bc5210
-[Retrofit]: https://github.com/square/retrofit
+[Retrofit]: https://github.com/lysine-dev/retrofit
 [RxAndroid]: https://github.com/ReactiveX/RxAndroid
-[OkHttp]: https://github.com/square/okhttp
+[OkHttp]: https://github.com/lysine-dev/okhttp
 [Glide]: https://github.com/bumptech/glide
 [Fresco]: https://github.com/facebook/fresco
 [Gson]: https://github.com/google/gson

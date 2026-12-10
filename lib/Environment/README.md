@@ -57,7 +57,7 @@ DevEnvironment 是一个 Android 环境配置切换库，运用 Java 注解、AP
 ```groovy
 dependencies {
     // Java
-    // DevEnvironment - Android 环境配置切换库
+    // DevEnvironment - Android 环境配置切换
     implementation 'io.github.afkt:DevEnvironment:1.2.0'
     debugAnnotationProcessor 'io.github.afkt:DevEnvironmentCompiler:1.2.0'
     releaseAnnotationProcessor 'io.github.afkt:DevEnvironmentCompilerRelease:1.2.0'
@@ -65,7 +65,7 @@ dependencies {
     // annotationProcessor 'io.github.afkt:DevEnvironmentCompiler:1.2.0'
 
     // Kotlin
-    // DevEnvironment - Android 环境配置切换库
+    // DevEnvironment - Android 环境配置切换
     implementation 'io.github.afkt:DevEnvironment:1.2.0'
     kaptDebug 'io.github.afkt:DevEnvironmentCompiler:1.2.0'
     kaptRelease 'io.github.afkt:DevEnvironmentCompilerRelease:1.2.0'

@@ -45,9 +45,8 @@ https://developer.android.com/jetpack/androidx/releases/room
 与 `{DEPS_ROOT}/config_libs.gradle` 邻居一致即可，例如：
 
 ```groovy
-// https://mvnrepository.com/artifact/com.google.code.gson/gson
-// Gson https://github.com/google/gson
-gson : "com.google.code.gson:gson:2.13.2",
+// Gson JSON 序列化与反序列化 https://github.com/google/gson
+gson : "com.google.code.gson:gson:2.14.0",
 ```
 
-升级后保留 mvnrepository 行（若已有）；**若无** GitHub 行且已确认仓库，补第二行简述 + GitHub URL。
+Gson 的用途和 GitHub 链接写在同一行注释中。

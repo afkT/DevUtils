@@ -19,8 +19,12 @@ android {
 def isPublishing = false
 
 dependencies {
+
+    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
     api deps_androidx.appcompat
+    // ConstraintLayout 约束布局 https://mvnrepository.com/artifact/androidx.constraintlayout/constraintlayout
     api deps_androidx.constraint_layout
+    // Android Material 界面组件 https://mvnrepository.com/artifact/com.google.android.material/material
     api deps_androidx.design
 
     if (isPublishing) {

@@ -19,10 +19,10 @@ buildscript {
         // gradle-kotlin 提供 com.android.legacy-kapt, 用于 AGP 内置 Kotlin 下运行 KAPT
         classpath 'com.android.tools.build:gradle:9.5.3'
         classpath 'com.android.tools.build:gradle-kotlin:9.5.3'
-        // Kotlin Gradle 插件 https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-gradle-plugin
+        // Kotlin Gradle 插件 ( 编译与构建配置 ) https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-gradle-plugin
         classpath rootProject.ext.deps.build.kotlin_gradle_plugin
         // https://mvnrepository.com/artifact/com.vanniktech/gradle-maven-publish-plugin
-        // Maven Publish Plugin https://github.com/vanniktech/gradle-maven-publish-plugin
+        // Maven Publish Plugin ( 配置构件发布, 签名与 POM ) https://github.com/vanniktech/gradle-maven-publish-plugin
         classpath rootProject.ext.deps.build.gradle_maven_publish_plugin
     }
 }

@@ -31,21 +31,29 @@ dependencies {
     // = kotlin =
     // ==========
 
+    // Kotlin 标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin
     api deps_kotlin.stdlib
+    // Kotlin 协程核心库 https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
     api deps_kotlin.coroutines
 
     // ============
     // = androidx =
     // ============
 
+    // Activity 生命周期与结果回调 https://mvnrepository.com/artifact/androidx.activity/activity
     api deps_androidx.activity
+    // Fragment 页面管理与生命周期 https://mvnrepository.com/artifact/androidx.fragment/fragment
     api deps_androidx.fragment
+    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
     api deps_androidx.appcompat
+    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core
     api deps_androidx.core
+    // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
     api deps_androidx.lifecycle_runtime
     api deps_androidx.lifecycle_viewmodel
     api deps_androidx.lifecycle_livedata
     api deps_androidx.lifecycle_viewmodel_savedstate
+    // Android Material 界面组件 https://mvnrepository.com/artifact/com.google.android.material/material
     api deps_androidx.design
 
     if (isPublishing) {

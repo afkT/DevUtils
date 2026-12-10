@@ -1,4 +1,4 @@
-// Android lib 依赖配置
+// Android 基础依赖 ( Kotlin, AndroidX 和界面组件 )
 dependencies {
 
     // ==========
@@ -39,12 +39,12 @@ dependencies {
     api deps_androidx.constraint_layout
     // CardView 圆角阴影容器 https://mvnrepository.com/artifact/androidx.cardview/cardview
     api deps_androidx.cardview
-    // Palette 调色板 ( 从图片中获取颜色 ) https://mvnrepository.com/artifact/androidx.palette/palette
+    // Palette 从图片提取颜色 https://mvnrepository.com/artifact/androidx.palette/palette
     api deps_androidx.palette
-    // WorkManager Kotlin + coroutines https://mvnrepository.com/artifact/androidx.work/work-runtime
+    // WorkManager 后台任务调度 https://mvnrepository.com/artifact/androidx.work/work-runtime
     api deps_androidx.work_runtime
-    // Android Material 组件 https://mvnrepository.com/artifact/com.google.android.material/material
+    // Android Material 界面组件 https://mvnrepository.com/artifact/com.google.android.material/material
     api deps_androidx.design
-    // Android 可伸缩布局 FlexboxLayout ( 支持 RecyclerView 集成 ) https://github.com/google/flexbox-layout
+    // FlexboxLayout 可伸缩布局 ( 支持 RecyclerView 集成 ) https://mvnrepository.com/artifact/com.google.android.flexbox/flexbox
     api deps_androidx.flexbox
 }

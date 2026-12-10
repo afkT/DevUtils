@@ -21,9 +21,9 @@ def isPublishing = false
 
 dependencies {
 
-    // OkHttp HTTP 客户端 https://github.com/square/okhttp
+    // OkHttp HTTP 客户端 https://github.com/lysine-dev/okhttp
     api deps_lib.common.okhttp3
-    // Retrofit HTTP API 接口与数据转换 https://github.com/square/retrofit
+    // Retrofit 类型安全的 HTTP API 客户端 https://github.com/lysine-dev/retrofit
     api deps_lib.common.retrofit
     api deps_lib.common.retrofit_gson
 

@@ -2,7 +2,7 @@
 ## Gradle
 
 ```gradle
-// DevBase - Base ( Activity、Fragment ) MVP、MVVM 基类库
+// DevBase - Activity 和 Fragment 基类 ( MVP, MVVM )
 implementation 'io.github.afkt:DevBase:1.2.3'
 ```
 

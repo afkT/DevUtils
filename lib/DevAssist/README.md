@@ -2,7 +2,7 @@
 ## Gradle
 
 ```gradle
-// DevAssist - 封装逻辑代码, 实现多个快捷功能辅助类、以及 Engine 兼容框架等
+// DevAssist - 快捷功能辅助类与 Engine 兼容框架
 implementation 'io.github.afkt:DevAssist:1.4.7'
 ```
 

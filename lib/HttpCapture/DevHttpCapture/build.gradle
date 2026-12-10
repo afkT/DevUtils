@@ -22,7 +22,7 @@ dependencies {
 
     // Gson JSON 序列化与反序列化 https://github.com/google/gson
     api deps_lib.common.gson
-    // OkHttp HTTP 客户端 https://github.com/square/okhttp
+    // OkHttp HTTP 客户端 https://github.com/lysine-dev/okhttp
     api deps_lib.common.okhttp3
 
     if (isPublishing) {

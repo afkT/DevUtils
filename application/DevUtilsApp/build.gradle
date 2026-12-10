@@ -18,11 +18,11 @@ android {
     }
 }
 
-// Android lib 依赖配置
+// Android 基础依赖 ( Kotlin, AndroidX 和界面组件 )
 apply from: rootProject.file(deps_maven.deps_android)
-// DevUtils 项目统一依赖配置
+// 根据配置加载 DevUtils 本地模块或 Maven 依赖
 apply from: rootProject.file(deps_maven.prop_dev_utils)
-// DevUtils 示例项目 - 第三方 lib 依赖配置
+// 示例应用的第三方依赖
 apply from: rootProject.file(deps_maven.deps_project)
-// 性能检测相关 lib 依赖配置
+// 性能检测与调试依赖示例
 apply from: rootProject.file(deps_maven.deps_profiler)

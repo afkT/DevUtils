@@ -4,7 +4,7 @@
     <!-- Text -->
 
     <string name="app_name">OkHttp 管理示例</string>
-    <string name="str_title">DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )</string>
+    <string name="str_title">DevHttpManager - OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )</string>
 
     <!-- Application 样式 -->
 

@@ -19,9 +19,14 @@ android {
 def isPublishing = false
 
 dependencies {
+
+    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
     api deps_androidx.appcompat
+    // 图片 EXIF 标记读写 https://mvnrepository.com/artifact/androidx.exifinterface/exifinterface
     api deps_androidx.exifinterface
+    // Android Material 界面组件 https://mvnrepository.com/artifact/com.google.android.material/material
     api deps_androidx.design
+    // LocalBroadcastManager 应用进程内广播 ( 已废弃 ) https://mvnrepository.com/artifact/androidx.localbroadcastmanager/localbroadcastmanager
     api deps_androidx.localbroadcastManager
 }
 

@@ -74,18 +74,18 @@ ext {
 
             // DevUtils 系列库 Maven 依赖
             deps_dev_utils : "file/deps/deps_dev_utils.gradle",
-            // Android lib 依赖配置
+            // Android 基础依赖 ( Kotlin, AndroidX 和界面组件 )
             deps_android   : "file/deps/deps_android.gradle",
-            // 性能检测相关 lib 依赖配置
+            // 性能检测与调试依赖示例
             deps_profiler  : "file/deps/deps_profiler.gradle",
-            // DevUtils 示例项目 - 第三方 lib 依赖配置
+            // 示例应用的第三方依赖
             deps_project   : "file/deps/deps_project.gradle",
 
             // ==============
             // = 统一依赖配置 =
             // ==============
 
-            // DevUtils 项目统一依赖配置
+            // 根据配置加载 DevUtils 本地模块或 Maven 依赖
             prop_dev_utils : "file/deps/local/prop_dev_utils.gradle",
             // DevUtils 系列库本地依赖
             local_dev_utils: "file/deps/local/local_dev_utils.gradle",

@@ -11,139 +11,139 @@ allprojects {
             // 关闭 Jetifier 后，旧 Support 库会与 AndroidX 撞类
             exclude group: 'com.android.support'
 
-            // 强制统一版本 => 可通过 file/json/deps.gradle 获取, 视情况选择
+            // 强制统一版本, 可从 file/json/deps_force.txt 选取
             resolutionStrategy.force(
 
                     // = kotlin =
 
-                    // metadata
+                    // Kotlin JVM 元数据 https://mvnrepository.com/artifact/org.jetbrains.kotlin
                     "org.jetbrains.kotlin:kotlin-metadata-jvm:2.4.20-RC2",
-                    // stdlib
+                    // Kotlin 标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin
                     "org.jetbrains.kotlin:kotlin-stdlib:2.4.20-RC2",
-                    // coroutines
+                    // Kotlin 协程核心库 https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
                     "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0",
 
                     // = androidx =
 
-                    // activity
+                    // Activity 生命周期与结果回调 https://mvnrepository.com/artifact/androidx.activity/activity-ktx
                     "androidx.activity:activity-ktx:1.13.0",
-                    // fragment
+                    // Fragment 页面管理与生命周期 https://mvnrepository.com/artifact/androidx.fragment/fragment-ktx
                     "androidx.fragment:fragment-ktx:1.9.0",
-                    // Navigation 页面导航
+                    // Navigation 页面导航 https://mvnrepository.com/artifact/androidx.navigation
                     "androidx.navigation:navigation-fragment:2.10.0-rc01",
                     "androidx.navigation:navigation-ui:2.10.0-rc01",
-                    // AppCompat 界面与主题兼容
+                    // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
                     "androidx.appcompat:appcompat:1.8.0",
                     "androidx.appcompat:appcompat-resources:1.8.0",
-                    // core
+                    // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core
                     "androidx.core:core-ktx:1.19.0",
-                    // Lifecycle 生命周期感知与状态管理
+                    // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
                     "androidx.lifecycle:lifecycle-runtime-ktx:2.11.0",
                     "androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0",
                     "androidx.lifecycle:lifecycle-livedata-ktx:2.11.0",
                     "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.11.0",
                     "androidx.lifecycle:lifecycle-service:2.11.0",
                     "androidx.lifecycle:lifecycle-process:2.11.0",
-                    // AndroidX 空值、线程等约束注解
+                    // AndroidX 空值、线程等约束注解 https://mvnrepository.com/artifact/androidx.annotation
                     "androidx.annotation:annotation:1.10.0",
                     "androidx.annotation:annotation-experimental:1.6.0",
-                    // startup
+                    // App Startup 初始化应用组件 https://mvnrepository.com/artifact/androidx.startup/startup-runtime
                     "androidx.startup:startup-runtime:1.2.0",
-                    // concurrent_futures
+                    // ListenableFuture 异步任务适配 https://mvnrepository.com/artifact/androidx.concurrent/concurrent-futures
                     "androidx.concurrent:concurrent-futures:1.4.0-beta01",
-                    // core_splashscreen
+                    // SplashScreen 启动页兼容 API https://mvnrepository.com/artifact/androidx.core/core-splashscreen
                     "androidx.core:core-splashscreen:1.2.0",
-                    // recyclerview
+                    // RecyclerView 列表与网格容器 https://mvnrepository.com/artifact/androidx.recyclerview/recyclerview
                     "androidx.recyclerview:recyclerview:1.4.0",
-                    // viewpager2
+                    // ViewPager2 滑动分页容器 https://mvnrepository.com/artifact/androidx.viewpager2/viewpager2
                     "androidx.viewpager2:viewpager2:1.1.0",
-                    // constraint_layout
+                    // ConstraintLayout 约束布局 https://mvnrepository.com/artifact/androidx.constraintlayout/constraintlayout
                     "androidx.constraintlayout:constraintlayout:2.2.2",
-                    // cardview
+                    // CardView 圆角阴影容器 https://mvnrepository.com/artifact/androidx.cardview/cardview
                     "androidx.cardview:cardview:1.0.0",
-                    // coordinatorlayout
+                    // CoordinatorLayout 子视图布局与滚动联动 https://mvnrepository.com/artifact/androidx.coordinatorlayout/coordinatorlayout
                     "androidx.coordinatorlayout:coordinatorlayout:1.3.0",
-                    // drawerlayout
+                    // DrawerLayout 侧滑抽屉布局 https://mvnrepository.com/artifact/androidx.drawerlayout/drawerlayout
                     "androidx.drawerlayout:drawerlayout:1.2.0",
-                    // slidingpanelayout
+                    // SlidingPaneLayout 双栏滑动布局 ( 支持折叠屏 ) https://mvnrepository.com/artifact/androidx.slidingpanelayout/slidingpanelayout
                     "androidx.slidingpanelayout:slidingpanelayout:1.2.0",
-                    // interpolator
+                    // Interpolator 旧平台动画插值兼容 https://mvnrepository.com/artifact/androidx.interpolator/interpolator
                     "androidx.interpolator:interpolator:1.0.0",
-                    // transition
+                    // Transition 过渡动画 ( 场景 / 共享元素 ) https://mvnrepository.com/artifact/androidx.transition/transition
                     "androidx.transition:transition:1.8.0-alpha01",
-                    // dynamicanimation
+                    // 物理动画 ( Spring / Fling ) https://mvnrepository.com/artifact/androidx.dynamicanimation/dynamicanimation
                     "androidx.dynamicanimation:dynamicanimation:1.2.0-alpha01",
-                    // asynclayoutinflater
+                    // AsyncLayoutInflater 异步加载布局 https://mvnrepository.com/artifact/androidx.asynclayoutinflater/asynclayoutinflater
                     "androidx.asynclayoutinflater:asynclayoutinflater:1.1.0",
-                    // window
+                    // WindowManager 折叠屏与多窗口布局适配 https://mvnrepository.com/artifact/androidx.window/window
                     "androidx.window:window:1.5.1",
-                    // EmojiCompat 现代 emoji 兼容
+                    // EmojiCompat 表情符号显示兼容 https://mvnrepository.com/artifact/androidx.emoji2/emoji2
                     "androidx.emoji2:emoji2:1.6.0",
                     "androidx.emoji2:emoji2-views:1.6.0",
                     "androidx.emoji2:emoji2-views-helper:1.6.0",
-                    // palette
+                    // Palette 从图片提取颜色 https://mvnrepository.com/artifact/androidx.palette/palette
                     "androidx.palette:palette:1.1.0",
-                    // draganddrop
+                    // DropHelper 拖放交互与高亮 https://mvnrepository.com/artifact/androidx.draganddrop/draganddrop
                     "androidx.draganddrop:draganddrop:1.0.0",
-                    // pdf_viewer_fragment
+                    // PdfViewerFragment PDF 预览 https://mvnrepository.com/artifact/androidx.pdf/pdf-viewer-fragment
                     "androidx.pdf:pdf-viewer-fragment:1.0.0-alpha19",
-                    // collection
+                    // 内存高效集合 ( ArrayMap / SparseArrayCompat / LruCache ) https://mvnrepository.com/artifact/androidx.collection/collection
                     "androidx.collection:collection:1.6.0",
-                    // sqlite
+                    // SQLite 数据库访问 API https://mvnrepository.com/artifact/androidx.sqlite/sqlite
                     "androidx.sqlite:sqlite:2.7.0",
-                    // Room 数据库访问
+                    // Room 2 SQLite 数据访问 https://mvnrepository.com/artifact/androidx.room
                     "androidx.room:room-runtime:2.8.4",
                     "androidx.room:room-compiler:2.8.4",
-                    // Room 3 数据库访问
+                    // Room 3 SQLite 数据持久化库 https://mvnrepository.com/artifact/androidx.room3
                     "androidx.room3:room3-runtime:3.0.1",
                     "androidx.room3:room3-compiler:3.0.1",
-                    // paging
+                    // Paging 3 分页加载 https://mvnrepository.com/artifact/androidx.paging/paging-runtime
                     "androidx.paging:paging-runtime:3.5.1",
-                    // work_runtime
+                    // WorkManager 后台任务调度 https://mvnrepository.com/artifact/androidx.work/work-runtime
                     "androidx.work:work-runtime:2.11.2",
-                    // datastore_preferences
+                    // DataStore 键值对持久化 https://mvnrepository.com/artifact/androidx.datastore/datastore-preferences
                     "androidx.datastore:datastore-preferences:1.2.1",
-                    // documentfile
+                    // DocumentFile 文档树访问 ( SAF ) https://mvnrepository.com/artifact/androidx.documentfile/documentfile
                     "androidx.documentfile:documentfile:1.1.0",
-                    // browser
+                    // Custom Tabs 应用内浏览器 https://mvnrepository.com/artifact/androidx.browser/browser
                     "androidx.browser:browser:1.10.0",
-                    // webkit
+                    // AndroidX WebKit WebView 兼容 API https://mvnrepository.com/artifact/androidx.webkit/webkit
                     "androidx.webkit:webkit:1.17.0",
-                    // exifinterface
+                    // 图片 EXIF 标记读写 https://mvnrepository.com/artifact/androidx.exifinterface/exifinterface
                     "androidx.exifinterface:exifinterface:1.4.2",
-                    // CameraX 各模块
+                    // CameraX 相机预览、拍照与录像 https://mvnrepository.com/artifact/androidx.camera
                     "androidx.camera:camera-camera2:1.7.0-alpha03",
                     "androidx.camera:camera-lifecycle:1.7.0-alpha03",
                     "androidx.camera:camera-core:1.7.0-alpha03",
                     "androidx.camera:camera-view:1.7.0-alpha03",
                     "androidx.camera:camera-video:1.7.0-alpha03",
                     "androidx.camera:camera-extensions:1.7.0-alpha03",
-                    // Media3 音视频播放
+                    // Media3 音视频播放与媒体会话 https://mvnrepository.com/artifact/androidx.media3
                     "androidx.media3:media3-exoplayer:1.11.0",
                     "androidx.media3:media3-ui:1.11.0",
                     "androidx.media3:media3-session:1.11.0",
                     "androidx.media3:media3-common:1.11.0",
-                    // mediarouter
+                    // MediaRouter 媒体路由与投屏 https://mvnrepository.com/artifact/androidx.mediarouter/mediarouter
                     "androidx.mediarouter:mediarouter:1.8.1",
-                    // biometric
+                    // BiometricPrompt 生物识别 ( 指纹 / 人脸 ) https://mvnrepository.com/artifact/androidx.biometric/biometric
                     "androidx.biometric:biometric:1.1.0",
-                    // Credential Manager 统一登录
+                    // Credential Manager 登录凭据管理 ( 密码 / Passkey / 联合登录 ) https://mvnrepository.com/artifact/androidx.credentials
                     "androidx.credentials:credentials:1.6.0",
                     "androidx.credentials:credentials-play-services-auth:1.6.0",
-                    // bluetooth
+                    // Bluetooth 低功耗蓝牙 ( 实验性 ) https://mvnrepository.com/artifact/androidx.bluetooth/bluetooth
                     "androidx.bluetooth:bluetooth:1.0.0-alpha02",
-                    // Dagger Hilt 依赖注入
+                    // Dagger Hilt Android 依赖注入 https://github.com/google/dagger
                     "com.google.dagger:hilt-android:2.60.1",
                     "com.google.dagger:hilt-compiler:2.60.1",
-                    // AndroidX Hilt 集成 Navigation 和 WorkManager
+                    // AndroidX Hilt 集成 Navigation 和 WorkManager https://mvnrepository.com/artifact/androidx.hilt
                     "androidx.hilt:hilt-navigation-fragment:1.4.0",
                     "androidx.hilt:hilt-work:1.4.0",
                     "androidx.hilt:hilt-compiler:1.4.0",
-                    // design
+                    // Android Material 界面组件 https://mvnrepository.com/artifact/com.google.android.material/material
                     "com.google.android.material:material:1.14.0",
-                    // flexbox
+                    // FlexboxLayout 可伸缩布局 ( 支持 RecyclerView 集成 ) https://mvnrepository.com/artifact/com.google.android.flexbox/flexbox
                     "com.google.android.flexbox:flexbox:3.0.0",
-                    // localbroadcastManager
+                    // LocalBroadcastManager 应用进程内广播 ( 已废弃 ) https://mvnrepository.com/artifact/androidx.localbroadcastmanager/localbroadcastmanager
                     "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0",
             )
         }

@@ -220,7 +220,7 @@ class MainViewModel : BaseViewModel() {
 
     // 使用示例介绍文案
     val useExampleText: LiveData<String> = MutableLiveData(StringBuilder().apply {
-//        // DevEnvironment - Android 环境配置切换库
+//        // DevEnvironment - Android 环境配置切换
 //        implementation 'io.github.afkt:DevEnvironment:version'
 //        kaptDebug 'io.github.afkt:DevEnvironmentCompiler:version'
 //        kaptRelease 'io.github.afkt:DevEnvironmentCompilerRelease:version'

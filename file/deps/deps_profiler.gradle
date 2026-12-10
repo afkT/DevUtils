@@ -1,11 +1,11 @@
-// 性能检测相关 lib 依赖配置
+// 性能检测与调试依赖示例
 dependencies {
 
     // ====================
     // = 性能检测、排查相关库 =
     // ====================
 
-//    // Bugly 崩溃上报 https://bugly.qq.com
+//    // Bugly Android 崩溃上报 https://bugly.qq.com
 //    api deps_lib.profiler.bugly
 //
 //    // UETool 界面调试 https://github.com/eleme/UETool/blob/master/README_zh.md

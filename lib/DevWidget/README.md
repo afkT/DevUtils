@@ -2,7 +2,7 @@
 ## Gradle
 
 ```gradle
-// DevWidget - 自定义 View UI 库
+// DevWidget - Android 自定义 View 组件
 implementation 'io.github.afkt:DevWidgetX:1.2.8'
 ```
 

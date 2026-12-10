@@ -24,37 +24,39 @@ ext {
 
             // - 以下 androidx.compose.* 由 BOM 统一版本, 不写版本号 -
 
-            // Compose UI、图形、下载式 Google Fonts 与 View 互操作 ( AndroidViewBinding 嵌入 XML 布局 )
+            // Compose UI, 绘图, 字体与 View 互操作 https://mvnrepository.com/artifact/androidx.compose.ui
             ui                             : "androidx.compose.ui:ui",
             ui_graphics                    : "androidx.compose.ui:ui-graphics",
             ui_text_google_fonts           : "androidx.compose.ui:ui-text-google-fonts",
             ui_viewbinding                 : "androidx.compose.ui:ui-viewbinding",
-            // 基础布局 / 手势 / 滚动 / LazyList
+            // 基础布局, 手势, 滚动与 LazyList https://mvnrepository.com/artifact/androidx.compose.foundation/foundation
             foundation                     : "androidx.compose.foundation:foundation",
-            // Compose 动画与矢量动画 ( AnimatedImageVector / AnimatedVectorDrawable )
+            // Compose 动画与矢量动画 ( AnimatedImageVector, AnimatedVectorDrawable ) https://mvnrepository.com/artifact/androidx.compose.animation
             animation                      : "androidx.compose.animation:animation",
             animation_graphics             : "androidx.compose.animation:animation-graphics",
-            // Compose 运行时 ( State / remember / CompositionLocal ) 与 LiveData 适配 ( observeAsState )
+            // Compose 运行时与 LiveData 状态适配 https://mvnrepository.com/artifact/androidx.compose.runtime
             runtime                        : "androidx.compose.runtime:runtime",
             runtime_livedata               : "androidx.compose.runtime:runtime-livedata",
-            // Material Design 2 组件与扩展图标 ( material-icons-extended 体积较大, 按需引入 )
+            // Material Design 2 组件 ( 兼容旧界面 ) https://mvnrepository.com/artifact/androidx.compose.material/material
             material                       : "androidx.compose.material:material",
+            // Material 扩展图标 ( 已停止更新, 体积较大, 按需引入 ) https://mvnrepository.com/artifact/androidx.compose.material/material-icons-extended
             material_icons_extended        : "androidx.compose.material:material-icons-extended",
-            // Material Design 3 组件 ( 推荐 ) 与响应式窗口尺寸分类
+            // Material Design 3 组件与响应式窗口尺寸分类 https://mvnrepository.com/artifact/androidx.compose.material3
             material3                      : "androidx.compose.material3:material3",
             material3_window_size          : "androidx.compose.material3:material3-window-size-class",
-            // M3 自适应 ( 折叠屏 / 大屏; adaptive 基础 + layout 分栏脚手架 ListDetail/Supporting + navigation 导航 )
+            // Material 3 大屏与折叠屏自适应布局 https://mvnrepository.com/artifact/androidx.compose.material3.adaptive
             material3_adaptive             : "androidx.compose.material3.adaptive:adaptive",
             material3_adaptive_layout      : "androidx.compose.material3.adaptive:adaptive-layout",
             material3_adaptive_navigation  : "androidx.compose.material3.adaptive:adaptive-navigation",
-            // M3 自适应导航套件 NavigationSuiteScaffold ( 按窗口尺寸自动切换 底栏 / 侧栏 / 抽屉 )
+            // NavigationSuiteScaffold 自适应导航 ( 按窗口尺寸切换底栏, 侧栏或抽屉 ) https://mvnrepository.com/artifact/androidx.compose.material3/material3-adaptive-navigation-suite
             material3_adaptive_nav_suite   : "androidx.compose.material3:material3-adaptive-navigation-suite",
-            // 预览 / 工具 ( 通常 debugImplementation )
+            // Compose UI 预览与调试工具 ( 通常用 debugImplementation ) https://mvnrepository.com/artifact/androidx.compose.ui/ui-tooling
             ui_tooling                     : "androidx.compose.ui:ui-tooling",
             ui_tooling_preview             : "androidx.compose.ui:ui-tooling-preview",
-            // 重组性能追踪 ( 配合 system trace 分析重组, 通常 debug )
+            // Compose 重组性能追踪 ( 配合系统跟踪分析, 通常用于调试 ) https://mvnrepository.com/artifact/androidx.compose.runtime/runtime-tracing
             runtime_tracing                : "androidx.compose.runtime:runtime-tracing",
-            // 测试 ( ui-test-junit4 用 androidTestImplementation, ui-test-manifest 用 debugImplementation )
+            // Compose UI 测试 https://mvnrepository.com/artifact/androidx.compose.ui/ui-test-junit4
+            // ui-test-junit4 用 androidTestImplementation, ui-test-manifest 用 debugImplementation
             ui_test_junit4                 : "androidx.compose.ui:ui-test-junit4",
             ui_test_manifest               : "androidx.compose.ui:ui-test-manifest",
 
@@ -62,18 +64,18 @@ ext {
             // = 集成库 ( 非 BOM 管理, 带版本 ) =
             // ==============================
 
-            // Activity 的 Compose 集成 ( setContent / BackHandler / rememberLauncherForActivityResult ) https://mvnrepository.com/artifact/androidx.activity/activity-compose
+            // Activity 的 Compose 集成 ( 界面渲染与 Activity 结果回调 ) https://mvnrepository.com/artifact/androidx.activity/activity-compose
             activity_compose               : "androidx.activity:activity-compose:1.13.0",
-            // Lifecycle 的 Compose 集成 ( viewModel() 获取 ViewModel, collectAsStateWithLifecycle() 感知生命周期 ) https://mvnrepository.com/artifact/androidx.lifecycle
+            // Compose ViewModel 与生命周期感知的状态收集 https://mvnrepository.com/artifact/androidx.lifecycle
             lifecycle_viewmodel_compose    : "androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0",
             lifecycle_runtime_compose      : "androidx.lifecycle:lifecycle-runtime-compose:2.11.0",
-            // Compose 导航 ( NavHost / composable 路由 ) https://mvnrepository.com/artifact/androidx.navigation/navigation-compose
+            // Compose 路由与导航 ( NavHost, composable ) https://mvnrepository.com/artifact/androidx.navigation/navigation-compose
             navigation_compose             : "androidx.navigation:navigation-compose:2.9.8",
-            // Hilt 的 Compose ViewModel 注入 hiltViewModel() https://mvnrepository.com/artifact/androidx.hilt/hilt-lifecycle-viewmodel-compose
+            // 在 Compose 中用 hiltViewModel() 获取 Hilt 管理的 ViewModel https://mvnrepository.com/artifact/androidx.hilt/hilt-lifecycle-viewmodel-compose
             hilt_navigation_compose        : "androidx.hilt:hilt-lifecycle-viewmodel-compose:1.4.0",
-            // Paging 3 的 Compose 支持 collectAsLazyPagingItems() https://mvnrepository.com/artifact/androidx.paging/paging-compose
+            // Compose 分页列表 ( collectAsLazyPagingItems() ) https://mvnrepository.com/artifact/androidx.paging/paging-compose
             paging_compose                 : "androidx.paging:paging-compose:3.5.1",
-            // ConstraintLayout 的 Compose 版本 https://mvnrepository.com/artifact/androidx.constraintlayout/constraintlayout-compose
+            // Compose 约束布局 https://mvnrepository.com/artifact/androidx.constraintlayout/constraintlayout-compose
             constraintlayout_compose       : "androidx.constraintlayout:constraintlayout-compose:1.1.2",
             // Glance 用 Compose 风格 API 编写桌面小部件 https://mvnrepository.com/artifact/androidx.glance/glance-appwidget
             glance_appwidget               : "androidx.glance:glance-appwidget:1.1.1",
@@ -82,10 +84,10 @@ ext {
             // = Navigation 3 ( Compose 新一代导航 ) =
             // =====================================
 
-            // Navigation 3 ( Compose 专用, 需 compileSdk 36 ) https://mvnrepository.com/artifact/androidx.navigation3
+            // Navigation 3 的 Compose 导航运行时与 UI ( 需 compileSdk 36 ) https://mvnrepository.com/artifact/androidx.navigation3
             navigation3_runtime            : "androidx.navigation3:navigation3-runtime:1.1.6",
             navigation3_ui                 : "androidx.navigation3:navigation3-ui:1.1.6",
-            // Navigation 3 的 ViewModel 作用域集成
+            // 将 ViewModel 作用域绑定到 Navigation 3 导航条目 https://mvnrepository.com/artifact/androidx.lifecycle/lifecycle-viewmodel-navigation3
             lifecycle_viewmodel_navigation3: "androidx.lifecycle:lifecycle-viewmodel-navigation3:2.11.0",
     ]
 }

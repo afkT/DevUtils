@@ -14,9 +14,7 @@ ext {
                     // = Compose 常用工具 =
                     // ==================
 
-                    // Accompanist 的 Compose 扩展 https://github.com/google/accompanist
-                    // rememberPermissionState 处理运行时权限, rememberDrawablePainter 将 Drawable 用作 Compose Painter
-                    // Accompanist 已进入维护模式, 权限请求仍无官方 Compose 替代
+                    // Accompanist 的 Compose 权限与 Drawable 扩展 https://github.com/google/accompanist
                     accompanist_permissions    : "com.google.accompanist:accompanist-permissions:0.37.3",
                     accompanist_drawablepainter: "com.google.accompanist:accompanist-drawablepainter:0.37.3",
             ],
@@ -27,10 +25,10 @@ ext {
                     // = 第三方快捷开发库 =
                     // =================
 
-                    // Markdown 渲染 ( -android 为核心, -m3 提供 Material 3 默认样式 ) https://github.com/mikepenz/multiplatform-markdown-renderer
+                    // Compose Markdown 渲染 ( -android 为核心, -m3 提供 Material 3 默认样式 ) https://github.com/mikepenz/multiplatform-markdown-renderer
                     markdown_core  : "com.mikepenz:multiplatform-markdown-renderer-android:0.45.0",
                     markdown_m3    : "com.mikepenz:multiplatform-markdown-renderer-m3:0.45.0",
-                    // Compose WebView ( 已废弃的 Accompanist WebView 的延续 fork ) https://github.com/KevinnZou/compose-webview
+                    // 嵌入 Compose 界面的 WebView ( 延续已废弃的 Accompanist WebView ) https://github.com/KevinnZou/compose-webview
                     compose_webview: "io.github.kevinnzou:compose-webview:0.33.6",
             ],
 
@@ -40,9 +38,9 @@ ext {
                     // = UI 功能性组件 =
                     // ===============
 
-                    // 图表库 ( compose-m3 为 Material3 主题; 另有 compose / compose-m2 ) https://github.com/patrykandpatrick/vico
+                    // Vico Compose 图表组件 ( Material 3 ) https://github.com/patrykandpatrick/vico
                     vico_compose_m3 : "com.patrykandpatrick.vico:compose-m3:3.3.1",
-                    // 高度可定制日历 ( 月 / 周 / 年, View 版 CalendarView 的 Compose 替代 ) https://github.com/kizitonwose/Calendar
+                    // Compose 日历 ( 月, 周和年视图 ) https://github.com/kizitonwose/Calendar
                     calendar_compose: "com.kizitonwose.calendar:compose:2.10.1",
             ],
 
@@ -52,11 +50,11 @@ ext {
                     // = UI 效果组件 =
                     // =============
 
-                    // Shimmer 流光占位效果 https://github.com/valentinilk/compose-shimmer
+                    // Shimmer 加载占位动画 https://github.com/valentinilk/compose-shimmer
                     compose_shimmer: "com.valentinilk.shimmer:compose-shimmer:1.5.0",
-                    // 取色器 ( 从图片 / 色盘取色 ) https://github.com/skydoves/colorpicker-compose
+                    // Compose 取色器 ( 从图片或色盘取色 ) https://github.com/skydoves/colorpicker-compose
                     colorpicker    : "com.github.skydoves:colorpicker-compose:1.2.0",
-                    // LazyList / Grid 拖拽排序 https://github.com/Calvin-LL/Reorderable
+                    // Compose 列表与网格的拖拽排序 https://github.com/Calvin-LL/Reorderable
                     reorderable    : "sh.calvin.reorderable:reorderable:3.1.0",
             ],
 
@@ -66,7 +64,7 @@ ext {
                     // = 动画 =
                     // =======
 
-                    // Lottie 的 Compose 版本 ( 配合 deps_lib.anim_widget.lottie ) https://github.com/airbnb/lottie-android
+                    // Compose 播放 Lottie 动画 https://github.com/airbnb/lottie-android
                     lottie_compose: "com.airbnb.android:lottie-compose:6.7.1",
             ],
 
@@ -76,16 +74,15 @@ ext {
                     // = 图片加载、展示 =
                     // ===============
 
-                    // Coil 3 图片加载 https://github.com/coil-kt/coil
-                    // Compose 集成提供 AsyncImage / rememberAsyncImagePainter
+                    // Coil 3 图片加载与解码 https://github.com/coil-kt/coil
                     // 加载网络图片使用 OkHttp 模块, GIF 和 SVG 解码按需引入
                     coil_compose       : "io.coil-kt.coil3:coil-compose:3.6.1",
                     coil_network_okhttp: "io.coil-kt.coil3:coil-network-okhttp:3.6.1",
                     coil_gif           : "io.coil-kt.coil3:coil-gif:3.6.1",
                     coil_svg           : "io.coil-kt.coil3:coil-svg:3.6.1",
-                    // GlideImage 的 Compose 图片加载 ( 配合 deps_lib.common.glide, 仍为 beta ) https://github.com/bumptech/glide
+                    // Compose 使用 GlideImage 加载图片 https://github.com/bumptech/glide
                     glide_compose      : "com.github.bumptech.glide:compose:1.0.0-beta10",
-                    // 大图缩放 / 平移 ( 适配 Coil3, View 版 PhotoView 的 Compose 替代 ) https://github.com/saket/telephoto
+                    // Telephoto Compose 大图缩放与平移 ( Coil 3 ) https://github.com/saket/telephoto
                     telephoto          : "me.saket.telephoto:zoomable-image-coil3:0.19.0",
             ],
 

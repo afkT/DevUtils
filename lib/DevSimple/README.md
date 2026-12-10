@@ -1,7 +1,7 @@
 
 # DevSimple
 
-DevSimple 是 DevUtils 体系中面向 **Data Binding / MVVM** 的简单敏捷开发库，在 [DevBase](https://github.com/afkT/DevUtils/blob/master/lib/DevBase/README.md) 页面基类之上，提供大量 `app:binding_*` 布局绑定、**ViewTheme** 默认样式、Repository 模板与 LiveData / qualifies 等配套能力，与 [DevAssist](https://github.com/afkT/DevUtils/blob/master/lib/DevAssist/README.md)（业务实体与 Engine）、[DevEngine](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/README.md)（第三方框架解耦）分工协作：DevSimple 侧重 **View 层绑定与 XML 开发效率**。
+DevSimple 为 Android 敏捷开发提供基础封装，面向 **Data Binding / MVVM**。它在 [DevBase](https://github.com/afkT/DevUtils/blob/master/lib/DevBase/README.md) 页面基类之上，提供大量 `app:binding_*` 布局绑定、**ViewTheme** 默认样式、Repository 模板与 LiveData / qualifies 等配套能力，与 [DevAssist](https://github.com/afkT/DevUtils/blob/master/lib/DevAssist/README.md)（业务实体与 Engine）、[DevEngine](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/README.md)（第三方框架解耦）分工协作：DevSimple 侧重 **View 层绑定与 XML 开发效率**。
 
 ## 核心功能亮点
 
@@ -24,7 +24,7 @@ DevSimple 是 DevUtils 体系中面向 **Data Binding / MVVM** 的简单敏捷�
 ## Gradle
 
 ```gradle
-// DevSimple - 简单敏捷开发库 ( Data Binding、ViewTheme、MVVM 配套 )
+// DevSimple - Android 敏捷开发基础封装
 implementation 'io.github.afkt:DevSimple:1.0.8'
 ```
 

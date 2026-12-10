@@ -2,7 +2,7 @@
 ## Gradle
 
 ```gradle
-// DevDeprecated - Dev 系列库弃用代码统一存储库
+// DevDeprecated - 集中存放 Dev 系列已弃用代码
 implementation 'io.github.afkt:DevDeprecated:1.0.3'
 ```
 
@@ -24,7 +24,7 @@ implementation 'io.github.afkt:DevDeprecated:1.0.3'
 
 ## 初始化与事项
 
-- 该库属于 `Dev 系列库弃用代码统一存储库` 基于 **DevApp** 并迁移部分代码，直接使用即可，~~无需初始化~~
+- 该库集中存放 Dev 系列已弃用代码，包含从 **DevApp** 迁移的部分代码，可直接使用。
 
 - 因本人的时间与精力有限，故迁移部分代码至此，并推荐使用 Github 其他同功能优秀库。
 

@@ -2,7 +2,7 @@
 ## Gradle
 
 ```gradle
-// DevJava - Java 工具类库 ( 不依赖 android api )
+// DevJava - Java 工具类库 ( 不依赖 Android API )
 implementation 'io.github.afkt:DevJava:1.5.6'
 ```
 
@@ -35,7 +35,7 @@ implementation 'io.github.afkt:DevJava:1.5.6'
 
 - [Change Log](https://github.com/afkT/DevUtils/blob/master/lib/DevJava/CHANGELOG.md)
 
-- 该工具类不依赖 android api，属于 Java 工具类库
+- DevJava 不依赖 Android API，可用于 Java 项目。
 
 - 开启日志
 ```java

@@ -2,7 +2,7 @@
 ## Gradle
 
 ```gradle
-// DevEngine - 第三方框架解耦、一键替换第三方库、同类库多 Engine 组件化混合使用
+// DevEngine - 第三方库解耦与替换 ( 支持同类 Engine 混合使用 )
 implementation 'io.github.afkt:DevEngine:1.1.9'
 ```
 
@@ -59,7 +59,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 主要为了解决项目代码中**对第三方框架强依赖使用、以及部分功能版本适配。**
 
 通过实现对应功能模块 Engine 接口，实现对应的方法功能，
-**对外无需关注实现代码，直接通过 DevXXXEngine 进行调用，实现对第三方框架解耦、一键替换第三方库、同类库多 Engine 混合使用、以及部分功能适配 ( 如外部文件存储 MediaStore 全局适配 ) 等**
+**对外无需关注实现代码，直接通过 DevXXXEngine 进行调用，实现第三方库解耦与替换、同类 Engine 混合使用以及部分功能适配 ( 如外部文件存储 MediaStore 全局适配 ) 等**
 
 > 可通过 Key-Engine 实现对组件化、模块化各个 Module 使用同类型 Engine 不同库实现使用
 
@@ -94,7 +94,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [ZXing](https://github.com/zxing/zxing) 实现 [ZXingEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/barcode/engine_zxing.kt)
+* 依赖 [ZXing 二维码与条形码处理](https://github.com/zxing/zxing) 实现 [ZXingEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/barcode/engine_zxing.kt)
 
 
 ### Cache 有效期键值对缓存 - [包目录](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/cache)
@@ -117,7 +117,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [LiveEventBus 消息总线](https://github.com/michaellee123/LiveEventBus)
+* 依赖 [LiveEventBus 基于 LiveData 的消息总线 ( michaellee123 分支 )](https://github.com/michaellee123/LiveEventBus)
   实现 [LiveEventBusEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/eventbus/engine_liveeventbus.kt)
 
 
@@ -125,7 +125,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [Glide 图片加载框架](https://github.com/bumptech/glide)
+* 依赖 [Glide 图片加载与缓存](https://github.com/bumptech/glide)
   实现 [GlideEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/image/engine_glide.kt)
 
 
@@ -133,10 +133,10 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [Gson](https://github.com/google/gson)
+* 依赖 [Gson JSON 序列化与反序列化](https://github.com/google/gson)
   实现 [GsonEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/json/engine_gson.kt)
 
-* 依赖 [Fastjson2](https://github.com/alibaba/fastjson2)
+* 依赖 [Fastjson2 JSON 序列化与反序列化](https://github.com/alibaba/fastjson2)
   实现 [FastjsonEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/json/engine_fastjson.kt)
 
 
@@ -144,7 +144,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [基于 mmap 的高性能通用 key-value 组件 MMKV](https://github.com/Tencent/MMKV/blob/master/README_CN.md)
+* 依赖 [MMKV 基于 mmap 的键值存储](https://github.com/Tencent/MMKV/blob/master/README_CN.md)
   实现 [MMKVKeyValueEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/keyvalue/engine_mmkv.kt)
 
 * 依赖 [DevApp SharedPreferences 封装](https://github.com/afkT/DevUtils/blob/master/lib/DevApp/src/main/java/dev/utils/app/share)
@@ -158,7 +158,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 * 依赖 [DevApp DevLogger](https://github.com/afkT/DevUtils/blob/master/lib/DevApp/src/main/java/dev/utils/app/logger)
   实现 [DevLoggerEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/log/engine_dev_logger.kt)
 
-* 依赖 [Timber](https://github.com/JakeWharton/timber)
+* 依赖 [Timber Android 日志封装](https://github.com/JakeWharton/timber)
   实现 [TimberEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/log/engine_timber_logger.kt)
 
 
@@ -166,7 +166,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [Android 平台下的图片选择器 PictureSelector](https://github.com/LuckSiege/PictureSelector)
+* 依赖 [PictureSelector 图片选择](https://github.com/LuckSiege/PictureSelector)
   实现 [PictureSelectorEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/media/engine_picture_selector.kt)
 
 
@@ -182,7 +182,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [DialogX 弹窗框架](https://github.com/kongzue/DialogX)
+* 依赖 [DialogX 可自定义的弹窗组件](https://github.com/kongzue/DialogX)
   实现 [DialogXPopNotificationEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/popnotification/engine_dialogx_popnotification.kt)
 
 
@@ -190,7 +190,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [DialogX 弹窗框架](https://github.com/kongzue/DialogX)
+* 依赖 [DialogX 可自定义的弹窗组件](https://github.com/kongzue/DialogX)
   实现 [DialogXPopTipEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/poptip/engine_dialogx_poptip.kt)
 
 
@@ -198,7 +198,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [SmartRefreshLayout 下拉刷新框架](https://github.com/scwang90/SmartRefreshLayout)
+* 依赖 [SmartRefreshLayout 下拉刷新与加载更多](https://github.com/scwang90/SmartRefreshLayout)
   实现 [SmartRefreshLayoutEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/refresh/engine_smart_refresh_layout.kt)
 
 
@@ -206,7 +206,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [TheRouter 动态路由框架](https://github.com/HuolalaTech/hll-wp-therouter-android)
+* 依赖 [TheRouter 路由](https://github.com/HuolalaTech/hll-wp-therouter-android)
   实现 [TheRouterEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/router/engine_therouter.kt)
 
 
@@ -223,7 +223,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [Toaster 吐司框架](https://github.com/getActivity/Toaster)
+* 依赖 [Toaster Toast 提示](https://github.com/getActivity/Toaster)
   实现 [ToasterEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/toast/engine_toaster.kt)
 
 
@@ -232,7 +232,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 可选实现方案：
 
 * 依赖 [System WebView](https://developer.android.com/reference/android/webkit/WebView)
-  与 [WebView Jetpack 组件 androidx.webkit](https://developer.android.com/jetpack/androidx/releases/webkit)
+  与 [AndroidX WebKit WebView 兼容 API](https://mvnrepository.com/artifact/androidx.webkit/webkit)
   实现 [WebViewEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/web/engine_webview.kt)
   ( androidx.webkit 能力通过 WebViewFeature 探测后调用 )
 

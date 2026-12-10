@@ -12,7 +12,7 @@
 ## Gradle
 
 ```gradle
-// DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
+// DevHttpManager - OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )
 implementation 'io.github.afkt:DevHttpManager:1.1.1'
 ```
 

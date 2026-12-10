@@ -1,7 +1,7 @@
 
 ## DevHttpCapture
 
-* 该库对使用 OkHttp 网络请求库的项目，提供 Http 抓包功能，并支持抓包数据加密存储。
+* DevHttpCapture 提供 OkHttp 抓包与可视化组件，支持加密存储抓包数据。
 
 * **并且是以 Module ( ModuleName Key ) 为基础，支持组件化不同 Module 各自的抓包功能**，支持实时开关抓包功能、可控 Http 拦截过滤器，并支持自定义数据转换。
 
@@ -20,11 +20,12 @@
 
 ```groovy
 dependencies {
-    // DevHttpCapture - OkHttp 抓包工具库
+    // DevHttpCapture - OkHttp 抓包与可视化组件
     implementation 'io.github.afkt:DevHttpCapture:1.2.2'
 
-    // DevHttpCaptureCompiler - OkHttp 抓包工具库 ( 可视化功能 )
+    // DevHttpCaptureCompiler - Debug 抓包可视化
     debugImplementation 'io.github.afkt:DevHttpCaptureCompiler:1.2.2'
+    // DevHttpCaptureCompilerRelease - Release 占位实现
     releaseImplementation 'io.github.afkt:DevHttpCaptureCompilerRelease:1.2.2'
 }
 ```

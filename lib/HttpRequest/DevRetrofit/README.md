@@ -11,13 +11,13 @@
 ## Gradle
 
 ```gradle
-// DevRetrofit - Retrofit + Kotlin Coroutines 封装
+// DevRetrofit - Retrofit 与 Kotlin 协程封装
 implementation 'io.github.afkt:DevRetrofit:1.1.0'
 ```
 
 ## 框架功能介绍
 
-DevRetrofit 基于 Retrofit + Kotlin Coroutines 进行封装的网络层封装库，
+DevRetrofit 封装 Retrofit 与 Kotlin 协程，
 针对 `CoroutineScope`、`ViewModel`、`Lifecycle`、`LifecycleOwner` 及 `LifecycleOwner` 实现类 ( `Activity`、`Fragment` 等 ) 封装快捷扩展函数。
 
 并对上述封装的请求方法扩展函数支持传入 `方法体`、`Callback`、`ResultCallback`。

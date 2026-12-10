@@ -32,52 +32,52 @@ ext {
             dev_app_versionCode                      : 253,
             dev_app_versionName                      : "2.5.3",
 
-            // DevAssist - 封装逻辑代码, 实现多个快捷功能辅助类、以及 Engine 兼容框架等
+            // DevAssist - 快捷功能辅助类与 Engine 兼容框架
             dev_assist_versionCode                   : 147,
             dev_assist_versionName                   : "1.4.7",
 
-            // DevBase - Base ( Activity、Fragment ) MVP、MVVM 基类库
+            // DevBase - Activity 和 Fragment 基类 ( MVP, MVVM )
             dev_base_versionCode                     : 123,
             dev_base_versionName                     : "1.2.3",
 
-            // DevEngine - 第三方框架解耦、一键替换第三方库、同类库多 Engine 组件化混合使用
+            // DevEngine - 第三方库解耦与替换 ( 支持同类 Engine 混合使用 )
             dev_engine_versionCode                   : 119,
             dev_engine_versionName                   : "1.1.9",
 
-            // DevSimple - 简单敏捷开发库
+            // DevSimple - Android 敏捷开发基础封装
             dev_simple_versionCode                   : 108,
             dev_simple_versionName                   : "1.0.8",
 
-            // DevWidget - 自定义 View UI 库
+            // DevWidget - Android 自定义 View 组件
             dev_widget_versionCode                   : 128,
             dev_widget_versionName                   : "1.2.8",
 
-            // DevRetrofit - Retrofit + Kotlin Coroutines 封装
+            // DevRetrofit - Retrofit 与 Kotlin 协程封装
             dev_retrofit_versionCode                 : 110,
             dev_retrofit_versionName                 : "1.1.0",
 
-            // DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
+            // DevHttpManager - OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )
             dev_http_manager_versionCode             : 111,
             dev_http_manager_versionName             : "1.1.1",
 
-            // DevHttpCapture - OkHttp 抓包工具库
+            // DevHttpCapture - OkHttp 抓包与可视化组件
             dev_http_capture_versionCode             : 122,
             dev_http_capture_versionName             : "1.2.2",
             dev_http_capture_compiler_version        : "1.2.2",
             dev_http_capture_compiler_release_version: "1.2.2",
 
-            // DevEnvironment - Android 环境配置切换库
+            // DevEnvironment - Android 环境配置切换
             dev_environment_versionCode              : 120,
             dev_environment_version                  : "1.2.0",
             dev_environment_base_version             : "1.2.0",
             dev_environment_compiler_version         : "1.2.0",
             dev_environment_compiler_release_version : "1.2.0",
 
-            // DevDeprecated - Dev 系列库弃用代码统一存储库
+            // DevDeprecated - 集中存放 Dev 系列已弃用代码
             dev_deprecated_versionCode               : 103,
             dev_deprecated_versionName               : "1.0.3",
 
-            // DevJava - Java 工具类库 ( 不依赖 android api )
+            // DevJava - Java 工具类库 ( 不依赖 Android API )
             dev_java_versionCode                     : 156,
             dev_java_version                         : "1.5.6",
     ]

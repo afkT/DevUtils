@@ -10,25 +10,25 @@ dependencies {
     // DevApp - Android 工具类库
     api project(':DevApp')
 
-    // DevAssist - 封装逻辑代码, 实现多个快捷功能辅助类、以及 Engine 兼容框架等
+    // DevAssist - 快捷功能辅助类与 Engine 兼容框架
     api project(':DevAssist')
 
-    // DevBase - Base ( Activity、Fragment ) MVP、MVVM 基类库
+    // DevBase - Activity 和 Fragment 基类 ( MVP, MVVM )
     api project(':DevBase')
 
-    // DevEngine - 第三方框架解耦、一键替换第三方库、同类库多 Engine 组件化混合使用
+    // DevEngine - 第三方库解耦与替换 ( 支持同类 Engine 混合使用 )
     api project(':DevEngine')
 
-    // DevSimple - 简单敏捷开发库
+    // DevSimple - Android 敏捷开发基础封装
     api project(':DevSimple')
 
-    // DevWidget - 自定义 View UI 库
+    // DevWidget - Android 自定义 View 组件
     api project(':DevWidget')
 
-    // DevRetrofit - Retrofit + Kotlin Coroutines 封装
+    // DevRetrofit - Retrofit 与 Kotlin 协程封装
     api project(':DevRetrofit')
 
-    // DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
+    // DevHttpManager - OkHttp 管理 ( Retrofit 多 BaseUrl 切换, 请求进度监听 )
     api project(':DevHttpManager')
 
     // DevHttpCapture - OkHttp 抓包与可视化组件
@@ -36,11 +36,11 @@ dependencies {
     debugImplementation project(':DevHttpCaptureCompiler')
     releaseImplementation project(':DevHttpCaptureCompilerRelease')
 
-    // DevEnvironment - Android 环境配置切换库
+    // DevEnvironment - Android 环境配置切换
     api project(':DevEnvironment')
     kaptDebug project(':DevEnvironmentCompiler') // debugAnnotationProcessor
     kaptRelease project(':DevEnvironmentCompilerRelease') // releaseAnnotationProcessor
 
-    // DevDeprecated - Dev 系列库弃用代码统一存储库
+    // DevDeprecated - 集中存放 Dev 系列已弃用代码
     api project(':DevDeprecated')
 }
