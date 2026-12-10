@@ -169,7 +169,7 @@ ext {
                     // APNG4Android Animated WebP 解码与播放 https://github.com/penfeizhou/APNG4Android/blob/master/README-zh_CN.md
                     awebp                 : "com.github.penfeizhou.android.animation:awebp:3.0.5",
                     // libpag PAG 动画渲染与播放 https://github.com/Tencent/libpag/blob/main/README.zh_CN.md
-                    pag                   : "com.tencent.tav:libpag:4.5.106",
+                    pag                   : "com.tencent.tav:libpag:4.5.102",
                     // android-gif-drawable GIF 动画解码与播放 https://github.com/koral--/android-gif-drawable
                     gifDrawable           : "pl.droidsonroids.gif:android-gif-drawable:1.2.32",
                     // RecyclerView 增删与列表项动画 https://github.com/wasabeef/recyclerview-animators
