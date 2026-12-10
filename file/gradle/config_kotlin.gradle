@@ -8,8 +8,9 @@ ext {
             // = kotlin =
             // ==========
 
-            // Kotlin JVM 编译元数据与标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin
+            // Kotlin JVM 元数据 https://mvnrepository.com/artifact/org.jetbrains.kotlin
             metadata  : "org.jetbrains.kotlin:kotlin-metadata-jvm:${versions.kotlin_version}",
+            // Kotlin 标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin
             stdlib    : "org.jetbrains.kotlin:kotlin-stdlib:${versions.kotlin_stdlib_version}",
             // Kotlin 协程核心库 https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
             coroutines: "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0",

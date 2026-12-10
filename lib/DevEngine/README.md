@@ -166,7 +166,7 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
-* 依赖 [PictureSelector 图片选择](https://github.com/LuckSiege/PictureSelector)
+* 依赖 [PictureSelector 图片选择 ( 核心库必需, 压缩、裁剪和自定义相机按需引入 )](https://github.com/LuckSiege/PictureSelector)
   实现 [PictureSelectorEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/media/engine_picture_selector.kt)
 
 
