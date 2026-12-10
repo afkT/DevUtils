@@ -84,7 +84,7 @@ DevHttpCaptureCompiler.removeUrlFunction(moduleName)
 
 ## DevHttpCapture API
 
-* **OkHttp 抓包工具库 ->** [DevHttpCapture.kt](https://github.com/afkT/DevUtils/blob/master/lib/HttpCapture/DevHttpCapture/src/main/java/dev/DevHttpCapture.kt#L47)
+* **OkHttp 抓包与可视化组件 ->** [DevHttpCapture.kt](https://github.com/afkT/DevUtils/blob/master/lib/HttpCapture/DevHttpCapture/src/main/java/dev/DevHttpCapture.kt#L47)
 
 | 方法                           | 注释                        |
 |:-----------------------------|:--------------------------|
@@ -196,7 +196,7 @@ DevHttpCaptureCompiler.removeUrlFunction(moduleName)
 
 ## DevHttpCaptureCompiler API ( 抓包可视化 )
 
-* **OkHttp 抓包工具库 ->** [DevHttpCaptureCompiler.kt](https://github.com/afkT/DevUtils/blob/master/lib/HttpCapture/DevHttpCaptureCompiler/src/main/java/dev/DevHttpCaptureCompiler.kt)
+* **OkHttp 抓包与可视化组件 ->** [DevHttpCaptureCompiler.kt](https://github.com/afkT/DevUtils/blob/master/lib/HttpCapture/DevHttpCaptureCompiler/src/main/java/dev/DevHttpCaptureCompiler.kt)
 
 | 方法                | 注释                 |
 |:------------------|:-------------------|

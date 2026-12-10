@@ -2,7 +2,7 @@
 
 ## DevEnvironment
 
-DevEnvironment 是一个 Android 环境配置切换库，运用 Java 注解、APT、反射等原理实现一键切换环境的工具库
+DevEnvironment 是一个用于 Android 环境配置切换的工具库，运用 Java 注解、APT、反射等原理实现一键切换环境
 
 
 ### 该库解决什么问题
