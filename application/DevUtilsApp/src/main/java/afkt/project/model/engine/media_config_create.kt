@@ -237,7 +237,7 @@ class OnPermissionDeniedListenerImpl : OnPermissionDeniedListener {
         XXPermissions.startPermissionActivity(
             fragment, PermissionLists.getCameraPermission(),
             object : OnPermissionCallback {
-                override fun onResult(
+                override fun onPermissionResult(
                     grantedList: List<IPermission>,
                     deniedList: List<IPermission>
                 ) {
@@ -265,7 +265,7 @@ class OnPermissionCallbackImpl(
     private val permissionArray: Array<out String>,
     private val call: OnRequestPermissionListener?
 ) : OnPermissionCallback {
-    override fun onResult(
+    override fun onPermissionResult(
         grantedList: List<IPermission?>,
         deniedList: List<IPermission?>
     ) {

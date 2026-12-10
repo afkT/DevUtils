@@ -18,24 +18,24 @@ ext {
             // Activity 生命周期与结果回调 https://mvnrepository.com/artifact/androidx.activity/activity
             activity                      : "androidx.activity:activity:1.13.0",
             // Fragment 页面管理与生命周期 https://mvnrepository.com/artifact/androidx.fragment/fragment
-            fragment                      : "androidx.fragment:fragment:1.9.0",
+            fragment                      : "androidx.fragment:fragment:1.9.1",
             // Navigation 页面导航 https://mvnrepository.com/artifact/androidx.navigation
-            navigation_fragment           : "androidx.navigation:navigation-fragment:2.10.0-rc01",
-            navigation_ui                 : "androidx.navigation:navigation-ui:2.10.0-rc01",
+            navigation_fragment           : "androidx.navigation:navigation-fragment:2.10.2",
+            navigation_ui                 : "androidx.navigation:navigation-ui:2.10.2",
             // AppCompat 界面与主题兼容 https://mvnrepository.com/artifact/androidx.appcompat
             appcompat                     : "androidx.appcompat:appcompat:1.8.0",
             appcompat_resources           : "androidx.appcompat:appcompat-resources:1.8.0",
             // Android 基础工具与兼容 API https://mvnrepository.com/artifact/androidx.core/core
-            core                          : "androidx.core:core:1.19.0",
+            core                          : "androidx.core:core:1.19.1",
             // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
-            lifecycle_runtime             : "androidx.lifecycle:lifecycle-runtime:2.11.0",
-            lifecycle_viewmodel           : "androidx.lifecycle:lifecycle-viewmodel:2.11.0",
-            lifecycle_livedata            : "androidx.lifecycle:lifecycle-livedata:2.11.0",
-            lifecycle_viewmodel_savedstate: "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.11.0",
-            lifecycle_service             : "androidx.lifecycle:lifecycle-service:2.11.0",
-            lifecycle_process             : "androidx.lifecycle:lifecycle-process:2.11.0",
+            lifecycle_runtime             : "androidx.lifecycle:lifecycle-runtime:2.11.1",
+            lifecycle_viewmodel           : "androidx.lifecycle:lifecycle-viewmodel:2.11.1",
+            lifecycle_livedata            : "androidx.lifecycle:lifecycle-livedata:2.11.1",
+            lifecycle_viewmodel_savedstate: "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.11.1",
+            lifecycle_service             : "androidx.lifecycle:lifecycle-service:2.11.1",
+            lifecycle_process             : "androidx.lifecycle:lifecycle-process:2.11.1",
             // AndroidX 空值、线程等约束注解 https://mvnrepository.com/artifact/androidx.annotation
-            "annotation"                  : "androidx.annotation:annotation:1.10.0",
+            "annotation"                  : "androidx.annotation:annotation:1.11.0",
             "annotation_experimental"     : "androidx.annotation:annotation-experimental:1.6.0",
             // App Startup 初始化应用组件 https://mvnrepository.com/artifact/androidx.startup/startup-runtime
             startup                       : "androidx.startup:startup-runtime:1.2.0",
@@ -73,33 +73,33 @@ ext {
             // WindowManager 折叠屏与多窗口布局适配 https://mvnrepository.com/artifact/androidx.window/window
             window                        : "androidx.window:window:1.5.1",
             // EmojiCompat 表情符号显示兼容 https://mvnrepository.com/artifact/androidx.emoji2/emoji2
-            emoji2                        : "androidx.emoji2:emoji2:1.6.0",
-            emoji2_views                  : "androidx.emoji2:emoji2-views:1.6.0",
-            emoji2_views_helper           : "androidx.emoji2:emoji2-views-helper:1.6.0",
+            emoji2                        : "androidx.emoji2:emoji2:1.7.0",
+            emoji2_views                  : "androidx.emoji2:emoji2-views:1.7.0",
+            emoji2_views_helper           : "androidx.emoji2:emoji2-views-helper:1.7.0",
             // Palette 从图片提取颜色 https://mvnrepository.com/artifact/androidx.palette/palette
             palette                       : "androidx.palette:palette:1.1.0",
             // DropHelper 拖放交互与高亮 https://mvnrepository.com/artifact/androidx.draganddrop/draganddrop
             draganddrop                   : "androidx.draganddrop:draganddrop:1.0.0",
             // PdfViewerFragment PDF 预览 https://mvnrepository.com/artifact/androidx.pdf/pdf-viewer-fragment
-            pdf_viewer_fragment           : "androidx.pdf:pdf-viewer-fragment:1.0.0-alpha19",
+            pdf_viewer_fragment           : "androidx.pdf:pdf-viewer-fragment:1.0.0-beta01",
 
             // ===============
             // = 数据与后台任务 =
             // ===============
 
             // 内存高效集合 ( ArrayMap / SparseArrayCompat / LruCache ) https://mvnrepository.com/artifact/androidx.collection/collection
-            collection                    : "androidx.collection:collection:1.6.0",
+            collection                    : "androidx.collection:collection:1.7.0",
             // SQLite 数据库访问 API https://mvnrepository.com/artifact/androidx.sqlite/sqlite
-            sqlite                        : "androidx.sqlite:sqlite:2.7.0", // 推荐使用 Room Jetpack 组件
+            sqlite                        : "androidx.sqlite:sqlite:2.7.1", // 推荐使用 Room Jetpack 组件
             // Room 3 SQLite 数据持久化库 https://mvnrepository.com/artifact/androidx.room3
-            room3_runtime                 : "androidx.room3:room3-runtime:3.0.1",
-            room3_compiler                : "androidx.room3:room3-compiler:3.0.1",
+            room3_runtime                 : "androidx.room3:room3-runtime:3.0.3",
+            room3_compiler                : "androidx.room3:room3-compiler:3.0.3",
             // Paging 3 分页加载 https://mvnrepository.com/artifact/androidx.paging/paging-runtime
-            paging                        : "androidx.paging:paging-runtime:3.5.1",
+            paging                        : "androidx.paging:paging-runtime:3.5.3",
             // WorkManager 后台任务调度 https://mvnrepository.com/artifact/androidx.work/work-runtime
-            work_runtime                  : "androidx.work:work-runtime:2.11.2",
+            work_runtime                  : "androidx.work:work-runtime:2.12.0",
             // DataStore 键值对持久化 https://mvnrepository.com/artifact/androidx.datastore/datastore-preferences
-            datastore_preferences         : "androidx.datastore:datastore-preferences:1.2.1",
+            datastore_preferences         : "androidx.datastore:datastore-preferences:1.3.0",
             // DocumentFile 文档树访问 ( SAF ) https://mvnrepository.com/artifact/androidx.documentfile/documentfile
             documentfile                  : "androidx.documentfile:documentfile:1.1.0",
 
@@ -110,25 +110,25 @@ ext {
             // Custom Tabs 应用内浏览器 https://mvnrepository.com/artifact/androidx.browser/browser
             browser                       : "androidx.browser:browser:1.10.0",
             // AndroidX WebKit WebView 兼容 API https://mvnrepository.com/artifact/androidx.webkit/webkit
-            webkit                        : "androidx.webkit:webkit:1.17.0",
+            webkit                        : "androidx.webkit:webkit:1.18.0",
             // 图片 EXIF 标记读写 https://mvnrepository.com/artifact/androidx.exifinterface/exifinterface
             exifinterface                 : "androidx.exifinterface:exifinterface:1.4.2",
             // CameraX 相机预览、拍照与录像 https://mvnrepository.com/artifact/androidx.camera
-            camerax                       : "androidx.camera:camera-camera2:1.7.0-alpha03",
-            camerax_lifecycle             : "androidx.camera:camera-lifecycle:1.7.0-alpha03",
-            camerax_core                  : "androidx.camera:camera-core:1.7.0-alpha03",
-            camerax_view                  : "androidx.camera:camera-view:1.7.0-alpha03",
-            camerax_video                 : "androidx.camera:camera-video:1.7.0-alpha03",
-            camerax_extensions            : "androidx.camera:camera-extensions:1.7.0-alpha03",
+            camerax                       : "androidx.camera:camera-camera2:1.7.0",
+            camerax_lifecycle             : "androidx.camera:camera-lifecycle:1.7.0",
+            camerax_core                  : "androidx.camera:camera-core:1.7.0",
+            camerax_view                  : "androidx.camera:camera-view:1.7.0",
+            camerax_video                 : "androidx.camera:camera-video:1.7.0",
+            camerax_extensions            : "androidx.camera:camera-extensions:1.7.0",
             // Media3 音视频播放与媒体会话 https://mvnrepository.com/artifact/androidx.media3
-            media3_exoplayer              : "androidx.media3:media3-exoplayer:1.11.0",
-            media3_ui                     : "androidx.media3:media3-ui:1.11.0",
-            media3_session                : "androidx.media3:media3-session:1.11.0",
-            media3_common                 : "androidx.media3:media3-common:1.11.0",
+            media3_exoplayer              : "androidx.media3:media3-exoplayer:1.11.1",
+            media3_ui                     : "androidx.media3:media3-ui:1.11.1",
+            media3_session                : "androidx.media3:media3-session:1.11.1",
+            media3_common                 : "androidx.media3:media3-common:1.11.1",
             // MediaRouter 媒体路由与投屏 https://mvnrepository.com/artifact/androidx.mediarouter/mediarouter
-            mediarouter                   : "androidx.mediarouter:mediarouter:1.8.1",
+            mediarouter                   : "androidx.mediarouter:mediarouter:1.9.0",
             // BiometricPrompt 生物识别 ( 指纹 / 人脸 ) https://mvnrepository.com/artifact/androidx.biometric/biometric
-            biometric                     : "androidx.biometric:biometric:1.1.0",
+            biometric                     : "androidx.biometric:biometric:1.4.0",
             // Credential Manager 登录凭据管理 ( 密码 / Passkey / 联合登录 ) https://mvnrepository.com/artifact/androidx.credentials
             credentials                   : "androidx.credentials:credentials:1.6.0",
             credentials_play_services     : "androidx.credentials:credentials-play-services-auth:1.6.0",
@@ -140,8 +140,8 @@ ext {
             // ========
 
             // Dagger Hilt Android 依赖注入 https://github.com/google/dagger
-            hilt_android                  : "com.google.dagger:hilt-android:2.60.1",
-            hilt_android_compiler         : "com.google.dagger:hilt-compiler:2.60.1",
+            hilt_android                  : "com.google.dagger:hilt-android:2.61",
+            hilt_android_compiler         : "com.google.dagger:hilt-compiler:2.61",
             // AndroidX Hilt 集成 Navigation 和 WorkManager https://mvnrepository.com/artifact/androidx.hilt
             hilt_navigation_fragment      : "androidx.hilt:hilt-navigation-fragment:1.4.0",
             hilt_work                     : "androidx.hilt:hilt-work:1.4.0",

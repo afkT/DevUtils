@@ -20,7 +20,7 @@ ext {
             // ==========
 
             // Compose BOM 统一管理 Compose 组件版本 https://mvnrepository.com/artifact/androidx.compose/compose-bom
-            bom                            : "androidx.compose:compose-bom:2026.08.00",
+            bom                            : "androidx.compose:compose-bom:2026.12.00",
 
             // - 以下 androidx.compose.* 由 BOM 统一版本, 不写版本号 -
 
@@ -66,27 +66,27 @@ ext {
             // Activity 的 Compose 集成 ( 界面渲染与 Activity 结果回调 ) https://mvnrepository.com/artifact/androidx.activity/activity-compose
             activity_compose               : "androidx.activity:activity-compose:1.13.0",
             // Compose ViewModel 与生命周期感知的状态收集 https://mvnrepository.com/artifact/androidx.lifecycle
-            lifecycle_viewmodel_compose    : "androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0",
-            lifecycle_runtime_compose      : "androidx.lifecycle:lifecycle-runtime-compose:2.11.0",
+            lifecycle_viewmodel_compose    : "androidx.lifecycle:lifecycle-viewmodel-compose:2.11.1",
+            lifecycle_runtime_compose      : "androidx.lifecycle:lifecycle-runtime-compose:2.11.1",
             // Compose 路由与导航 ( NavHost, composable ) https://mvnrepository.com/artifact/androidx.navigation/navigation-compose
-            navigation_compose             : "androidx.navigation:navigation-compose:2.9.8",
+            navigation_compose             : "androidx.navigation:navigation-compose:2.10.2",
             // 在 Compose 中用 hiltViewModel() 获取 Hilt 管理的 ViewModel https://mvnrepository.com/artifact/androidx.hilt/hilt-lifecycle-viewmodel-compose
             hilt_navigation_compose        : "androidx.hilt:hilt-lifecycle-viewmodel-compose:1.4.0",
             // Compose 分页列表 ( collectAsLazyPagingItems() ) https://mvnrepository.com/artifact/androidx.paging/paging-compose
-            paging_compose                 : "androidx.paging:paging-compose:3.5.1",
+            paging_compose                 : "androidx.paging:paging-compose:3.5.3",
             // Compose 约束布局 https://mvnrepository.com/artifact/androidx.constraintlayout/constraintlayout-compose
             constraintlayout_compose       : "androidx.constraintlayout:constraintlayout-compose:1.1.2",
             // Glance 用 Compose 风格 API 编写桌面小部件 https://mvnrepository.com/artifact/androidx.glance/glance-appwidget
-            glance_appwidget               : "androidx.glance:glance-appwidget:1.1.1",
+            glance_appwidget               : "androidx.glance:glance-appwidget:1.2.0",
 
             // =====================================
             // = Navigation 3 ( Compose 新一代导航 ) =
             // =====================================
 
             // Navigation 3 的 Compose 导航运行时与 UI ( 需 compileSdk 36 ) https://mvnrepository.com/artifact/androidx.navigation3
-            navigation3_runtime            : "androidx.navigation3:navigation3-runtime:1.1.6",
-            navigation3_ui                 : "androidx.navigation3:navigation3-ui:1.1.6",
+            navigation3_runtime            : "androidx.navigation3:navigation3-runtime:1.2.2",
+            navigation3_ui                 : "androidx.navigation3:navigation3-ui:1.2.2",
             // 将 ViewModel 作用域绑定到 Navigation 3 导航条目 https://mvnrepository.com/artifact/androidx.lifecycle/lifecycle-viewmodel-navigation3
-            lifecycle_viewmodel_navigation3: "androidx.lifecycle:lifecycle-viewmodel-navigation3:2.11.0",
+            lifecycle_viewmodel_navigation3: "androidx.lifecycle:lifecycle-viewmodel-navigation3:2.11.1",
     ]
 }

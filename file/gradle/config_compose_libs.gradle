@@ -26,8 +26,8 @@ ext {
                     // =================
 
                     // Compose Markdown 渲染 ( -android 为核心, -m3 提供 Material 3 默认样式 ) https://github.com/mikepenz/multiplatform-markdown-renderer
-                    markdown_core  : "com.mikepenz:multiplatform-markdown-renderer-android:0.45.0",
-                    markdown_m3    : "com.mikepenz:multiplatform-markdown-renderer-m3:0.45.0",
+                    markdown_core  : "com.mikepenz:multiplatform-markdown-renderer-android:0.46.0",
+                    markdown_m3    : "com.mikepenz:multiplatform-markdown-renderer-m3:0.46.0",
                     // 嵌入 Compose 界面的 WebView ( 延续已废弃的 Accompanist WebView ) https://github.com/KevinnZou/compose-webview
                     compose_webview: "io.github.kevinnzou:compose-webview:0.33.6",
             ],
@@ -39,9 +39,11 @@ ext {
                     // ===============
 
                     // Vico Compose 图表组件 ( Material 3 ) https://github.com/patrykandpatrick/vico
-                    vico_compose_m3 : "com.patrykandpatrick.vico:compose-m3:3.3.1",
+                    vico_compose_m3  : "com.patrykandpatrick.vico:compose-m3:3.4.0",
                     // Compose 日历 ( 月, 周和年视图 ) https://github.com/kizitonwose/Calendar
-                    calendar_compose: "com.kizitonwose.calendar:compose:2.10.1",
+                    calendar_compose : "com.kizitonwose.calendar:compose:2.10.1",
+                    // FloatingX 浮窗的 Compose 内容 https://github.com/Petterpx/FloatingX
+                    floatingx_compose: "io.github.petterpx:floatingx-compose:3.0.0",
             ],
 
             "ui_widget"     : [
@@ -53,7 +55,7 @@ ext {
                     // Shimmer 加载占位动画 https://github.com/valentinilk/compose-shimmer
                     compose_shimmer: "com.valentinilk.shimmer:compose-shimmer:1.5.0",
                     // Compose 取色器 ( 从图片或色盘取色 ) https://github.com/skydoves/colorpicker-compose
-                    colorpicker    : "com.github.skydoves:colorpicker-compose:1.2.0",
+                    colorpicker    : "com.github.skydoves:colorpicker-compose:1.3.0",
                     // Compose 列表与网格的拖拽排序 https://github.com/Calvin-LL/Reorderable
                     reorderable    : "sh.calvin.reorderable:reorderable:3.1.0",
             ],
@@ -75,12 +77,12 @@ ext {
                     // ===============
 
                     // Coil 3 图片加载与解码 ( 网络图片使用 OkHttp 模块 ) https://github.com/coil-kt/coil
-                    coil_compose       : "io.coil-kt.coil3:coil-compose:3.6.1",
-                    coil_network_okhttp: "io.coil-kt.coil3:coil-network-okhttp:3.6.1",
-                    coil_gif           : "io.coil-kt.coil3:coil-gif:3.6.1",
-                    coil_svg           : "io.coil-kt.coil3:coil-svg:3.6.1",
+                    coil_compose       : "io.coil-kt.coil3:coil-compose:3.7.0",
+                    coil_network_okhttp: "io.coil-kt.coil3:coil-network-okhttp:3.7.0",
+                    coil_gif           : "io.coil-kt.coil3:coil-gif:3.7.0",
+                    coil_svg           : "io.coil-kt.coil3:coil-svg:3.7.0",
                     // Compose 使用 GlideImage 加载图片 https://github.com/bumptech/glide
-                    glide_compose      : "com.github.bumptech.glide:compose:1.0.0-beta10",
+                    glide_compose      : "com.github.bumptech.glide:compose:1.0.0-beta11",
                     // Telephoto Compose 大图缩放与平移 ( Coil 3 ) https://github.com/saket/telephoto
                     telephoto          : "me.saket.telephoto:zoomable-image-coil3:0.19.0",
             ],

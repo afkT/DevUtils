@@ -98,7 +98,7 @@ open class AppFragment<VDB : ViewDataBinding, VM : AppViewModel> :
     ) {
         // 设置右边切换按钮
         titleBar()?.apply {
-            rightTitle = title
+            setRightTitle(title)
             rightView.setOnClickListener(listener)
         }
     }
