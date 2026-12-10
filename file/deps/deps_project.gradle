@@ -36,8 +36,6 @@ dependencies {
 
     // StickyDecoration RecyclerView 分组标题吸顶 https://github.com/Gavin-ZYX/StickyDecoration
     api deps_lib.ui_widget.stickyDecoration
-    // LoadingDrawable 加载动画 https://github.com/elmliu/LoadingDrawable
-    api deps_lib.ui_widget.loading_drawable
     // SimpleRatingBar 自定义评分控件 https://github.com/williamyyu/SimpleRatingBar
     api deps_lib.ui_widget.simple_ratingbar
 

@@ -307,7 +307,7 @@ public final class ActivityLifecycleAssist {
                 @SuppressLint("PrivateApi")
                 Class<?> activityThreadClass = Class.forName("android.app.ActivityThread");
                 Object activityThread  = activityThreadClass.getMethod("currentActivityThread").invoke(null);
-                Field  activitiesField = activityThreadClass.getDeclaredField("mActivityLists");
+                Field  activitiesField = activityThreadClass.getDeclaredField("mActivities");
                 activitiesField.setAccessible(true);
                 Map<?, ?> activities = (Map<?, ?>) activitiesField.get(activityThread);
                 if (activities == null) return null;

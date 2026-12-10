@@ -149,8 +149,6 @@ ext {
                     stickyDecoration    : "com.github.Gavin-ZYX:StickyDecoration:1.6.1",
                     // GroupedRecyclerViewAdapter 分组列表与悬浮吸顶 https://github.com/donkingliang/GroupedRecyclerViewAdapter
                     grouped_adapter     : "com.github.donkingliang:GroupedRecyclerViewAdapter:2.4.3",
-                    // LoadingDrawable 加载动画 https://github.com/elmliu/LoadingDrawable
-                    loading_drawable    : "com.github.elmliu:loadingdrawable:1.0",
                     // SimpleRatingBar 自定义评分控件 https://github.com/williamyyu/SimpleRatingBar
                     simple_ratingbar    : "com.github.williamyyu:SimpleRatingBar:1.5.1",
             ],

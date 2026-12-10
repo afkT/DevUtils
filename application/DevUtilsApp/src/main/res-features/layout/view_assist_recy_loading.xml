@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<app.dinus.com.loadingdrawable.LoadingView xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/vid_loading"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/colorPrimary"
-    app:loading_renderer="CoolWaitLoadingRenderer" />
+    android:background="@color/colorPrimary">
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        app:indicatorColor="@color/white"
+        app:indicatorSize="@dimen/dp_48"
+        app:trackCornerRadius="@dimen/dp_2"
+        app:trackThickness="@dimen/dp_4" />
+</FrameLayout>
