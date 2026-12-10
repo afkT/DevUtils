@@ -21,9 +21,10 @@ dependencies {
     // = Dev 系列开发库 =
     // ================
 
-//    // DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
+    // DevHttpManager OkHttp 管理 ( Retrofit 多 BaseUrl 与进度监听 )
+    // Maven 依赖示例
 //    api deps.afkt.dev_http_manager
 
-    // DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
+    // 本地模块依赖
     api project(':DevHttpManager')
 }

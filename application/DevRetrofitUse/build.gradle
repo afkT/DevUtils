@@ -21,9 +21,10 @@ dependencies {
     // = Dev 系列开发库 =
     // ================
 
-//    // DevRetrofit - Retrofit + Kotlin Coroutines 封装
+    // DevRetrofit Retrofit 与 Kotlin 协程封装
+    // Maven 依赖示例
 //    api deps.afkt.dev_retrofit
 
-    // DevRetrofit - Retrofit + Kotlin Coroutines 封装
+    // 本地模块依赖
     api project(':DevRetrofit')
 }

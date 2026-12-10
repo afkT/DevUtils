@@ -57,7 +57,7 @@ dependencies {
     // = 常用开发组件 =
     // ==============
 
-    // MVVM Adapter Binding https://github.com/evant/binding-collection-adapter
+    // BindingCollectionAdapter 集合数据绑定 https://github.com/evant/binding-collection-adapter
     api deps_lib.common_widget.binding_collection_adapter
     api deps_lib.common_widget.binding_collection_adapter_recyclerview
     api deps_lib.common_widget.binding_collection_adapter_viewpager2

@@ -14,11 +14,10 @@ ext {
                     // = Compose 常用工具 =
                     // ==================
 
-                    // Accompanist ( Google 维护, 现为维护模式; 部分能力已并入官方 Compose, 但权限请求仍无官方替代 )
-                    // https://github.com/google/accompanist
-                    // 运行时权限请求 ( rememberPermissionState )
+                    // Accompanist 的 Compose 扩展 https://github.com/google/accompanist
+                    // rememberPermissionState 处理运行时权限, rememberDrawablePainter 将 Drawable 用作 Compose Painter
+                    // Accompanist 已进入维护模式, 权限请求仍无官方 Compose 替代
                     accompanist_permissions    : "com.google.accompanist:accompanist-permissions:0.37.3",
-                    // 将 Drawable 作为 Compose Painter 使用 ( rememberDrawablePainter )
                     accompanist_drawablepainter: "com.google.accompanist:accompanist-drawablepainter:0.37.3",
             ],
 
@@ -28,8 +27,8 @@ ext {
                     // = 第三方快捷开发库 =
                     // =================
 
-                    // https://github.com/mikepenz/multiplatform-markdown-renderer
-                    // Markdown 渲染 ( -android 为核心, 另需 -m3 提供 Material3 默认样式 )
+                    // Markdown 渲染 https://github.com/mikepenz/multiplatform-markdown-renderer
+                    // -android 为核心, -m3 提供 Material3 默认样式
                     markdown_core  : "com.mikepenz:multiplatform-markdown-renderer-android:0.45.0",
                     markdown_m3    : "com.mikepenz:multiplatform-markdown-renderer-m3:0.45.0",
                     // Compose WebView ( 已废弃的 Accompanist WebView 的延续 fork ) https://github.com/KevinnZou/compose-webview
@@ -78,17 +77,15 @@ ext {
                     // = 图片加载、展示 =
                     // ===============
 
-                    // https://github.com/coil-kt/coil
-                    // Coil 3 图片加载 ( Compose AsyncImage / rememberAsyncImagePainter )
+                    // Coil 3 图片加载 https://github.com/coil-kt/coil
+                    // Compose 集成提供 AsyncImage / rememberAsyncImagePainter
+                    // 加载网络图片使用 OkHttp 模块, GIF 和 SVG 解码按需引入
                     coil_compose       : "io.coil-kt.coil3:coil-compose:3.6.1",
-                    // Coil 网络层 ( OkHttp, 加载网络图片必需 )
                     coil_network_okhttp: "io.coil-kt.coil3:coil-network-okhttp:3.6.1",
-                    // Coil GIF 解码 ( 按需 )
                     coil_gif           : "io.coil-kt.coil3:coil-gif:3.6.1",
-                    // Coil SVG 解码 ( 按需 )
                     coil_svg           : "io.coil-kt.coil3:coil-svg:3.6.1",
-                    // Glide 的 Compose 集成 GlideImage ( 配合 deps_lib.common.glide, 官方仍为 beta )
-                    // https://github.com/bumptech/glide
+                    // Glide 的 Compose 集成 GlideImage https://github.com/bumptech/glide
+                    // 配合 deps_lib.common.glide 使用, Compose 集成仍为 beta
                     glide_compose      : "com.github.bumptech.glide:compose:1.0.0-beta10",
                     // 大图缩放 / 平移 ( 适配 Coil3, View 版 PhotoView 的 Compose 替代 ) https://github.com/saket/telephoto
                     telephoto          : "me.saket.telephoto:zoomable-image-coil3:0.19.0",
@@ -100,8 +97,8 @@ ext {
                     // = 路由、导航 =
                     // ============
 
-                    // https://github.com/raamcosta/compose-destinations
-                    // 注解式类型安全 Compose 导航 ( 基于 KSP, 封装 navigation-compose ); ksp 为处理器, bottom-sheet 为底部弹窗目的地 ( 可选 )
+                    // 注解式类型安全 Compose 导航 https://github.com/raamcosta/compose-destinations
+                    // 基于 KSP 封装 navigation-compose, ksp 为处理器, bottom-sheet 为可选的底部弹窗目的地
                     destinations_core        : "io.github.raamcosta.compose-destinations:core:2.3.0",
                     destinations_bottom_sheet: "io.github.raamcosta.compose-destinations:bottom-sheet:2.3.0",
                     destinations_ksp         : "io.github.raamcosta.compose-destinations:ksp:2.3.0",

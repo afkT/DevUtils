@@ -21,15 +21,14 @@ dependencies {
     // = Dev 系列开发库 =
     // ================
 
-//    // DevHttpCapture - OkHttp 抓包工具库
+    // DevHttpCapture OkHttp 抓包与可视化组件
+    // Maven 依赖示例
 //    api deps.afkt.dev_http_capture
-//    // DevHttpCaptureCompiler - OkHttp 抓包工具库 ( 可视化功能 )
 //    debugImplementation deps.afkt.dev_http_capture_compiler
 //    releaseImplementation deps.afkt.dev_http_capture_compiler_release
 
-    // DevHttpCapture - OkHttp 抓包工具库
+    // 本地模块依赖
     api project(':DevHttpCapture')
-    // DevHttpCaptureCompiler - OkHttp 抓包工具库 ( 可视化功能 )
     debugImplementation project(':DevHttpCaptureCompiler')
     releaseImplementation project(':DevHttpCaptureCompilerRelease')
 }

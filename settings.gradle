@@ -1,5 +1,5 @@
 plugins {
-    // https://github.com/gradle/foojay-toolchains
+    // Foojay Java 工具链解析 https://github.com/gradle/foojay-toolchains
     id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
 }
 

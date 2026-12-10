@@ -55,9 +55,9 @@ ext {
             // SplashScreen 启动页兼容 API https://developer.android.com/develop/ui/views/launch/splash-screen
             core_splashscreen             : "androidx.core:core-splashscreen:1.2.0",
 
-            // ==============
+            // ============
             // = 界面与动效 =
-            // ==============
+            // ============
 
             // CoordinatorLayout https://mvnrepository.com/artifact/androidx.coordinatorlayout/coordinatorlayout
             coordinatorlayout             : "androidx.coordinatorlayout:coordinatorlayout:1.3.0",
@@ -89,9 +89,9 @@ ext {
             // PDF 预览 PdfViewerFragment https://mvnrepository.com/artifact/androidx.pdf/pdf-viewer-fragment
             pdf_viewer_fragment           : "androidx.pdf:pdf-viewer-fragment:1.0.0-alpha19",
 
-            // ==================
+            // ===============
             // = 数据与后台任务 =
-            // ==================
+            // ===============
 
             // DataStore 键值对存储 https://mvnrepository.com/artifact/androidx.datastore/datastore-preferences
             datastore_preferences         : "androidx.datastore:datastore-preferences:1.2.1",
@@ -101,15 +101,15 @@ ext {
             documentfile                  : "androidx.documentfile:documentfile:1.1.0",
             // SQLite 数据库访问接口 https://mvnrepository.com/artifact/androidx.sqlite/sqlite
             sqlite                        : "androidx.sqlite:sqlite:2.7.0", // 推荐使用 Room Jetpack 组件
-            // Room 3.0 ( DAO 全 suspend/Flow ) https://mvnrepository.com/artifact/androidx.room3
+            // Room 持久化数据库 https://mvnrepository.com/artifact/androidx.room3
             room3_runtime                 : "androidx.room3:room3-runtime:3.0.1",
             room3_compiler                : "androidx.room3:room3-compiler:3.0.1",
             // Paging 3 分页加载 https://mvnrepository.com/artifact/androidx.paging/paging-runtime
             paging                        : "androidx.paging:paging-runtime:3.5.1",
 
-            // ==================
+            // ===============
             // = 媒体与平台集成 =
-            // ==================
+            // ===============
 
             // Custom Tabs 应用内浏览器 https://mvnrepository.com/artifact/androidx.browser/browser
             browser                       : "androidx.browser:browser:1.10.0",

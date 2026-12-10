@@ -21,12 +21,13 @@ dependencies {
     // = Dev 系列开发库 =
     // ================
 
-//    // DevEnvironment - Android 环境配置切换库
+    // DevEnvironment Android 环境配置切换
+    // Maven 依赖示例
 //    api deps.afkt.dev_environment
 //    kaptDebug deps.afkt.dev_environment_compiler // debugAnnotationProcessor
 //    kaptRelease deps.afkt.dev_environment_compiler_release // releaseAnnotationProcessor
 
-    // DevEnvironment - Android 环境配置切换库
+    // 本地模块依赖
     api project(':DevEnvironment')
     kaptDebug project(':DevEnvironmentCompiler') // debugAnnotationProcessor
     kaptRelease project(':DevEnvironmentCompilerRelease') // releaseAnnotationProcessor

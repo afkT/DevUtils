@@ -20,11 +20,11 @@ android {
 def isPublishing = false
 
 dependencies {
-    // OkHttp3 网络请求框架 https://github.com/square/okhttp
+
+    // OkHttp HTTP 客户端 https://github.com/square/okhttp
     api deps_lib.common.okhttp3
-    // Retrofit 网络请求库  https://github.com/square/retrofit
+    // Retrofit HTTP API 接口与数据转换 https://github.com/square/retrofit
     api deps_lib.common.retrofit
-    // Retrofit Gson Converter  https://github.com/square/retrofit/blob/master/retrofit-converters/gson
     api deps_lib.common.retrofit_gson
 
     if (isPublishing) {

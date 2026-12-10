@@ -15,40 +15,38 @@ ext {
                     // ============
 
                     // https://mvnrepository.com/artifact/com.google.code.gson/gson
-                    // Gson https://github.com/google/gson
-                    gson              : "com.google.code.gson:gson:2.14.0",
+                    // Gson JSON 序列化与反序列化 https://github.com/google/gson
+                    gson             : "com.google.code.gson:gson:2.14.0",
                     // https://mvnrepository.com/artifact/com.alibaba.fastjson2/fastjson2
-                    // Fastjson2 https://github.com/alibaba/fastjson2
-                    fastjson2         : "com.alibaba.fastjson2:fastjson2:2.0.64",
-                    fastjson2_android : "com.alibaba.fastjson2:fastjson2:2.0.64.android8",
+                    // Fastjson2 JSON 序列化与反序列化 https://github.com/alibaba/fastjson2
+                    fastjson2        : "com.alibaba.fastjson2:fastjson2:2.0.64",
+                    fastjson2_android: "com.alibaba.fastjson2:fastjson2:2.0.64.android8",
                     // https://mvnrepository.com/artifact/com.github.bumptech.glide/glide
                     // Glide 图片加载框架 https://github.com/bumptech/glide
-                    glide             : "com.github.bumptech.glide:glide:5.0.9",
-                    glide_compiler    : "com.github.bumptech.glide:compiler:5.0.9",
+                    glide            : "com.github.bumptech.glide:glide:5.0.9",
+                    glide_compiler   : "com.github.bumptech.glide:compiler:5.0.9",
                     // 基于 mmap 的高性能通用 key-value 组件 https://github.com/Tencent/MMKV/blob/master/README_CN.md
-                    mmkv              : "com.tencent:mmkv:2.4.2",
+                    mmkv             : "com.tencent:mmkv:2.4.2",
                     // LiveEventBus 消息总线 https://github.com/michaellee123/LiveEventBus
-                    live_eventbus_fork: "com.github.michaellee123:LiveEventBus:1.8.14",
+                    live_eventbus    : "com.github.michaellee123:LiveEventBus:1.8.14",
                     // https://mvnrepository.com/artifact/com.squareup.okio/okio
-                    // okio https://github.com/square/okio
-                    okio              : "com.squareup.okio:okio:3.18.1",
+                    // Okio 字节流与文件 I/O https://github.com/square/okio
+                    okio             : "com.squareup.okio:okio:3.18.1",
                     // https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp
-                    // okhttp3 网络请求框架 https://github.com/square/okhttp
-                    okhttp3           : "com.squareup.okhttp3:okhttp:5.5.0",
+                    // OkHttp HTTP 客户端 https://github.com/square/okhttp
+                    okhttp3          : "com.squareup.okhttp3:okhttp:5.5.0",
                     // https://mvnrepository.com/artifact/com.squareup.retrofit2/retrofit
-                    // Retrofit 网络请求库  https://github.com/square/retrofit
-                    retrofit          : "com.squareup.retrofit2:retrofit:3.0.0",
-                    // Retrofit Gson Converter  https://github.com/square/retrofit/blob/master/retrofit-converters/gson
-                    retrofit_gson     : "com.squareup.retrofit2:converter-gson:3.0.0",
-                    // Retrofit Scalars Converter  https://github.com/square/retrofit/blob/master/retrofit-converters/scalars
-                    retrofit_scalars  : "com.squareup.retrofit2:converter-scalars:3.0.0",
+                    // Retrofit HTTP API 接口与数据转换 https://github.com/square/retrofit
+                    retrofit         : "com.squareup.retrofit2:retrofit:3.0.0",
+                    retrofit_gson    : "com.squareup.retrofit2:converter-gson:3.0.0",
+                    retrofit_scalars : "com.squareup.retrofit2:converter-scalars:3.0.0",
                     // https://mvnrepository.com/artifact/com.github.JessYanCoding/AndroidAutoSize
-                    // 今日头条屏幕适配方案终极版 https://github.com/JessYanCoding/AndroidAutoSize/blob/master/README-zh.md
-                    autosize          : "com.github.JessYanCoding:AndroidAutoSize:v1.2.1",
+                    // AndroidAutoSize 屏幕适配 https://github.com/JessYanCoding/AndroidAutoSize/blob/master/README-zh.md
+                    autosize         : "com.github.JessYanCoding:AndroidAutoSize:v1.2.1",
                     // XXPermissions 权限请求框架 https://github.com/getActivity/XXPermissions
-                    xxPermissions     : "com.github.getActivity:XXPermissions:28.2",
+                    xxPermissions    : "com.github.getActivity:XXPermissions:28.2",
                     // 设备兼容框架 https://github.com/getActivity/DeviceCompat
-                    deviceCompat      : "com.github.getActivity:DeviceCompat:2.6",
+                    deviceCompat     : "com.github.getActivity:DeviceCompat:2.6",
             ],
 
             "common_widget" : [
@@ -58,16 +56,16 @@ ext {
                     // ==============
 
                     // https://mvnrepository.com/artifact/me.tatarka.bindingcollectionadapter2/bindingcollectionadapter
-                    // MVVM Adapter Binding https://github.com/evant/binding-collection-adapter
+                    // BindingCollectionAdapter 集合数据绑定 https://github.com/evant/binding-collection-adapter
                     binding_collection_adapter             : "me.tatarka.bindingcollectionadapter2:bindingcollectionadapter:4.0.0",
                     binding_collection_adapter_recyclerview: "me.tatarka.bindingcollectionadapter2:bindingcollectionadapter-recyclerview:4.0.0",
                     binding_collection_adapter_viewpager2  : "me.tatarka.bindingcollectionadapter2:bindingcollectionadapter-viewpager2:4.0.0",
                     // BRV RecyclerView 适配器 ( 悬浮吸顶 ) https://github.com/liangjingkanji/BRV
                     brv_adapter                            : "com.github.liangjingkanji:BRV:1.6.1",
-                    // 多子 view 嵌套滚动通用解决方案 https://github.com/MFC-TEC/ELinkageScroll
-                    // WebView、RecyclerView 多布局连贯滑动 https://github.com/donkingliang/ConsecutiveScroller
+                    // ConsecutiveScroller WebView、RecyclerView 连贯滑动 https://github.com/donkingliang/ConsecutiveScroller
+                    // 相关多子 View 嵌套滚动方案 https://github.com/MFC-TEC/ELinkageScroll
                     consecutiveScroller                    : "com.github.donkingliang:ConsecutiveScroller:4.6.4",
-                    // 万能阴影布局 https://github.com/lihangleo2/ShadowLayout
+                    // ShadowLayout 阴影布局 https://github.com/lihangleo2/ShadowLayout
                     shadowLayout                           : "com.github.lihangleo2:ShadowLayout:3.4.6",
                     // Dialog 弹窗框架 https://github.com/kongzue/DialogX
                     dialogX                                : "com.github.kongzue.DialogX:DialogX:0.0.51.beta4",
@@ -78,13 +76,13 @@ ext {
                     // 悬浮窗框架 https://github.com/getActivity/EasyWindow
                     easyWindow                             : "com.github.getActivity:EasyWindow:15.8",
                     // https://mvnrepository.com/artifact/com.geyifeng.immersionbar/immersionbar
-                    // 状态栏框架 https://github.com/gyf-dev/ImmersionBar
+                    // ImmersionBar 沉浸式状态栏 https://github.com/gyf-dev/ImmersionBar
                     immersionBar                           : "com.geyifeng.immersionbar:immersionbar:3.3.3",
                     immersionBar_ktx                       : "com.geyifeng.immersionbar:immersionbar-ktx:3.3.3",
                     // 功能面板切换辅助 https://github.com/DSAppTeam/PanelSwitchHelper
                     panelSwitchHelper                      : "com.github.DSAppTeam:PanelSwitchHelper:v1.5.15",
                     // https://mvnrepository.com/artifact/io.github.scwang90/refresh-layout-kernel
-                    // 下拉刷新框架 https://github.com/scwang90/SmartRefreshLayout
+                    // SmartRefreshLayout 下拉刷新与加载更多 https://github.com/scwang90/SmartRefreshLayout
                     smartrefreshlayout                     : "io.github.scwang90:refresh-layout-kernel:3.0.0-alpha",
                     smartrefresh_header_classics           : "io.github.scwang90:refresh-header-classics:3.0.0-alpha", // 经典刷新头
                     smartrefresh_header_radar              : "io.github.scwang90:refresh-header-radar:3.0.0-alpha", // 雷达刷新头
@@ -102,13 +100,12 @@ ext {
                     // =================
 
                     // https://mvnrepository.com/artifact/com.github.lzyzsd/jsbridge
-                    // JS 交互框架 https://github.com/uknownothingsnow/JsBridge
+                    // JsBridge JavaScript 与 Android 交互 https://github.com/uknownothingsnow/JsBridge
                     jsBridge           : "com.github.lzyzsd:jsbridge:2.0.0",
                     // ZIP 压缩解压库 https://github.com/srikanth-lingala/zip4j
                     zip4j              : "net.lingala.zip4j:zip4j:2.11.6",
                     // https://mvnrepository.com/artifact/io.noties.markwon
-                    // https://noties.io/Markwon/docs/v4/install.html
-                    // Markdown 渲染框架 https://github.com/noties/Markwon
+                    // Markwon Markdown 渲染及扩展 https://github.com/noties/Markwon
                     markwon            : "io.noties.markwon:core:4.6.2",
                     markwon_image_glide: "io.noties.markwon:image-glide:4.6.2",
                     markwon_ext_latex  : "io.noties.markwon:ext-latex:4.6.2",
@@ -116,7 +113,7 @@ ext {
                     markwon_html       : "io.noties.markwon:html:4.6.2",
                     markwon_linkify    : "io.noties.markwon:linkify:4.6.2",
                     // https://mvnrepository.com/artifact/com.google.zxing
-                    // 二维码 ZXing https://github.com/zxing/zxing
+                    // ZXing 二维码与条形码处理 https://github.com/zxing/zxing
                     zxing_code         : "com.google.zxing:core:3.5.4",
                     zxing_android_code : "com.google.zxing:android-core:3.3.0",
                     // GSY 视频播放器 https://github.com/CarGuo/GSYVideoPlayer
@@ -129,21 +126,21 @@ ext {
                     // ====================
 
                     // https://mvnrepository.com/artifact/io.github.petterpx/floatingx
-                    // 悬浮窗解决方案 https://github.com/Petterpx/FloatingX
+                    // FloatingX 悬浮窗 https://github.com/Petterpx/FloatingX
                     floatingx                       : "io.github.petterpx:floatingx:3.0.0",
-                    // XPopup 基础库 EasyAdapter 使用了 kotlin-android-extensions-runtime 需自行忽略
-                    // 弹窗库 https://github.com/junixapp/XPopup
+                    // XPopup 弹窗库 https://github.com/junixapp/XPopup
+                    // 项目已统一排除 EasyAdapter 引入的 kotlin-android-extensions-runtime
                     xPopup                          : "com.github.li-xiaojun:XPopup:2.10.0",
                     // https://mvnrepository.com/artifact/com.github.xuexiangjys/XUpdate
-                    // 版本更新框架 https://github.com/xuexiangjys/XUpdate
+                    // XUpdate 应用版本更新 https://github.com/xuexiangjys/XUpdate
                     xupdate                         : "com.github.xuexiangjys:XUpdate:2.1.5",
-                    // Banner 库 https://github.com/youth5201314/banner
+                    // Banner 轮播组件 https://github.com/youth5201314/banner
                     banner                          : "io.github.youth5201314:banner:2.2.3",
                     // https://mvnrepository.com/artifact/com.drakeet.multitype/multitype
-                    // 多类型 ViewType Adapter https://github.com/drakeet/MultiType
+                    // MultiType 多类型列表适配器 https://github.com/drakeet/MultiType
                     multitype                       : "com.drakeet.multitype:multitype:4.3.0",
                     // https://mvnrepository.com/artifact/io.github.cymchad/BaseRecyclerViewAdapterHelper4
-                    // RecyclerView Adapter https://github.com/CymChad/BaseRecyclerViewAdapterHelper
+                    // BaseRecyclerViewAdapterHelper 列表适配器 https://github.com/CymChad/BaseRecyclerViewAdapterHelper
                     base_recyclerview_adapter_helper: "io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.4.1",
                     // 图表 https://github.com/PhilJay/MPAndroidChart
                     mpAndroidChart                  : "com.github.PhilJay:MPAndroidChart:v3.1.0",
@@ -151,26 +148,26 @@ ext {
                     calendarview                    : "com.haibin:calendarview:3.7.1",
                     // 滚轮选择库 https://github.com/Bigkoo/Android-PickerView
                     pickerview                      : "com.contrarywind:Android-PickerView:4.1.9",
-                    // GravitySnapHelper https://github.com/rubensousa/GravitySnapHelper
+                    // GravitySnapHelper RecyclerView 滚动对齐 https://github.com/rubensousa/GravitySnapHelper
                     gravity_snaphelper              : "com.github.rubensousa:gravitysnaphelper:2.3.0",
             ],
             "ui_widget"     : [
 
-                    // ===================
+                    // ==================
                     // = UI 效果相关组件库 =
-                    // ===================
+                    // ==================
 
                     // https://mvnrepository.com/artifact/com.mikhaellopez/circularprogressbar
-                    // 圆圈加载库 https://github.com/lopspower/CircularProgressBar
+                    // CircularProgressBar 环形进度条 https://github.com/lopspower/CircularProgressBar
                     circular_progressbar: "com.mikhaellopez:circularprogressbar:3.1.0",
                     // https://mvnrepository.com/artifact/com.facebook.shimmer/shimmer
-                    // 流光效果 View https://github.com/facebookarchive/shimmer-android
+                    // Shimmer 流光效果 https://github.com/facebookarchive/shimmer-android
                     shimmer             : "com.facebook.shimmer:shimmer:0.5.0",
-                    // https://mvnrepository.com/artifact/com.gavin.com.library/stickyDecoration
-                    // RecyclerView 实现顶部吸附效果 https://github.com/Gavin-ZYX/StickyDecoration
+                    // 旧版构件 https://mvnrepository.com/artifact/com.gavin.com.library/stickyDecoration
+                    // StickyDecoration RecyclerView 顶部吸附 https://github.com/Gavin-ZYX/StickyDecoration
                     stickyDecoration    : "com.github.Gavin-ZYX:StickyDecoration:1.6.1",
                     // https://mvnrepository.com/artifact/com.github.donkingliang/GroupedRecyclerViewAdapter
-                    // 悬浮吸顶分组 RecyclerView https://github.com/donkingliang/GroupedRecyclerViewAdapter
+                    // GroupedRecyclerViewAdapter 分组列表与悬浮吸顶 https://github.com/donkingliang/GroupedRecyclerViewAdapter
                     grouped_adapter     : "com.github.donkingliang:GroupedRecyclerViewAdapter:2.4.3",
                     // 加载动画效果 https://github.com/dinuscxj/LoadingDrawable
                     loading_drawable    : "com.github.elmliu:loadingdrawable:1.0",
@@ -185,7 +182,7 @@ ext {
 
                     // Android View 动画 https://github.com/daimajia/AndroidViewAnimations
                     yoyo                  : "com.daimajia.androidanimations:library:2.4@aar",
-                    // 动画库 https://github.com/airbnb/lottie-android
+                    // Lottie 矢量动画播放 https://github.com/airbnb/lottie-android
                     lottie                : "com.airbnb.android:lottie:6.7.1",
                     // Activity 跳转动画 https://github.com/skydoves/TransformationLayout
                     transformation_layout : "com.github.skydoves:transformationlayout:1.1.6",
@@ -195,7 +192,7 @@ ext {
                     pag                   : "com.tencent.tav:libpag:4.5.84",
                     // Gif 预览库 https://github.com/koral--/android-gif-drawable
                     gifDrawable           : "pl.droidsonroids.gif:android-gif-drawable:1.2.32",
-                    // https://github.com/wasabeef/recyclerview-animators
+                    // RecyclerView 增删与列表项动画 https://github.com/wasabeef/recyclerview-animators
                     recyclerview_animators: "jp.wasabeef:recyclerview-animators:4.0.2",
             ],
             "image_widget"  : [
@@ -205,19 +202,19 @@ ext {
                     // ===============
 
                     // https://mvnrepository.com/artifact/com.github.chrisbanes/PhotoView
-                    // 图片缩放 https://github.com/chrisbanes/PhotoView
+                    // PhotoView 图片手势缩放 https://github.com/chrisbanes/PhotoView
                     photoview               : "com.github.chrisbanes:PhotoView:2.3.0",
                     // https://mvnrepository.com/artifact/top.zibin/Luban
                     // Luban 鲁班图片压缩 https://github.com/Curzibn/Luban
                     luban                   : "top.zibin:Luban:1.1.8",
                     // https://mvnrepository.com/artifact/jp.co.cyberagent.android/gpuimage
-                    // GPU Filters https://github.com/cats-oss/android-gpuimage
+                    // GPUImage 图像滤镜 https://github.com/cats-oss/android-gpuimage
                     gpuimage                : "jp.co.cyberagent.android:gpuimage:2.1.0",
                     // https://mvnrepository.com/artifact/com.github.Othershe/CombineBitmap
-                    // 群聊组合头像 https://github.com/shehuan/CombineBitmap
+                    // CombineBitmap 群聊组合头像 https://github.com/shehuan/CombineBitmap
                     combineBitmap           : "com.github.Othershe:CombineBitmap:1.0.5",
                     // https://mvnrepository.com/artifact/jp.wasabeef/glide-transformations
-                    // Glide 图形库 https://github.com/wasabeef/glide-transformations
+                    // Glide 图片转换效果 https://github.com/wasabeef/glide-transformations
                     glide_transformations   : "jp.wasabeef:glide-transformations:4.3.0",
                     // 图片裁剪库 https://github.com/CanHub/Android-Image-Cropper
                     android_image_cropper   : "com.vanniktech:android-image-cropper:4.7.0",
@@ -227,14 +224,10 @@ ext {
                     ucrop                   : "com.github.yalantis:ucrop:2.2.11", // 轻量级通用解决方案
                     ucrop_native            : "com.github.yalantis:ucrop:2.2.11-native", // 手机原生功能支持
                     // https://mvnrepository.com/artifact/io.github.lucksiege/pictureselector
-                    // Android 平台下的图片选择器 https://github.com/LuckSiege/PictureSelector
-                    // PictureSelector 基础 ( 必须 )
+                    // PictureSelector 图片选择核心（必需），压缩、裁剪和自定义相机按需引入 https://github.com/LuckSiege/PictureSelector
                     pictureSelector         : "io.github.lucksiege:pictureselector:v3.11.2",
-                    // 图片压缩 ( 按需引入 )
                     pictureSelector_compress: "io.github.lucksiege:compress:v3.11.2",
-                    // 图片裁剪 ( 按需引入 )
                     pictureSelector_ucrop   : "io.github.lucksiege:ucrop:v3.11.2",
-                    // 自定义相机 ( 按需引入 )
                     pictureSelector_camerax : "io.github.lucksiege:camerax:v3.11.2",
             ],
             "profiler"      : [
@@ -246,14 +239,14 @@ ext {
                     // 微信开源的资源混淆库 AndResGuard https://github.com/shwenzhang/AndResGuard/blob/master/README.zh-cn.md
                     and_res_guard_gradle_plugin: "com.tencent.mm:AndResGuard-gradle-plugin:1.2.21",
                     // https://mvnrepository.com/artifact/com.tencent.bugly
-                    // Bugly https://bugly.qq.com
+                    // Bugly 崩溃上报 https://bugly.qq.com
                     bugly                      : "com.tencent.bugly:crashreport:4.1.9.3",
-                    // 饿了么 UETool https://github.com/eleme/UETool/blob/master/README_zh.md
+                    // UETool 界面调试 https://github.com/eleme/UETool/blob/master/README_zh.md
                     uetool                     : "com.github.eleme.UETool:uetool:1.3.4",
                     uetool_base                : "com.github.eleme.UETool:uetool-base:1.3.4",
                     uetool_no_op               : "com.github.eleme.UETool:uetool-no-op:1.3.4",
                     // https://mvnrepository.com/artifact/com.squareup.leakcanary/leakcanary-android
-                    // 内存检测工具 https://github.com/square/leakcanary
+                    // LeakCanary 内存泄漏检测 https://github.com/square/leakcanary
                     leakcanary                 : "com.squareup.leakcanary:leakcanary-android:3.0-alpha-9",
                     // 日志输出库 https://github.com/JakeWharton/timber
                     timber                     : "com.jakewharton.timber:timber:5.0.1",
@@ -266,23 +259,15 @@ ext {
                     // = 模块路由框架 =
                     // ==============
 
-                    // https://mvnrepository.com/artifact/com.alibaba/arouter-api
-                    // https://github.com/alibaba/ARouter/blob/master/README_CN.md
+                    // ARouter 路由 https://github.com/jadepeakpoet/ARouter
                     // ARouter 路由 https://github.com/alibaba/ARouter
-                    arouter_api          : "com.alibaba:arouter-api:1.5.2",
-                    arouter_compiler     : "com.alibaba:arouter-compiler:1.5.2",
-                    arouter_register     : "com.alibaba:arouter-register:1.0.2",
-                    // https://www.jitpack.io/#jadepeakpoet/ARouter
-                    // ARouter 路由 https://github.com/jadepeakpoet/ARouter/blob/develop/README_CN.md
-                    arouter_api_fork     : "com.github.jadepeakpoet.ARouter:arouter-api:1.0.3",
-                    arouter_compiler_fork: "com.github.jadepeakpoet.ARouter:arouter-compiler:1.0.3",
-                    arouter_register_fork: "com.github.jadepeakpoet.ARouter:arouter-register:1.0.3",
-                    // https://github.com/HuolalaTech/hll-wp-therouter-android/releases
-                    // https://github.com/HuolalaTech/hll-wp-therouter-android/blob/main/README_CN.md
+                    arouter_api     : "com.github.jadepeakpoet.ARouter:arouter-api:1.0.3",
+                    arouter_compiler: "com.github.jadepeakpoet.ARouter:arouter-compiler:1.0.3",
+                    arouter_register: "com.github.jadepeakpoet.ARouter:arouter-register:1.0.3",
                     // TheRouter 路由 https://github.com/HuolalaTech/hll-wp-therouter-android
-                    therouter_apt        : "cn.therouter:apt:1.4.0-rc1",
-                    therouter_router     : "cn.therouter:router:1.4.0-rc1",
-                    therouter_plugin     : "cn.therouter:plugin:1.4.0-rc1",
+                    therouter_apt   : "cn.therouter:apt:1.4.0-rc1",
+                    therouter_router: "cn.therouter:router:1.4.0-rc1",
+                    therouter_plugin: "cn.therouter:plugin:1.4.0-rc1",
             ],
             "database"      : [
 
@@ -290,16 +275,13 @@ ext {
                     // = 数据库相关 =
                     // ============
 
-                    // https://mvnrepository.com/artifact/androidx.room
-                    // Room 持久性库
-                    room_runtime          : "androidx.room:room-runtime:2.8.4",
-                    room_compiler         : "androidx.room:room-compiler:2.8.4",
-                    // https://mvnrepository.com/artifact/org.greenrobot
-                    // GreenDAO ORM 框架 https://github.com/greenrobot/greenDAO
+                    // Room 持久化数据库 https://mvnrepository.com/artifact/androidx.room3
+                    room3_runtime         : "androidx.room3:room3-runtime:3.0.1",
+                    room3_compiler        : "androidx.room3:room3-compiler:3.0.1",
+                    // greenDAO ORM 框架 https://github.com/greenrobot/greenDAO
                     greenDAO              : "org.greenrobot:greendao:3.3.0",
                     greenDAO_gradle_plugin: "org.greenrobot:greendao-gradle-plugin:3.3.1",
-                    // https://mvnrepository.com/artifact/net.zetetic/sqlcipher-android
-                    // SQLCipher for Android https://github.com/sqlcipher/sqlcipher-android
+                    // SQLCipher SQLite 数据库加密 https://github.com/sqlcipher/sqlcipher-android
                     sqlcipher             : "net.zetetic:sqlcipher-android:4.18.0",
             ],
 
@@ -309,15 +291,13 @@ ext {
                     // = 消息 / 长连接 =
                     // ===============
 
-                    // 基于 Eclipse Paho Android 的维护版：AndroidX、Android 13+ registerReceiver 标志位、Android 14 等
-                    // https://central.sonatype.com/artifact/io.github.mayzs/paho.mqtt.android
-                    // （官方 org.eclipse.paho.android.service:1.1.1 在 API 33+ 会因 AlarmPingSender 未声明 RECEIVER_* 崩溃）
-                    // MQTT 通讯库 https://github.com/mayzs/paho.mqtt.android
+                    // Eclipse Paho Android 维护版，兼容 AndroidX、Android 13+ registerReceiver 标志位及 Android 14 https://github.com/mayzs/paho.mqtt.android
+                    // Maven Central 构件 https://central.sonatype.com/artifact/io.github.mayzs/paho.mqtt.android
+                    // 原版 org.eclipse.paho.android.service:1.1.1 在 API 33+ 会因 AlarmPingSender 未声明 RECEIVER_* 崩溃
                     paho_mqtt_android   : "io.github.mayzs:paho.mqtt.android:1.2.7",
 
                     // https://mvnrepository.com/artifact/org.eclipse.paho
-                    // Eclipse Paho MQTT（Android Service + MQTTv3 客户端，与 EMQX MQTT 3.1.1 对齐）
-                    // MQTT 通讯库 https://github.com/eclipse-paho/paho.mqtt.android
+                    // Eclipse Paho MQTT（Android Service + MQTTv3 客户端，与 EMQX MQTT 3.1.1 对齐） https://github.com/eclipse-paho/paho.mqtt.android
                     paho_android_service: "org.eclipse.paho:org.eclipse.paho.android.service:1.1.1",
                     paho_client_mqttv3  : "org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.5",
             ],
@@ -327,14 +307,11 @@ ext {
                     // = AOP 面向切面 =
                     // ==============
 
-                    // https://mvnrepository.com/artifact/com.squareup/javapoet
-                    // JavaPoet 编译时代码生成 https://github.com/square/javapoet
+                    // JavaPoet 生成 Java 源码 https://github.com/square/javapoet
                     javapoet    : "com.squareup:javapoet:1.13.0",
-                    // https://mvnrepository.com/artifact/com.google.auto.service/auto-service
-                    // APT 编译时注解简化服务 https://github.com/google/auto
+                    // AutoService 生成服务提供者注册文件 https://github.com/google/auto
                     auto_service: "com.google.auto.service:auto-service:1.1.1",
-                    // https://mvnrepository.com/artifact/org.aspectj/aspectjrt
-                    // AOP 面向切面库 https://github.com/eclipse-aspectj/aspectj
+                    // AspectJ 面向切面编程运行库 https://github.com/eclipse-aspectj/aspectj
                     aspectj     : "org.aspectj:aspectjrt:1.9.25.1",
             ],
             "build_apk"     : [

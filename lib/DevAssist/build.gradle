@@ -19,7 +19,8 @@ android {
 def isPublishing = false
 
 dependencies {
-    // AndroidX Lifecycle LiveData
+
+    // Lifecycle 生命周期感知与状态管理 https://mvnrepository.com/artifact/androidx.lifecycle
     api deps_androidx.lifecycle_livedata
 
     if (isPublishing) {

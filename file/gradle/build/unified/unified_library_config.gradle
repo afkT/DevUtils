@@ -24,35 +24,27 @@ allprojects {
                     "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0",
                     // core
                     "androidx.core:core-ktx:1.19.0",
-                    // lifecycle_runtime
+                    // Lifecycle 生命周期感知与状态管理
                     "androidx.lifecycle:lifecycle-runtime-ktx:2.11.0",
-                    // lifecycle_viewmodel
                     "androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0",
-                    // lifecycle_livedata
                     "androidx.lifecycle:lifecycle-livedata-ktx:2.11.0",
-                    // lifecycle_viewmodel_savedstate
                     "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.11.0",
-                    // lifecycle_service
                     "androidx.lifecycle:lifecycle-service:2.11.0",
-                    // lifecycle_process
                     "androidx.lifecycle:lifecycle-process:2.11.0",
                     // activity
                     "androidx.activity:activity-ktx:1.13.0",
                     // fragment
                     "androidx.fragment:fragment-ktx:1.9.0",
-                    // navigation_fragment
+                    // Navigation 页面导航
                     "androidx.navigation:navigation-fragment:2.10.0-rc01",
-                    // navigation_ui
                     "androidx.navigation:navigation-ui:2.10.0-rc01",
                     // paging
                     "androidx.paging:paging-runtime:3.5.1",
-                    // room_runtime
+                    // Room 数据库访问
                     "androidx.room:room-runtime:2.8.4",
-                    // room_compiler
                     "androidx.room:room-compiler:2.8.4",
-                    // room3_runtime
+                    // Room 3 数据库访问
                     "androidx.room3:room3-runtime:3.0.1",
-                    // room3_compiler
                     "androidx.room3:room3-compiler:3.0.1",
                     // work_runtime
                     "androidx.work:work-runtime:2.11.2",
@@ -69,9 +61,8 @@ allprojects {
 
                     // = androidx =
 
-                    // appcompat
+                    // AppCompat 界面与主题兼容
                     "androidx.appcompat:appcompat:1.8.0",
-                    // appcompat_resources
                     "androidx.appcompat:appcompat-resources:1.8.0",
                     // recyclerview
                     "androidx.recyclerview:recyclerview:1.4.0",
@@ -85,29 +76,20 @@ allprojects {
                     "androidx.sqlite:sqlite:2.7.0",
                     // collection
                     "androidx.collection:collection:1.6.0",
-                    // annotation
+                    // AndroidX 空值、线程等约束注解
                     "androidx.annotation:annotation:1.10.0",
-                    // annotation_experimental
                     "androidx.annotation:annotation-experimental:1.6.0",
-                    // camerax
+                    // CameraX 各模块
                     "androidx.camera:camera-camera2:1.7.0-alpha03",
-                    // camerax_lifecycle
                     "androidx.camera:camera-lifecycle:1.7.0-alpha03",
-                    // camerax_core
                     "androidx.camera:camera-core:1.7.0-alpha03",
-                    // camerax_view
                     "androidx.camera:camera-view:1.7.0-alpha03",
-                    // camerax_video
                     "androidx.camera:camera-video:1.7.0-alpha03",
-                    // camerax_extensions
                     "androidx.camera:camera-extensions:1.7.0-alpha03",
-                    // media3_exoplayer
+                    // Media3 音视频播放
                     "androidx.media3:media3-exoplayer:1.11.0",
-                    // media3_ui
                     "androidx.media3:media3-ui:1.11.0",
-                    // media3_session
                     "androidx.media3:media3-session:1.11.0",
-                    // media3_common
                     "androidx.media3:media3-common:1.11.0",
                     // bluetooth
                     "androidx.bluetooth:bluetooth:1.0.0-alpha02",
@@ -115,9 +97,8 @@ allprojects {
                     "androidx.exifinterface:exifinterface:1.4.2",
                     // biometric
                     "androidx.biometric:biometric:1.1.0",
-                    // credentials
+                    // Credential Manager 统一登录
                     "androidx.credentials:credentials:1.6.0",
-                    // credentials_play_services
                     "androidx.credentials:credentials-play-services-auth:1.6.0",
                     // webkit
                     "androidx.webkit:webkit:1.17.0",
@@ -145,23 +126,18 @@ allprojects {
                     "androidx.slidingpanelayout:slidingpanelayout:1.2.0",
                     // draganddrop
                     "androidx.draganddrop:draganddrop:1.0.0",
-                    // emoji2
+                    // EmojiCompat 现代 emoji 兼容
                     "androidx.emoji2:emoji2:1.6.0",
-                    // emoji2_views
                     "androidx.emoji2:emoji2-views:1.6.0",
-                    // emoji2_views_helper
                     "androidx.emoji2:emoji2-views-helper:1.6.0",
                     // pdf_viewer_fragment
                     "androidx.pdf:pdf-viewer-fragment:1.0.0-alpha19",
-                    // hilt_android
+                    // Dagger Hilt 依赖注入
                     "com.google.dagger:hilt-android:2.60.1",
-                    // hilt_android_compiler
                     "com.google.dagger:hilt-compiler:2.60.1",
-                    // hilt_navigation_fragment
+                    // AndroidX Hilt 集成 Navigation 和 WorkManager
                     "androidx.hilt:hilt-navigation-fragment:1.4.0",
-                    // hilt_work
                     "androidx.hilt:hilt-work:1.4.0",
-                    // hilt_ext_compiler
                     "androidx.hilt:hilt-compiler:1.4.0",
                     // design
                     "com.google.android.material:material:1.14.0",

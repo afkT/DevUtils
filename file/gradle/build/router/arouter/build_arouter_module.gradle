@@ -10,6 +10,6 @@ kapt {
 dependencies {
 
     // ARouter 路由 https://github.com/alibaba/ARouter
-    api deps_lib.router.arouter_api // https://github.com/alibaba/ARouter/blob/master/README_CN.md
+    api deps_lib.router.arouter_api
     kapt deps_lib.router.arouter_compiler
 }

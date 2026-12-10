@@ -14,13 +14,15 @@ buildscript {
     }
 
     dependencies {
-        // https://mvnrepository.com/artifact/com.android.tools.build/gradle
+
+        // Android Gradle Plugin ( AGP ) https://mvnrepository.com/artifact/com.android.tools.build/gradle
+        // gradle-kotlin 提供 com.android.legacy-kapt, 用于 AGP 内置 Kotlin 下运行 KAPT
         classpath 'com.android.tools.build:gradle:9.5.3'
-        // AGP 内置 Kotlin 下替代 kotlin-kapt（提供 com.android.legacy-kapt 插件）
         classpath 'com.android.tools.build:gradle-kotlin:9.5.3'
-        // kotlin https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-gradle-plugin
+        // Kotlin Gradle 插件 https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-gradle-plugin
         classpath rootProject.ext.deps.build.kotlin_gradle_plugin
         // https://mvnrepository.com/artifact/com.vanniktech/gradle-maven-publish-plugin
+        // Maven Publish Plugin https://github.com/vanniktech/gradle-maven-publish-plugin
         classpath rootProject.ext.deps.build.gradle_maven_publish_plugin
     }
 }

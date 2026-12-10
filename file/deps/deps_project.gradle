@@ -5,7 +5,7 @@ dependencies {
     // = 常用开发库 =
     // ============
 
-    // 今日头条屏幕适配方案终极版 https://github.com/JessYanCoding/AndroidAutoSize/blob/master/README-zh.md
+    // AndroidAutoSize 屏幕适配 https://github.com/JessYanCoding/AndroidAutoSize/blob/master/README-zh.md
     api deps_lib.common.autosize
 
     // ==============
@@ -14,37 +14,37 @@ dependencies {
 
     // 标题栏框架 https://github.com/getActivity/TitleBar
     api deps_lib.common_widget.titleBar
-    // 万能阴影布局 https://github.com/lihangleo2/ShadowLayout
+    // ShadowLayout 阴影布局 https://github.com/lihangleo2/ShadowLayout
     api deps_lib.common_widget.shadowLayout
 
     // ====================
     // = UI 功能性相关组件库 =
     // ====================
 
-    // Banner 库 https://github.com/youth5201314/banner
+    // Banner 轮播组件 https://github.com/youth5201314/banner
     api deps_lib.feature_widget.banner
-    // 多类型 ViewType Adapter https://github.com/drakeet/MultiType
+    // MultiType 多类型列表适配器 https://github.com/drakeet/MultiType
     api deps_lib.feature_widget.multitype
-    // 弹窗库 https://github.com/junixapp/XPopup
+    // XPopup 弹窗库 https://github.com/junixapp/XPopup
     api deps_lib.feature_widget.xPopup
-    // GravitySnapHelper https://github.com/rubensousa/GravitySnapHelper
+    // GravitySnapHelper RecyclerView 滚动对齐 https://github.com/rubensousa/GravitySnapHelper
     api deps_lib.feature_widget.gravity_snaphelper
 
     // ===============
     // = 图片相关组件库 =
     // ===============
 
-    // Android 平台下的图片选择器 https://github.com/LuckSiege/PictureSelector
+    // PictureSelector 图片选择核心（必需），压缩、裁剪和自定义相机按需引入 https://github.com/LuckSiege/PictureSelector
     api deps_lib.image_widget.pictureSelector
     api deps_lib.image_widget.pictureSelector_camerax
-    // GPU Filters https://github.com/cats-oss/android-gpuimage
+    // GPUImage 图像滤镜 https://github.com/cats-oss/android-gpuimage
     api deps_lib.image_widget.gpuimage
 
-    // ===================
+    // ==================
     // = UI 效果相关组件库 =
-    // ===================
+    // ==================
 
-    // RecyclerView 实现顶部吸附效果 https://github.com/Gavin-ZYX/StickyDecoration
+    // StickyDecoration RecyclerView 顶部吸附 https://github.com/Gavin-ZYX/StickyDecoration
     api deps_lib.ui_widget.stickyDecoration
     // 加载动画效果 https://github.com/dinuscxj/LoadingDrawable
     api deps_lib.ui_widget.loading_drawable
@@ -55,6 +55,6 @@ dependencies {
     // = 动画相关组件库 =
     // ===============
 
-//    // 动画库 https://github.com/airbnb/lottie-android
+//    // Lottie 矢量动画播放 https://github.com/airbnb/lottie-android
 //    api deps_lib.anim_widget.lottie
 }

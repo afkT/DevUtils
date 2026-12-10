@@ -6,7 +6,10 @@ version = versions.dev_environment_compiler_version
 def isPublishing = false
 
 dependencies {
+
+    // JavaPoet 生成 Java 源码 https://github.com/square/javapoet
     api deps_lib.aop.javapoet
+    // AutoService 生成服务提供者注册文件 https://github.com/google/auto
     compileOnly deps_lib.aop.auto_service
     annotationProcessor deps_lib.aop.auto_service
 

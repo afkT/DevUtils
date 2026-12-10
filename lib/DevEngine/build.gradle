@@ -34,31 +34,31 @@ dependencies {
     api deps_lib.common.deviceCompat
     // XXPermissions 权限请求框架 https://github.com/getActivity/XXPermissions
     api deps_lib.common.xxPermissions
-    // Gson https://github.com/google/gson
+    // Gson JSON 序列化与反序列化 https://github.com/google/gson
     api deps_lib.common.gson
-    // Fastjson2 https://github.com/alibaba/fastjson2
+    // Fastjson2 JSON 序列化与反序列化 https://github.com/alibaba/fastjson2
     api deps_lib.common.fastjson2_android
     // LiveEventBus 消息总线 https://github.com/michaellee123/LiveEventBus
-    api deps_lib.common.live_eventbus_fork
+    api deps_lib.common.live_eventbus
     // Toaster 吐司框架 https://github.com/getActivity/Toaster
     api deps_lib.common_widget.toaster
     // Dialog 弹窗框架 https://github.com/kongzue/DialogX
     api deps_lib.common_widget.dialogX
-    // 下拉刷新框架 https://github.com/scwang90/SmartRefreshLayout
+    // SmartRefreshLayout 下拉刷新与加载更多 https://github.com/scwang90/SmartRefreshLayout
     api deps_lib.common_widget.smartrefreshlayout
     api deps_lib.common_widget.smartrefresh_header_classics
     api deps_lib.common_widget.smartrefresh_footer_classics
     // Luban 鲁班图片压缩 https://github.com/Curzibn/Luban
     api deps_lib.image_widget.luban
-    // Android 平台下的图片选择器 https://github.com/LuckSiege/PictureSelector
+    // PictureSelector 图片选择核心（必需），压缩、裁剪和自定义相机按需引入 https://github.com/LuckSiege/PictureSelector
     api deps_lib.image_widget.pictureSelector
-    // 二维码 ZXing https://github.com/zxing/zxing
+    // ZXing 二维码与条形码处理 https://github.com/zxing/zxing
     api deps_lib.feature_lib.zxing_code
     // 日志输出库 https://github.com/JakeWharton/timber
     api deps_lib.profiler.timber
     // TheRouter 路由 https://github.com/HuolalaTech/hll-wp-therouter-android
     api deps_lib.router.therouter_router
-    // WebView Jetpack 组件 https://developer.android.com/jetpack/androidx/releases/webkit
+    // WebView Jetpack 组件 https://mvnrepository.com/artifact/androidx.webkit/webkit
     api deps_androidx.webkit
 
     // =============

@@ -8,11 +8,12 @@ ext {
             // = kotlin =
             // ==========
 
-            // https://mvnrepository.com/artifact/org.jetbrains.kotlin
-            // Kotlin 编译器同版（versions.kotlin_version）；Kotlin 2.4+ 用于约束解析，覆盖 Room 等传递的旧版 kotlin-metadata-jvm
-            metadata          : "org.jetbrains.kotlin:kotlin-metadata-jvm:${versions.kotlin_version}",
-            stdlib            : "org.jetbrains.kotlin:kotlin-stdlib:${versions.kotlin_stdlib_version}",
-            // https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
-            coroutines        : "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0",
+            // Kotlin 元数据与标准库 https://mvnrepository.com/artifact/org.jetbrains.kotlin
+            // kotlin-metadata-jvm 与 Kotlin 编译器同版 ( versions.kotlin_version )
+            // Kotlin 2.4+ 用于约束解析, 覆盖 Room 等传递的旧版 kotlin-metadata-jvm
+            metadata  : "org.jetbrains.kotlin:kotlin-metadata-jvm:${versions.kotlin_version}",
+            stdlib    : "org.jetbrains.kotlin:kotlin-stdlib:${versions.kotlin_stdlib_version}",
+            // Kotlin 协程核心库 https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core
+            coroutines: "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0",
     ]
 }

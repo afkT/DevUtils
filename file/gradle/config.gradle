@@ -17,11 +17,11 @@ ext {
 
             "build": [
 
-                    // kotlin https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-gradle-plugin
+                    // Kotlin Gradle 插件 https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-gradle-plugin
                     kotlin_gradle_plugin       : "org.jetbrains.kotlin:kotlin-gradle-plugin:${versions.kotlin_version}",
                     // Maven Publish Plugin https://github.com/vanniktech/gradle-maven-publish-plugin
                     gradle_maven_publish_plugin: "com.vanniktech:gradle-maven-publish-plugin:0.37.0",
-                    // https://mvnrepository.com/artifact/org.jetbrains.dokka/dokka-gradle-plugin
+                    // Dokka API 文档生成 https://mvnrepository.com/artifact/org.jetbrains.dokka/dokka-gradle-plugin
                     dokka_gradle_plugin        : "org.jetbrains.dokka:dokka-gradle-plugin:2.2.0",
             ],
 
@@ -29,9 +29,9 @@ ext {
             // = Dev 系列开发库 =
             // ================
 
-            "afkt"  : [
-                    // https://github.com/afkT/DevUtils
+            "afkt" : [
                     // https://mvnrepository.com/search?q=io.github.afkt
+                    // DevUtils 项目源码 https://github.com/afkT/DevUtils
 
                     // DevApp - Android 工具类库
                     dev_app                          : "io.github.afkt:DevAppX:${versions.dev_app_versionName}",
@@ -49,7 +49,7 @@ ext {
                     dev_retrofit                     : "io.github.afkt:DevRetrofit:${versions.dev_retrofit_versionName}",
                     // DevHttpManager - OkHttp 管理库 ( Retrofit 多 BaseUrl 管理、Progress 监听 )
                     dev_http_manager                 : "io.github.afkt:DevHttpManager:${versions.dev_http_manager_versionName}",
-                    // DevHttpCapture - OkHttp 抓包工具库
+                    // DevHttpCapture - OkHttp 抓包与可视化组件
                     dev_http_capture                 : "io.github.afkt:DevHttpCapture:${versions.dev_http_capture_versionName}",
                     dev_http_capture_compiler        : "io.github.afkt:DevHttpCaptureCompiler:${versions.dev_http_capture_compiler_version}",
                     dev_http_capture_compiler_release: "io.github.afkt:DevHttpCaptureCompilerRelease:${versions.dev_http_capture_compiler_release_version}",
