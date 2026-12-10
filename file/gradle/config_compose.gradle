@@ -24,8 +24,7 @@ ext {
 
             // - 以下 androidx.compose.* 由 BOM 统一版本, 不写版本号 -
 
-            // Compose UI、图形、下载式 Google Fonts 与 View 互操作
-            // ui-viewbinding 提供 AndroidViewBinding, 可在 Compose 中嵌入 XML 布局
+            // Compose UI、图形、下载式 Google Fonts 与 View 互操作 ( AndroidViewBinding 嵌入 XML 布局 )
             ui                             : "androidx.compose.ui:ui",
             ui_graphics                    : "androidx.compose.ui:ui-graphics",
             ui_text_google_fonts           : "androidx.compose.ui:ui-text-google-fonts",
@@ -63,11 +62,9 @@ ext {
             // = 集成库 ( 非 BOM 管理, 带版本 ) =
             // ==============================
 
-            // Activity 集成 https://mvnrepository.com/artifact/androidx.activity/activity-compose
-            // 提供 setContent / BackHandler / rememberLauncherForActivityResult
+            // Activity 的 Compose 集成 ( setContent / BackHandler / rememberLauncherForActivityResult ) https://mvnrepository.com/artifact/androidx.activity/activity-compose
             activity_compose               : "androidx.activity:activity-compose:1.13.0",
-            // Lifecycle 的 Compose 集成 https://mvnrepository.com/artifact/androidx.lifecycle
-            // viewModel() 获取 ViewModel, collectAsStateWithLifecycle() 随生命周期收集状态
+            // Lifecycle 的 Compose 集成 ( viewModel() 获取 ViewModel, collectAsStateWithLifecycle() 感知生命周期 ) https://mvnrepository.com/artifact/androidx.lifecycle
             lifecycle_viewmodel_compose    : "androidx.lifecycle:lifecycle-viewmodel-compose:2.11.0",
             lifecycle_runtime_compose      : "androidx.lifecycle:lifecycle-runtime-compose:2.11.0",
             // Compose 导航 ( NavHost / composable 路由 ) https://mvnrepository.com/artifact/androidx.navigation/navigation-compose
@@ -78,8 +75,7 @@ ext {
             paging_compose                 : "androidx.paging:paging-compose:3.5.1",
             // ConstraintLayout 的 Compose 版本 https://mvnrepository.com/artifact/androidx.constraintlayout/constraintlayout-compose
             constraintlayout_compose       : "androidx.constraintlayout:constraintlayout-compose:1.1.2",
-            // Glance 桌面小部件 https://mvnrepository.com/artifact/androidx.glance/glance-appwidget
-            // 用 Compose 风格 API 编写 App Widget ( 版本独立管理 )
+            // Glance 用 Compose 风格 API 编写桌面小部件 https://mvnrepository.com/artifact/androidx.glance/glance-appwidget
             glance_appwidget               : "androidx.glance:glance-appwidget:1.1.1",
 
             // =====================================

@@ -259,8 +259,7 @@ ext {
                     // = 模块路由框架 =
                     // ==============
 
-                    // ARouter 路由 https://github.com/jadepeakpoet/ARouter
-                    // ARouter 路由 https://github.com/alibaba/ARouter
+                    // ARouter 路由 ( jadepeakpoet 分支 ) https://github.com/jadepeakpoet/ARouter
                     arouter_api     : "com.github.jadepeakpoet.ARouter:arouter-api:1.0.3",
                     arouter_compiler: "com.github.jadepeakpoet.ARouter:arouter-compiler:1.0.3",
                     arouter_register: "com.github.jadepeakpoet.ARouter:arouter-register:1.0.3",

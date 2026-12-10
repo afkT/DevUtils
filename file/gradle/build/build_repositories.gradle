@@ -46,8 +46,7 @@ allprojects { targetProject
         googleMavenRepositories.official.call(targetProject.repositories)
         mavenCentralRepositories.official.call(targetProject.repositories)
 
-        // AliRepo 阿里仓库服务 https://maven.aliyun.com/mvn/view
-        // 官方仓库之后按依赖来源查询对应镜像
+        // 官方仓库之后按依赖来源查询阿里云镜像 https://maven.aliyun.com/mvn/view
         googleMavenRepositories.aliyunMirror.call(targetProject.repositories)
         mavenCentralRepositories.aliyunMirror.call(targetProject.repositories)
 
