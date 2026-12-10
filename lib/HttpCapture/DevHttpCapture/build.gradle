@@ -20,10 +20,10 @@ def isPublishing = false
 
 dependencies {
 
-    // OkHttp HTTP 客户端 https://github.com/square/okhttp
-    api deps_lib.common.okhttp3
     // Gson JSON 序列化与反序列化 https://github.com/google/gson
     api deps_lib.common.gson
+    // OkHttp HTTP 客户端 https://github.com/square/okhttp
+    api deps_lib.common.okhttp3
 
     if (isPublishing) {
         // 打包时使用

@@ -25,35 +25,35 @@ dependencies {
     // = Engine 具体实现库 =
     // ===================
 
+    // Gson JSON 序列化与反序列化 https://github.com/google/gson
+    api deps_lib.common.gson
+    // Fastjson2 JSON 序列化与反序列化 https://github.com/alibaba/fastjson2
+    api deps_lib.common.fastjson2_android
     // Glide 图片加载框架 https://github.com/bumptech/glide
     api deps_lib.common.glide
     kapt deps_lib.common.glide_compiler
     // 基于 mmap 的高性能通用 key-value 组件 https://github.com/Tencent/MMKV/blob/master/README_CN.md
     api deps_lib.common.mmkv
-    // 设备兼容框架 https://github.com/getActivity/DeviceCompat
-    api deps_lib.common.deviceCompat
-    // XXPermissions 权限请求框架 https://github.com/getActivity/XXPermissions
-    api deps_lib.common.xxPermissions
-    // Gson JSON 序列化与反序列化 https://github.com/google/gson
-    api deps_lib.common.gson
-    // Fastjson2 JSON 序列化与反序列化 https://github.com/alibaba/fastjson2
-    api deps_lib.common.fastjson2_android
     // LiveEventBus 消息总线 https://github.com/michaellee123/LiveEventBus
     api deps_lib.common.live_eventbus
-    // Toaster 吐司框架 https://github.com/getActivity/Toaster
-    api deps_lib.common_widget.toaster
+    // XXPermissions 权限请求框架 https://github.com/getActivity/XXPermissions
+    api deps_lib.common.xxPermissions
+    // 设备兼容框架 https://github.com/getActivity/DeviceCompat
+    api deps_lib.common.deviceCompat
     // Dialog 弹窗框架 https://github.com/kongzue/DialogX
     api deps_lib.common_widget.dialogX
+    // Toaster 吐司框架 https://github.com/getActivity/Toaster
+    api deps_lib.common_widget.toaster
     // SmartRefreshLayout 下拉刷新与加载更多 https://github.com/scwang90/SmartRefreshLayout
     api deps_lib.common_widget.smartrefreshlayout
     api deps_lib.common_widget.smartrefresh_header_classics
     api deps_lib.common_widget.smartrefresh_footer_classics
+    // ZXing 二维码与条形码处理 https://github.com/zxing/zxing
+    api deps_lib.feature_lib.zxing_code
     // Luban 鲁班图片压缩 https://github.com/Curzibn/Luban
     api deps_lib.image_widget.luban
     // PictureSelector 图片选择核心（必需），压缩、裁剪和自定义相机按需引入 https://github.com/LuckSiege/PictureSelector
     api deps_lib.image_widget.pictureSelector
-    // ZXing 二维码与条形码处理 https://github.com/zxing/zxing
-    api deps_lib.feature_lib.zxing_code
     // 日志输出库 https://github.com/JakeWharton/timber
     api deps_lib.profiler.timber
     // TheRouter 路由 https://github.com/HuolalaTech/hll-wp-therouter-android

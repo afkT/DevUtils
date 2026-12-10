@@ -22,6 +22,19 @@ allprojects {
                     "org.jetbrains.kotlin:kotlin-stdlib:2.4.20-RC2",
                     // coroutines
                     "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0",
+
+                    // = androidx =
+
+                    // activity
+                    "androidx.activity:activity-ktx:1.13.0",
+                    // fragment
+                    "androidx.fragment:fragment-ktx:1.9.0",
+                    // Navigation 页面导航
+                    "androidx.navigation:navigation-fragment:2.10.0-rc01",
+                    "androidx.navigation:navigation-ui:2.10.0-rc01",
+                    // AppCompat 界面与主题兼容
+                    "androidx.appcompat:appcompat:1.8.0",
+                    "androidx.appcompat:appcompat-resources:1.8.0",
                     // core
                     "androidx.core:core-ktx:1.19.0",
                     // Lifecycle 生命周期感知与状态管理
@@ -31,39 +44,15 @@ allprojects {
                     "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.11.0",
                     "androidx.lifecycle:lifecycle-service:2.11.0",
                     "androidx.lifecycle:lifecycle-process:2.11.0",
-                    // activity
-                    "androidx.activity:activity-ktx:1.13.0",
-                    // fragment
-                    "androidx.fragment:fragment-ktx:1.9.0",
-                    // Navigation 页面导航
-                    "androidx.navigation:navigation-fragment:2.10.0-rc01",
-                    "androidx.navigation:navigation-ui:2.10.0-rc01",
-                    // paging
-                    "androidx.paging:paging-runtime:3.5.1",
-                    // Room 数据库访问
-                    "androidx.room:room-runtime:2.8.4",
-                    "androidx.room:room-compiler:2.8.4",
-                    // Room 3 数据库访问
-                    "androidx.room3:room3-runtime:3.0.1",
-                    "androidx.room3:room3-compiler:3.0.1",
-                    // work_runtime
-                    "androidx.work:work-runtime:2.11.2",
+                    // AndroidX 空值、线程等约束注解
+                    "androidx.annotation:annotation:1.10.0",
+                    "androidx.annotation:annotation-experimental:1.6.0",
+                    // startup
+                    "androidx.startup:startup-runtime:1.2.0",
                     // concurrent_futures
                     "androidx.concurrent:concurrent-futures:1.4.0-beta01",
-                    // datastore_preferences
-                    "androidx.datastore:datastore-preferences:1.2.1",
-                    // transition
-                    "androidx.transition:transition:1.8.0-alpha01",
-                    // dynamicanimation
-                    "androidx.dynamicanimation:dynamicanimation:1.2.0-alpha01",
-                    // palette
-                    "androidx.palette:palette:1.1.0",
-
-                    // = androidx =
-
-                    // AppCompat 界面与主题兼容
-                    "androidx.appcompat:appcompat:1.8.0",
-                    "androidx.appcompat:appcompat-resources:1.8.0",
+                    // core_splashscreen
+                    "androidx.core:core-splashscreen:1.2.0",
                     // recyclerview
                     "androidx.recyclerview:recyclerview:1.4.0",
                     // viewpager2
@@ -72,13 +61,56 @@ allprojects {
                     "androidx.constraintlayout:constraintlayout:2.2.2",
                     // cardview
                     "androidx.cardview:cardview:1.0.0",
-                    // sqlite
-                    "androidx.sqlite:sqlite:2.7.0",
+                    // coordinatorlayout
+                    "androidx.coordinatorlayout:coordinatorlayout:1.3.0",
+                    // drawerlayout
+                    "androidx.drawerlayout:drawerlayout:1.2.0",
+                    // slidingpanelayout
+                    "androidx.slidingpanelayout:slidingpanelayout:1.2.0",
+                    // interpolator
+                    "androidx.interpolator:interpolator:1.0.0",
+                    // transition
+                    "androidx.transition:transition:1.8.0-alpha01",
+                    // dynamicanimation
+                    "androidx.dynamicanimation:dynamicanimation:1.2.0-alpha01",
+                    // asynclayoutinflater
+                    "androidx.asynclayoutinflater:asynclayoutinflater:1.1.0",
+                    // window
+                    "androidx.window:window:1.5.1",
+                    // EmojiCompat 现代 emoji 兼容
+                    "androidx.emoji2:emoji2:1.6.0",
+                    "androidx.emoji2:emoji2-views:1.6.0",
+                    "androidx.emoji2:emoji2-views-helper:1.6.0",
+                    // palette
+                    "androidx.palette:palette:1.1.0",
+                    // draganddrop
+                    "androidx.draganddrop:draganddrop:1.0.0",
+                    // pdf_viewer_fragment
+                    "androidx.pdf:pdf-viewer-fragment:1.0.0-alpha19",
                     // collection
                     "androidx.collection:collection:1.6.0",
-                    // AndroidX 空值、线程等约束注解
-                    "androidx.annotation:annotation:1.10.0",
-                    "androidx.annotation:annotation-experimental:1.6.0",
+                    // sqlite
+                    "androidx.sqlite:sqlite:2.7.0",
+                    // Room 数据库访问
+                    "androidx.room:room-runtime:2.8.4",
+                    "androidx.room:room-compiler:2.8.4",
+                    // Room 3 数据库访问
+                    "androidx.room3:room3-runtime:3.0.1",
+                    "androidx.room3:room3-compiler:3.0.1",
+                    // paging
+                    "androidx.paging:paging-runtime:3.5.1",
+                    // work_runtime
+                    "androidx.work:work-runtime:2.11.2",
+                    // datastore_preferences
+                    "androidx.datastore:datastore-preferences:1.2.1",
+                    // documentfile
+                    "androidx.documentfile:documentfile:1.1.0",
+                    // browser
+                    "androidx.browser:browser:1.10.0",
+                    // webkit
+                    "androidx.webkit:webkit:1.17.0",
+                    // exifinterface
+                    "androidx.exifinterface:exifinterface:1.4.2",
                     // CameraX 各模块
                     "androidx.camera:camera-camera2:1.7.0-alpha03",
                     "androidx.camera:camera-lifecycle:1.7.0-alpha03",
@@ -91,47 +123,15 @@ allprojects {
                     "androidx.media3:media3-ui:1.11.0",
                     "androidx.media3:media3-session:1.11.0",
                     "androidx.media3:media3-common:1.11.0",
-                    // bluetooth
-                    "androidx.bluetooth:bluetooth:1.0.0-alpha02",
-                    // exifinterface
-                    "androidx.exifinterface:exifinterface:1.4.2",
+                    // mediarouter
+                    "androidx.mediarouter:mediarouter:1.8.1",
                     // biometric
                     "androidx.biometric:biometric:1.1.0",
                     // Credential Manager 统一登录
                     "androidx.credentials:credentials:1.6.0",
                     "androidx.credentials:credentials-play-services-auth:1.6.0",
-                    // webkit
-                    "androidx.webkit:webkit:1.17.0",
-                    // browser
-                    "androidx.browser:browser:1.10.0",
-                    // mediarouter
-                    "androidx.mediarouter:mediarouter:1.8.1",
-                    // window
-                    "androidx.window:window:1.5.1",
-                    // startup
-                    "androidx.startup:startup-runtime:1.2.0",
-                    // core_splashscreen
-                    "androidx.core:core-splashscreen:1.2.0",
-                    // documentfile
-                    "androidx.documentfile:documentfile:1.1.0",
-                    // interpolator
-                    "androidx.interpolator:interpolator:1.0.0",
-                    // asynclayoutinflater
-                    "androidx.asynclayoutinflater:asynclayoutinflater:1.1.0",
-                    // coordinatorlayout
-                    "androidx.coordinatorlayout:coordinatorlayout:1.3.0",
-                    // drawerlayout
-                    "androidx.drawerlayout:drawerlayout:1.2.0",
-                    // slidingpanelayout
-                    "androidx.slidingpanelayout:slidingpanelayout:1.2.0",
-                    // draganddrop
-                    "androidx.draganddrop:draganddrop:1.0.0",
-                    // EmojiCompat 现代 emoji 兼容
-                    "androidx.emoji2:emoji2:1.6.0",
-                    "androidx.emoji2:emoji2-views:1.6.0",
-                    "androidx.emoji2:emoji2-views-helper:1.6.0",
-                    // pdf_viewer_fragment
-                    "androidx.pdf:pdf-viewer-fragment:1.0.0-alpha19",
+                    // bluetooth
+                    "androidx.bluetooth:bluetooth:1.0.0-alpha02",
                     // Dagger Hilt 依赖注入
                     "com.google.dagger:hilt-android:2.60.1",
                     "com.google.dagger:hilt-compiler:2.60.1",

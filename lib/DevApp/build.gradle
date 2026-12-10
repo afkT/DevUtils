@@ -19,9 +19,9 @@ android {
 def isPublishing = false
 
 dependencies {
-    api deps_androidx.design
     api deps_androidx.appcompat
     api deps_androidx.exifinterface
+    api deps_androidx.design
     api deps_androidx.localbroadcastManager
 }
 
