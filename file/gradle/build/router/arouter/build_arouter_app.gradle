@@ -10,7 +10,7 @@ kapt {
 
 dependencies {
 
-    // ARouter 路由 https://github.com/alibaba/ARouter
+    // ARouter 路由 ( jadepeakpoet 分支 ) https://github.com/jadepeakpoet/ARouter
     api deps_lib.router.arouter_api
     kapt deps_lib.router.arouter_compiler
 }
