@@ -114,7 +114,6 @@ ext {
                     // FloatingX 悬浮窗 https://github.com/Petterpx/FloatingX
                     floatingx                       : "io.github.petterpx:floatingx:3.0.0",
                     // XPopup 弹窗库 https://github.com/junixapp/XPopup
-                    // 项目已统一排除 EasyAdapter 引入的 kotlin-android-extensions-runtime
                     xPopup                          : "com.github.li-xiaojun:XPopup:2.10.0",
                     // XUpdate 应用版本更新 https://github.com/xuexiangjys/XUpdate
                     xupdate                         : "com.github.xuexiangjys:XUpdate:2.1.5",
@@ -264,7 +263,7 @@ ext {
                     paho_mqtt_android   : "io.github.mayzs:paho.mqtt.android:1.2.7",
 
                     // Paho Android MQTT 服务 ( Eclipse 原版 ) https://github.com/eclipse-paho/paho.mqtt.android
-                    // Android 14 上目标 SDK 34 或更高时, AlarmPingSender 未声明接收器导出标志可能导致崩溃
+                    // Android 14 上 targetSdk >= 34 时, AlarmPingSender 可能因缺少接收器导出标志而崩溃
                     paho_android_service: "org.eclipse.paho:org.eclipse.paho.android.service:1.1.1",
                     // Paho Java MQTT 客户端 ( 支持 MQTT 3.1.1 ) https://github.com/eclipse-paho/paho.mqtt.java
                     paho_client_mqttv3  : "org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.5",

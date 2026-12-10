@@ -74,8 +74,7 @@ ext {
                     // = 图片加载、展示 =
                     // ===============
 
-                    // Coil 3 图片加载与解码 https://github.com/coil-kt/coil
-                    // 加载网络图片使用 OkHttp 模块, GIF 和 SVG 解码按需引入
+                    // Coil 3 图片加载与解码 ( 网络图片使用 OkHttp 模块 ) https://github.com/coil-kt/coil
                     coil_compose       : "io.coil-kt.coil3:coil-compose:3.6.1",
                     coil_network_okhttp: "io.coil-kt.coil3:coil-network-okhttp:3.6.1",
                     coil_gif           : "io.coil-kt.coil3:coil-gif:3.6.1",

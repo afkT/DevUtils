@@ -56,7 +56,6 @@ ext {
             // Compose 重组性能追踪 ( 配合系统跟踪分析, 通常用于调试 ) https://mvnrepository.com/artifact/androidx.compose.runtime/runtime-tracing
             runtime_tracing                : "androidx.compose.runtime:runtime-tracing",
             // Compose UI 测试 https://mvnrepository.com/artifact/androidx.compose.ui/ui-test-junit4
-            // ui-test-junit4 用 androidTestImplementation, ui-test-manifest 用 debugImplementation
             ui_test_junit4                 : "androidx.compose.ui:ui-test-junit4",
             ui_test_manifest               : "androidx.compose.ui:ui-test-manifest",
 
