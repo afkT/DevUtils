@@ -1,0 +1,23 @@
+// 按固定顺序注册补充仓库，覆盖旧版依赖、JitPack、Gradle 插件和快照构件
+ext.configureFallbackRepositories = { repositoryHandler
+    ->
+    repositoryHandler.with {
+        // 保留旧版依赖的仓库来源
+        maven { url = "https://maven.aliyun.com/repository/public" }
+        maven { url = "https://maven.aliyun.com/repository/gradle-plugin" }
+        maven { url = "https://maven.aliyun.com/repository/jcenter" }
+
+        // JitPack 普通仓库用于独占名单之外的依赖
+        maven { url = "https://jitpack.io" }
+        maven { url = "https://plugins.gradle.org/m2" }
+
+        maven {
+            url = uri("https://maven.aliyun.com/repository/apache-snapshots")
+            mavenContent { snapshotsOnly() }
+        }
+        maven {
+            url = uri("https://central.sonatype.com/repository/maven-snapshots/")
+            mavenContent { snapshotsOnly() }
+        }
+    }
+}

@@ -7,6 +7,8 @@ ext {
     files = [
             // 项目依赖仓库配置
             build_repositories_gradle      : "file/gradle/build/build_repositories.gradle",
+            // DevUtils 系列库独占仓库配置
+            afkt_repository_gradle         : "file/gradle/build/repositories/afkt_repository.gradle",
             // Google Maven 仓库配置
             google_repository_gradle       : "file/gradle/build/repositories/google_repository.gradle",
             // Maven Central 仓库配置
@@ -15,6 +17,8 @@ ext {
             jitpack_repository_gradle      : "file/gradle/build/repositories/jitpack_repository.gradle",
             // 旧版依赖仓库配置
             legacy_repository_gradle       : "file/gradle/build/repositories/legacy_repository.gradle",
+            // 补充仓库配置
+            fallback_repository_gradle     : "file/gradle/build/repositories/fallback_repository.gradle",
 
             // Android 项目构建配置
             build_app_gradle               : "file/gradle/build/build_app.gradle",

@@ -1,0 +1,15 @@
+// io.github.afkt 依赖仅从阿里云 Central 解析
+ext.configureAfktRepository = { repositoryHandler
+    ->
+    repositoryHandler.exclusiveContent {
+        forRepository {
+            repositoryHandler.maven {
+                name = "AliyunDevUtils"
+                url = uri("https://maven.aliyun.com/repository/central")
+            }
+        }
+        filter {
+            includeGroup("io.github.afkt")
+        }
+    }
+}
