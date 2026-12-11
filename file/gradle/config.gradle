@@ -19,6 +19,8 @@ ext {
 
                     // Kotlin Gradle 插件 ( 编译与构建配置 ) https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-gradle-plugin
                     kotlin_gradle_plugin       : "org.jetbrains.kotlin:kotlin-gradle-plugin:${versions.kotlin_version}",
+                    // KSP Gradle 插件 ( Kotlin 符号处理 ) https://github.com/google/ksp
+                    ksp_gradle_plugin          : "com.google.devtools.ksp:symbol-processing-gradle-plugin:2.3.15",
                     // Maven Publish Plugin ( 配置构件发布, 签名与 POM ) https://github.com/vanniktech/gradle-maven-publish-plugin
                     gradle_maven_publish_plugin: "com.vanniktech:gradle-maven-publish-plugin:0.37.0",
                     // Dokka Gradle 插件 ( 生成 Kotlin 与 Java API 文档 ) https://github.com/Kotlin/dokka
