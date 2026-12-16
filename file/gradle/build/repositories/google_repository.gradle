@@ -18,6 +18,7 @@ def excludeCentralGroups = { content
     content.excludeGroup("me.tatarka.bindingcollectionadapter2")
     content.excludeGroup("com.google.j2objc")
     content.excludeGroup("org.checkerframework")
+    content.excludeModule("id.zelory", "compressor")
     content.excludeModule("org.jetbrains", "annotations")
 }
 

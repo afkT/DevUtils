@@ -1,4 +1,4 @@
-// 仅将已确认来自 JitPack 的模块定向到 JitPack，包含 XPopup 使用的 EasyAdapter
+// 仅将已确认来自 JitPack 的模块定向到 JitPack，包含传递依赖 EasyAdapter 和 qrcodecore
 ext.configureJitPackModules = { repositoryHandler
     ->
     repositoryHandler.exclusiveContent {
@@ -21,6 +21,22 @@ ext.configureJitPackModules = { repositoryHandler
             includeModule("com.github.lihangleo2", "ShadowLayout")
             includeModule("com.github.michaellee123", "LiveEventBus")
             includeModule("com.github.williamyyu", "SimpleRatingBar")
+        }
+    }
+}
+
+// 供 buildscript.repositories 按需调用，仅将名单中的构建插件定向到 JitPack
+ext.configureJitPackPlugins = { repositoryHandler
+    ->
+    repositoryHandler.exclusiveContent {
+        forRepository {
+            repositoryHandler.maven {
+                name = "JitPackVerifiedPlugins"
+                url = uri("https://jitpack.io")
+            }
+        }
+        filter {
+            includeModule("com.github.liujingxing", "XmlClassGuard")
         }
     }
 }

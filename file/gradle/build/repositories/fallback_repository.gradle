@@ -1,4 +1,4 @@
-// 按固定顺序注册补充仓库，覆盖旧版依赖、JitPack、Gradle 插件和快照构件
+// 按固定顺序注册补充仓库，覆盖旧版依赖、JitPack、Gradle 插件、厂商 SDK 和快照构件
 ext.configureFallbackRepositories = { repositoryHandler
     ->
     repositoryHandler.with {
@@ -10,6 +10,23 @@ ext.configureFallbackRepositories = { repositoryHandler
         // JitPack 普通仓库用于独占名单之外的依赖
         maven { url = "https://jitpack.io" }
         maven { url = "https://plugins.gradle.org/m2" }
+
+        // Android_CN_OAID 依赖的广告标识 SDK 仅从对应厂商仓库解析
+        [
+                "com.huawei.hms" : "https://developer.huawei.com/repo",
+                "com.hihonor.mcs": "https://developer.honor.com/repo",
+        ].each { groupId,
+                 repositoryUrl
+            ->
+            exclusiveContent {
+                forRepository {
+                    repositoryHandler.maven { url = uri(repositoryUrl) }
+                }
+                filter {
+                    includeModule(groupId, "ads-identifier")
+                }
+            }
+        }
 
         maven {
             url = uri("https://maven.aliyun.com/repository/apache-snapshots")

@@ -63,8 +63,6 @@ enum class ButtonEnum(
 
     BTN_LIB_UTILS_PICTURE_SELECTOR("PictureSelectorUtils"),
 
-    BTN_LIB_UTILS_LUBAN("LubanUtils"),
-
     BTN_LIB_UTILS_EVENT_BUS("EventBusUtils"),
 
     // =============

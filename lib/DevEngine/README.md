@@ -109,6 +109,9 @@ DevEngine（基于 [DevAssist Engine 模块](https://github.com/afkT/DevUtils/bl
 
 可选实现方案：
 
+* 依赖 [Compressor 图片压缩](https://github.com/zetbaitsu/Compressor)
+  实现 [CompressorEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/compress/engine_compressor.kt)
+
 * 依赖 [Luban 鲁班图片压缩](https://github.com/Curzibn/Luban)
   实现 [LubanEngineImpl](https://github.com/afkT/DevUtils/blob/master/lib/DevEngine/src/main/java/dev/engine/core/compress/engine_luban.kt)
 

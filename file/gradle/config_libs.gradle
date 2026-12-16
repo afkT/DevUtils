@@ -40,6 +40,8 @@ ext {
                     xxPermissions    : "com.github.getActivity:XXPermissions:28.3",
                     // DeviceCompat 识别设备品牌与厂商系统 https://github.com/getActivity/DeviceCompat
                     deviceCompat     : "com.github.getActivity:DeviceCompat:2.6",
+                    // Android_CN_OAID 获取 OAID、AAID 等设备标识 https://github.com/gzu-liyujiang/Android_CN_OAID
+                    android_cn_oaid  : "com.github.gzu-liyujiang:Android_CN_OAID:4.2.17",
             ],
 
             "common_widget" : [
@@ -102,8 +104,13 @@ ext {
                     // ZXing 二维码与条形码处理 https://github.com/zxing/zxing
                     zxing_code         : "com.google.zxing:core:3.5.4",
                     zxing_android_code : "com.google.zxing:android-core:3.3.0",
+                    // BGAQRCode-Android 二维码与条形码处理 https://github.com/bingoogolapple/BGAQRCode-Android
+                    bga_qrcode_zxing   : "com.github.bingoogolapple.BGAQRCode-Android:zxing:1.3.8", // 基于 ZXing 扫描与生成
+                    bga_qrcode_zbar    : "com.github.bingoogolapple.BGAQRCode-Android:zbar:1.3.8", // 基于 ZBar 扫描 ( 含原生库 )
                     // GSYVideoPlayer Android 视频播放 ( IJKPlayer, ExoPlayer, MediaPlayer ) https://github.com/CarGuo/GSYVideoPlayer
                     gsyVideoPlayer     : "com.github.CarGuo.GSYVideoPlayer:gsyvideoplayer:v14.1.0",
+                    // IJPay 服务端聚合支付 SDK https://github.com/Javen205/IJPay
+                    ijpay_all          : "com.github.javen205:IJPay-All:3.0.0",
             ],
             "feature_widget": [
 
@@ -128,10 +135,16 @@ ext {
                     base_recyclerview_adapter_helper: "io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.4.2",
                     // MPAndroidChart Android 图表绘制 https://github.com/PhilJay/MPAndroidChart
                     mpAndroidChart                  : "com.github.PhilJay.MPAndroidChart:MPChartLib:v4.0.1",
+                    // AAChartCore-Kotlin 数据可视化图表 https://github.com/AAChartModel/AAChartCore-Kotlin
+                    aa_chart_core_kotlin            : "com.github.AAChartModel:AAChartCore-Kotlin:8.2.1",
                     // CalendarView 日历控件 https://github.com/huanghaibin-dev/CalendarView
                     calendarview                    : "com.haibin:calendarview:3.7.1",
+                    // NCalendar 支持月视图与周视图切换的日历控件 https://github.com/yannecer/NCalendar
+                    ncalendar                       : "com.github.yannecer:NCalendar:6.0.0",
                     // Android-PickerView 时间与多级联动选择 https://github.com/Bigkoo/Android-PickerView
                     pickerview                      : "com.contrarywind:Android-PickerView:4.1.9",
+                    // RichEditor Android 富文本编辑器 https://github.com/wasabeef/richeditor-android
+                    rich_editor                     : "jp.wasabeef:richeditor-android:2.0.0",
                     // GravitySnapHelper 将 RecyclerView 列表项吸附到边缘 https://github.com/rubensousa/GravitySnapHelper
                     gravity_snaphelper              : "com.github.rubensousa:gravitysnaphelper:2.3.0",
             ],
@@ -145,10 +158,14 @@ ext {
                     circular_progressbar: "com.mikhaellopez:circularprogressbar:3.1.0",
                     // Shimmer 流光效果 https://github.com/facebookarchive/shimmer-android
                     shimmer             : "com.facebook.shimmer:shimmer:0.5.0",
+                    // MarqueeViewLibrary 自定义跑马灯效果 https://github.com/gongwen/MarqueeViewLibrary
+                    marquee_view        : "com.gongwen:marqueelibrary:1.1.3",
                     // StickyDecoration RecyclerView 分组标题吸顶 https://github.com/Gavin-ZYX/StickyDecoration
                     stickyDecoration    : "com.github.Gavin-ZYX:StickyDecoration:1.6.1",
                     // GroupedRecyclerViewAdapter 分组列表与悬浮吸顶 https://github.com/donkingliang/GroupedRecyclerViewAdapter
                     grouped_adapter     : "com.github.donkingliang:GroupedRecyclerViewAdapter:2.4.3",
+                    // LayoutManagerGroup 自定义列表布局 ( 依赖旧版 Support RecyclerView ) https://github.com/DingMouRen/LayoutManagerGroup
+                    layout_manager_group: "com.github.DingMouRen:LayoutManagerGroup:1e6f4f96eb",
                     // SimpleRatingBar 自定义评分控件 https://github.com/williamyyu/SimpleRatingBar
                     simple_ratingbar    : "com.github.williamyyu:SimpleRatingBar:1.5.1",
             ],
@@ -181,10 +198,14 @@ ext {
 
                     // PhotoView 图片手势缩放 https://github.com/Baseflow/PhotoView
                     photoview               : "com.github.chrisbanes:PhotoView:2.3.0",
+                    // Compressor 图片压缩 https://github.com/zetbaitsu/Compressor
+                    compressor              : "id.zelory:compressor:3.0.1",
                     // Luban 鲁班图片压缩 https://github.com/Curzibn/Luban
                     luban                   : "top.zibin:Luban:1.1.8",
                     // GPUImage 基于 OpenGL 的图像滤镜 https://github.com/wasabeef/android-gpuimage
                     gpuimage                : "jp.co.cyberagent.android:gpuimage:2.1.0",
+                    // AndroidWM 图片水印 ( 支持可见与隐形水印 ) https://github.com/huangyz0918/AndroidWM
+                    androidwm               : "com.huangyz0918:androidwm:0.2.3",
                     // CombineBitmap 群聊组合头像 https://github.com/shehuan/CombineBitmap
                     combineBitmap           : "com.github.Othershe:CombineBitmap:1.0.5",
                     // Glide 图片转换效果 https://github.com/wasabeef/glide-transformations
@@ -289,9 +310,13 @@ ext {
                     // ===================================
 
                     // Walle 读取 APK 渠道信息 https://github.com/Meituan-Dianping/walle
-                    walle    : "com.meituan.android.walle:library:1.1.7",
+                    walle                          : "com.meituan.android.walle:library:1.1.7",
                     // VasDolly 读取 APK 渠道信息 https://github.com/Tencent/VasDolly
-                    vas_dolly: "com.tencent.vasdolly:helper:3.0.6",
+                    vas_dolly                      : "com.tencent.vasdolly:helper:3.0.6",
+                    // AndroidJunkCode 生成冗余代码与资源的 Gradle 插件 https://github.com/qq549631030/AndroidJunkCode
+                    android_junk_code_gradle_plugin: "com.github.qq549631030:android-junk-code:2.0.4",
+                    // XmlClassGuard 混淆 XML 引用的类名 ( 支持 AGP 9 ) https://github.com/liujingxing/XmlClassGuard
+                    xml_class_guard_gradle_plugin  : "com.github.liujingxing:XmlClassGuard:1.2.8-beta2", // 启用时需在 buildscript.repositories 中配置 JitPack
             ],
     ]
 }

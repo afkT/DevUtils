@@ -50,6 +50,8 @@ dependencies {
     api deps_lib.common_widget.smartrefresh_footer_classics
     // ZXing 二维码与条形码处理 https://github.com/zxing/zxing
     api deps_lib.feature_lib.zxing_code
+    // Compressor 图片压缩 https://github.com/zetbaitsu/Compressor
+    api deps_lib.image_widget.compressor
     // Luban 鲁班图片压缩 https://github.com/Curzibn/Luban
     api deps_lib.image_widget.luban
     // PictureSelector 图片选择 ( 核心库必需, 压缩、裁剪和自定义相机按需引入 ) https://github.com/LuckSiege/PictureSelector
