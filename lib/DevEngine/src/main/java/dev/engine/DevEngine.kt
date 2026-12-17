@@ -6,7 +6,6 @@ import com.scwang.smart.refresh.header.ClassicsHeader
 import com.scwang.smart.refresh.layout.SmartRefreshLayout
 import com.tencent.mmkv.MMKV
 import dev.DevUtils
-import dev.engine.DevEngine.defaultMMKVInitialize
 import dev.engine.analytics.DevAnalyticsEngine
 import dev.engine.analytics.IAnalyticsEngine
 import dev.engine.barcode.DevBarCodeEngine
@@ -19,6 +18,7 @@ import dev.engine.core.barcode.BarCodeConfig
 import dev.engine.core.barcode.ZXingEngineImpl
 import dev.engine.core.cache.CacheConfig
 import dev.engine.core.cache.DevCacheEngineImpl
+import dev.engine.core.compress.CompressorEngineImpl
 import dev.engine.core.compress.LubanEngineImpl
 import dev.engine.core.eventbus.EventBusConfig
 import dev.engine.core.eventbus.LiveEventBusEngineImpl
@@ -289,8 +289,8 @@ object DevEngine {
         // = Image Compress Engine 图片压缩 =
         // ================================
 
-        // 初始化 Luban Image Compress Engine 实现
-        defaultLubanEngineImpl()
+        // 初始化 Compressor Image Compress Engine 实现
+        defaultCompressorEngineImpl()
 
         // ====================================
         // = Image Engine 图片加载、下载、转格式等 =
@@ -457,6 +457,16 @@ object DevEngine {
     // ================================
     // = Image Compress Engine 图片压缩 =
     // ================================
+
+    /**
+     * 默认初始化 Compressor Image Compress Engine 实现
+     * @return CompressorEngineImpl
+     */
+    fun defaultCompressorEngineImpl(): CompressorEngineImpl {
+        return newCompressorEngineImpl().apply {
+            DevCompressEngine.setEngine(this)
+        }
+    }
 
     /**
      * 默认初始化 Luban Image Compress Engine 实现
@@ -1405,6 +1415,14 @@ object DevEngine {
     // ================================
     // = Image Compress Engine 图片压缩 =
     // ================================
+
+    /**
+     * 创建 Compressor Image Compress Engine 实现
+     * @return Compressor Image Compress Engine 实现
+     */
+    fun newCompressorEngineImpl(): CompressorEngineImpl {
+        return CompressorEngineImpl()
+    }
 
     /**
      * 创建 Luban Image Compress Engine 实现

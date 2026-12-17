@@ -11,6 +11,7 @@ import dev.engine.compress.listener.OnCompressListener
 import dev.engine.core.compress.CompressConfig
 import dev.engine.extensions.compress.compress_list
 import dev.engine.extensions.toast.toast_showShort
+import dev.utils.app.PathUtils
 import dev.utils.app.image.ImageUtils
 import dev.utils.common.FileUtils
 import java.io.File
@@ -34,13 +35,54 @@ class ImageCompressViewModel : AppViewModel() {
         val context = view.context
         // 通过资源生成待压缩源文件
         val bitmap = BitmapFactory.decodeResource(view.resources, R.mipmap.icon_launcher)
-        val srcFile = File(context.cacheDir, "dev_engine_compress_src.jpg")
+        val srcFile = PathUtils.getAppExternal().getAppCacheDir("dev_engine_compress_src.jpg")
         ImageUtils.saveBitmapToSDCardJPEG(bitmap, srcFile.absolutePath)
         // 压缩输出目录
-        val targetDir = File(context.cacheDir, "dev_engine_compress_out")
+        val targetDir = PathUtils.getAppExternal().getAppCacheDir("dev_engine_compress_out")
         FileUtils.createFolder(targetDir.absolutePath)
 
         val result = listOf(srcFile).compress_list(
+            
+            // ==============
+            // = 扩展参数示例 =
+            // ==============
+
+            // 任选一段替换下方的 config 参数, ignoreSize 设为 0 让小图也参与压缩
+            // 示例需导入 android.graphics.Bitmap 和 kotlinx.coroutines.Dispatchers
+
+            // 方式一、链式设置压缩参数
+            /*
+            config = CompressConfig(0, targetDir.absolutePath)
+                .setFailFinish(true) // 批量压缩失败时结束, 默认 false 继续下一张
+                .setResolution(width = 1080, height = 1920) // 采样参考宽高 ( px )
+                .setQuality(80) // 压缩质量 ( 0 - 100 )
+                .setFormat(Bitmap.CompressFormat.JPEG) // 传入 null 恢复自动选择
+                .setSize(
+                    maxFileSize = 500L * 1024, // 目标大小 500 KB, 单位 Byte
+                    stepSize = 5, // 每次递减的压缩质量
+                    maxIteration = 10, // 最大压缩次数, 达到上限后可能仍超出目标大小
+                    minQuality = 30 // 最低压缩质量
+                )
+                .setDestination(File(targetDir, "result.jpg")) // 仅单张图片可指定目标文件
+                .setCoroutineContext(Dispatchers.IO), // 压缩协程上下文
+            */
+
+            // 方式二、自定义 Compressor 约束, 需额外导入 id.zelory.compressor.constraint.*
+            // 替代 setResolution、setQuality 和 setFormat, 外层的 setSize、setDestination 仍生效
+            /*
+            config = CompressConfig(0, targetDir.absolutePath)
+                .setCompressionPatch {
+                    // 文件名转小写, 实现见下方 MyLowerCaseNameConstraint 示例
+                    // constraint(MyLowerCaseNameConstraint())
+                    resolution(width = 1080, height = 1920)
+                    quality(80)
+                    format(Bitmap.CompressFormat.WEBP)
+                    // 也可用 default 一次设置以上三项
+                    // default(1080, 1920, Bitmap.CompressFormat.WEBP, 80)
+                    size(maxFileSize = 500L * 1024, stepSize = 5, maxIteration = 10)
+                    destination(File(targetDir, "result.webp"))
+                },
+            */
             config = CompressConfig(100, targetDir.absolutePath),
             compressListener = object : OnCompressListener {
                 override fun onStart(
@@ -75,4 +117,32 @@ class ImageCompressViewModel : AppViewModel() {
         )
         if (!result) "压缩启动失败".toast_showShort()
     }
+
+    // 自定义压缩约束示例, 需导入 id.zelory.compressor.constraint.Constraint
+    // 例如 IMG_2026.JPG 转为 img_2026.jpg, 指定 destination 时最终文件名以目标文件为准
+    /*
+    private class MyLowerCaseNameConstraint : Constraint {
+
+        /**
+         * 判断文件名是否已转为小写, 数字、下划线及扩展名分隔符不影响判断
+         * @param imageFile 待压缩图片文件
+         * @return `true` 已满足约束, `false` 需要转换
+         */
+        override fun isSatisfied(imageFile: File): Boolean {
+            return imageFile.name == imageFile.name.lowercase()
+        }
+
+        /**
+         * 将 Compressor 缓存文件的文件名转为小写
+         * @param imageFile 待压缩图片文件
+         * @return 转换后的图片文件
+         */
+        override fun satisfy(imageFile: File): File {
+            val target = File(imageFile.parentFile, imageFile.name.lowercase())
+            if (imageFile.renameTo(target)) return target
+            // 重命名失败时尝试复制, 复制异常由压缩引擎捕获并回调 onError
+            return imageFile.copyTo(target)
+        }
+    }
+    */
 }
