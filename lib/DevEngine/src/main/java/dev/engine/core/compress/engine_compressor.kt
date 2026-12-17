@@ -3,8 +3,13 @@ package dev.engine.core.compress
 import android.content.Context
 import android.content.ContextWrapper
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.net.Uri
+import android.os.Build
 import androidx.core.net.toUri
+import androidx.exifinterface.media.ExifInterface
+import com.bumptech.glide.load.ImageHeaderParser
+import com.bumptech.glide.load.resource.bitmap.DefaultImageHeaderParser
 import dev.DevUtils
 import dev.engine.compress.ICompressEngine
 import dev.engine.compress.listener.CompressFilter
@@ -16,9 +21,11 @@ import dev.utils.app.image.ImageUtils
 import dev.utils.app.image.ImageUtils.ImageType
 import id.zelory.compressor.Compressor
 import id.zelory.compressor.constraint.Compression
+import id.zelory.compressor.constraint.Constraint
 import id.zelory.compressor.constraint.SizeConstraint
-import id.zelory.compressor.constraint.default
 import id.zelory.compressor.constraint.destination
+import id.zelory.compressor.decodeSampledBitmapFromFile
+import id.zelory.compressor.overWrite
 import kotlinx.coroutines.*
 import top.zibin.luban.InputStreamProvider
 import java.io.File
@@ -27,13 +34,15 @@ import java.io.IOException
 import java.io.InputStream
 import java.util.*
 import kotlin.coroutines.CoroutineContext
+import kotlin.math.ceil
+import kotlin.math.roundToInt
 
 /**
  * detail: Compressor Image Compress Config
  * @author Ttt
  */
 open class CompressConfig @JvmOverloads constructor(
-    // 单位 KB 默认 100 kb 以下不压缩
+    // 默认跳过 100 KB 及以下的图片, 设为 0 取消大小过滤
     val ignoreSize: Int,
     // 是否保留透明通道
     val focusAlpha: Boolean = true,
@@ -81,10 +90,22 @@ open class CompressConfig @JvmOverloads constructor(
 
     // Compressor 图片压缩 https://github.com/zetbaitsu/Compressor
 
-    // 采样参考宽、高 ( 单位 px )
-    var width: Int = 612
+    // 分辨率采样总开关, 默认保留原图尺寸
+    var hasResolution: Boolean = false
         private set
-    var height: Int = 816
+
+    // 是否按每张原图的宽高自动计算采样倍数
+    var autoResolution: Boolean = false
+        private set
+
+    // 自动计算后的等比缩放系数, 最大保留原图尺寸
+    var autoResolutionScale: Float = 1F
+        private set
+
+    // 采样参考宽、高 ( 单位 px )
+    var width: Int = 0
+        private set
+    var height: Int = 0
         private set
 
     // 图片压缩质量 ( 0 - 100 )
@@ -103,7 +124,7 @@ open class CompressConfig @JvmOverloads constructor(
     var stepSize: Int = 10
         private set
 
-    // 最大压缩次数
+    // 最大追加压缩次数
     var maxIteration: Int = 10
         private set
 
@@ -126,9 +147,48 @@ open class CompressConfig @JvmOverloads constructor(
     // =
 
     /**
-     * 设置图片压缩分辨率
-     * @param width  参考宽度 ( 单位 px )
-     * @param height 参考高度 ( 单位 px )
+     * 设置是否开启分辨率采样
+     * <pre>
+     *     关闭时保留原图尺寸, 不清除自动采样和手动参考宽高的设置
+     *     开启时优先使用 [setAutoResolution] 指定的自动模式, 否则使用 [setResolution] 的参考宽高
+     * </pre>
+     * @param hasResolution `true` 开启采样, `false` 保留原图尺寸
+     * @return CompressConfig
+     */
+    open fun setHasResolution(hasResolution: Boolean): CompressConfig {
+        this.hasResolution = hasResolution
+        return this
+    }
+
+    /**
+     * 设置是否自动计算图片分辨率
+     * <pre>
+     *     仅在 [hasResolution] 为 true 时生效, 无需指定宽高
+     *     参照 Luban 按原图长短边计算采样倍数, 再按 scale 等比缩放, 不放大到原图尺寸以上
+     *     例如 1920 x 1200 自动采样为 960 x 600, scale 为 0.5F 时输出 480 x 300
+     * </pre>
+     * @param autoResolution `true` 自动计算, `false` 使用手动参考宽高
+     * @param scale          相对于自动计算结果的缩放系数, 必须为大于 0 的有限值, 默认 1F
+     * @return CompressConfig
+     */
+    @JvmOverloads
+    open fun setAutoResolution(
+        autoResolution: Boolean,
+        scale: Float = 1F
+    ): CompressConfig {
+        this.autoResolution = autoResolution
+        this.autoResolutionScale = scale
+        return this
+    }
+
+    /**
+     * 设置图片采样参考宽高并开启分辨率采样
+     * <pre>
+     *     手动模式按参考宽高计算采样倍数, 不强制缩放到指定尺寸
+     *     开启自动模式时忽略参考宽高, 关闭自动模式后恢复使用
+     * </pre>
+     * @param width  参考宽度 ( 单位 px, 大于 0 )
+     * @param height 参考高度 ( 单位 px, 大于 0 )
      * @return CompressConfig
      */
     open fun setResolution(
@@ -137,12 +197,13 @@ open class CompressConfig @JvmOverloads constructor(
     ): CompressConfig {
         this.width = width
         this.height = height
+        hasResolution = true
         return this
     }
 
     /**
      * 设置图片压缩质量
-     * @param quality 压缩质量 ( 0 - 100 )
+     * @param quality 压缩质量 ( 0 - 100 ), 默认 80, PNG 无损编码会忽略该值
      * @return CompressConfig
      */
     open fun setQuality(quality: Int): CompressConfig {
@@ -152,6 +213,11 @@ open class CompressConfig @JvmOverloads constructor(
 
     /**
      * 设置图片压缩格式
+     * <pre>
+     *     默认保留 JPEG、PNG、WebP 格式, 其他类型回退到 PNG
+     *     关闭 focusAlpha 时默认输出 JPEG, 显式指定的格式优先
+     *     PNG 保持原尺寸和格式时直接保留原图内容, 需要有损压缩可指定 WebP
+     * </pre>
      * @param format 压缩格式, 传入 null 恢复默认选择
      * @return CompressConfig
      */
@@ -163,11 +229,14 @@ open class CompressConfig @JvmOverloads constructor(
     /**
      * 设置图片压缩大小限制
      * <pre>
-     *     达到最大压缩次数时返回最后一次压缩的文件, 结果可能大于目标大小
+     *     默认不限制文件大小, 设置后仅在压缩结果超出目标大小时追加质量压缩
+     *     内置压缩从当前质量按步长递减, PNG 和无损 WebP 不重复编码
+     *     达到最低质量或最大压缩次数时返回最后一次压缩的文件, 结果可能大于目标大小
+     *     使用自定义约束时, 追加压缩沿用 Compressor 的 SizeConstraint
      * </pre>
      * @param maxFileSize  目标文件大小 ( 单位 Byte ), 传入 null 取消限制
      * @param stepSize     每次递减的压缩质量
-     * @param maxIteration 最大压缩次数
+     * @param maxIteration 最大追加压缩次数
      * @param minQuality   最低压缩质量
      * @return CompressConfig
      */
@@ -212,6 +281,8 @@ open class CompressConfig @JvmOverloads constructor(
      * 设置 Compressor 自定义压缩约束
      * <pre>
      *     每张图片单独执行, 替代默认的分辨率、质量和格式配置
+     *     需要保留原图尺寸时, 不要在自定义约束中调用 `default` 或 `resolution`
+     *     自定义约束自行处理图片方向和动图, quality 会根据文件后缀选择编码格式
      *     可组合使用 `default`、`resolution`、`quality`、`format`、`size`、
      *     `destination` 及 `constraint` 添加自定义约束
      *     额外设置的大小限制、目标文件会在自定义约束之后生效
@@ -220,7 +291,6 @@ open class CompressConfig @JvmOverloads constructor(
      *     setCompressionPatch {
      *         constraint(MyLowerCaseNameConstraint())
      *         quality(80)
-     *         format(Bitmap.CompressFormat.WEBP)
      *     }
      * </pre>
      * @param compressionPatch 自定义压缩配置, 传入 null 恢复默认配置
@@ -499,7 +569,19 @@ open class CompressorEngineImpl : ICompressEngine<ICompressEngine.EngineConfig> 
     ): Boolean {
         val accepted = filter?.apply(path)
             ?: (!path.endsWith(".gif", true) && type != ImageType.TYPE_GIF)
-        return accepted && (config.ignoreSize <= 0 || file.length() > config.ignoreSize * 1024L)
+        if (!accepted || (config.ignoreSize > 0 && file.length() <= config.ignoreSize * 1024L)) {
+            return false
+        }
+        // 自定义约束由调用方处理, 内置压缩避免将动图解码为单帧
+        if (config.compressionPatch != null) return true
+        return when (type) {
+            ImageType.TYPE_GIF -> false
+            ImageType.TYPE_WEBP -> file.inputStream().use {
+                DefaultImageHeaderParser().getType(it) != ImageHeaderParser.ImageType.ANIMATED_WEBP
+            }
+
+            else -> true
+        }
     }
 
     /**
@@ -512,7 +594,11 @@ open class CompressorEngineImpl : ICompressEngine<ICompressEngine.EngineConfig> 
             return IllegalArgumentException("Use targetDir for multiple images")
         }
         if (compressionPatch == null) {
-            if (width <= 0 || height <= 0) {
+            if (hasResolution && autoResolution) {
+                if (!autoResolutionScale.isFinite() || autoResolutionScale <= 0F) {
+                    return IllegalArgumentException("Invalid auto resolution scale: $autoResolutionScale")
+                }
+            } else if (hasResolution && (width <= 0 || height <= 0)) {
                 return IllegalArgumentException("Invalid resolution: $width x $height")
             }
             if (quality !in 0..100) return IllegalArgumentException("Invalid quality: $quality")
@@ -538,22 +624,169 @@ open class CompressorEngineImpl : ICompressEngine<ICompressEngine.EngineConfig> 
         val patch = config.compressionPatch
         if (patch != null) {
             patch()
-        } else {
-            // JPEG 不含透明通道, 其余图片按配置选择是否保留透明通道
-            val format = config.format ?: if (config.focusAlpha && type != ImageType.TYPE_JPG) {
-                Bitmap.CompressFormat.PNG
-            } else {
-                Bitmap.CompressFormat.JPEG
+            // 自定义约束可能改变格式和质量, 由 Compressor 继续处理大小限制
+            config.maxFileSize?.let { size ->
+                constraint(
+                    SizeConstraint(size, config.stepSize, config.maxIteration, config.minQuality)
+                )
             }
-            default(config.width, config.height, format, config.quality)
-        }
-        // 每张图片单独创建大小约束, 避免共用压缩次数
-        config.maxFileSize?.let { size ->
-            constraint(
-                SizeConstraint(size, config.stepSize, config.maxIteration, config.minQuality)
-            )
+        } else {
+            // 优先使用指定格式, 默认根据图片内容保留 JPEG、PNG 和 WebP 格式
+            @Suppress("DEPRECATION")
+            val format = config.format ?: when {
+                !config.focusAlpha || type == ImageType.TYPE_JPG -> Bitmap.CompressFormat.JPEG
+                type == ImageType.TYPE_WEBP -> Bitmap.CompressFormat.WEBP
+                else -> Bitmap.CompressFormat.PNG
+            }
+            // PNG 忽略质量参数, 无需采样或转格式时直接使用 Compressor 的缓存副本
+            val keepPng = type == ImageType.TYPE_PNG && format == Bitmap.CompressFormat.PNG
+            if (config.hasResolution || !keepPng) {
+                constraint(ImageConstraint(config, format))
+            }
         }
         if (target != null) destination(target)
+    }
+
+    /**
+     * detail: 图片质量压缩约束
+     * <pre>
+     *     每张图片单独计算采样倍数, 不修改批量压缩共用的配置
+     *     按图片内容选择编码格式, 避免无后缀的输入流丢失透明通道
+     * </pre>
+     * @author Ttt
+     */
+    private class ImageConstraint(
+        private val config: CompressConfig,
+        private val format: Bitmap.CompressFormat
+    ) : Constraint {
+
+        private var isResolved = false
+
+        /**
+         * 判断图片是否已完成质量压缩
+         * @param imageFile 待压缩图片文件
+         * @return `true` 已完成压缩, `false` 需要压缩
+         */
+        override fun isSatisfied(imageFile: File): Boolean {
+            return isResolved
+        }
+
+        /**
+         * 解码并压缩 Compressor 缓存文件
+         * @param imageFile 待压缩图片文件
+         * @return 压缩结果文件
+         */
+        override fun satisfy(imageFile: File): File {
+            // 保留 EXIF 方向标记, 不旋转像素, 避免宽高互换
+            val orientation = ExifInterface(imageFile).getAttributeInt(
+                ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_UNDEFINED
+            )
+            val bitmap = when {
+                !config.hasResolution -> BitmapFactory.decodeFile(imageFile.absolutePath)
+                config.autoResolution -> decodeAutoBitmap(imageFile)
+                else -> decodeSampledBitmapFromFile(imageFile, config.width, config.height)
+            }
+            checkNotNull(bitmap) { "Cannot decode ${imageFile.name}" }
+            try {
+                val result = encode(imageFile, bitmap, orientation)
+                isResolved = true
+                return result
+            } finally {
+                bitmap.recycle()
+            }
+        }
+
+        /**
+         * 按原图比例自动采样并缩放
+         * @param imageFile 待压缩图片文件
+         * @return 缩放后的图片, 解码失败返回 null
+         */
+        private fun decodeAutoBitmap(imageFile: File): Bitmap? {
+            val options = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            BitmapFactory.decodeFile(imageFile.absolutePath, options)
+            val width = options.outWidth
+            val height = options.outHeight
+            if (width <= 0 || height <= 0) return null
+
+            // 使用同一倍数计算宽高, 奇数边长仅在选择采样倍数时补齐
+            val sample = calculateSampleSize(width, height)
+            val divisor = (sample / config.autoResolutionScale.toDouble()).coerceAtLeast(1.0)
+            val targetWidth = (width / divisor).roundToInt().coerceAtLeast(1)
+            val targetHeight = (height / divisor).roundToInt().coerceAtLeast(1)
+
+            // 优先在解码时采样, 实际解码尺寸与目标不一致时再等比缩放
+            options.inJustDecodeBounds = false
+            options.inSampleSize = divisor.toInt().coerceAtMost(maxOf(width, height))
+            val bitmap = BitmapFactory.decodeFile(imageFile.absolutePath, options) ?: return null
+            if (bitmap.width == targetWidth && bitmap.height == targetHeight) return bitmap
+            try {
+                return Bitmap.createScaledBitmap(bitmap, targetWidth, targetHeight, true)
+            } finally {
+                bitmap.recycle()
+            }
+        }
+
+        /**
+         * 参照 Luban 1.1.8 Engine.computeSize 计算采样倍数
+         * @param width  原图宽度 ( 单位 px )
+         * @param height 原图高度 ( 单位 px )
+         * @return 采样倍数, 1 表示保留原尺寸
+         */
+        private fun calculateSampleSize(
+            width: Int,
+            height: Int
+        ): Int {
+            val longSide = maxOf(width, height).let { it + it % 2 }
+            val shortSide = minOf(width, height).let { it + it % 2 }
+            val ratio = shortSide.toFloat() / longSide
+            return when {
+                ratio <= 0.5F -> ceil(longSide / (1280.0 / ratio)).toInt()
+                ratio <= 0.5625F -> (longSide / 1280).coerceAtLeast(1)
+                longSide < 1664 -> 1
+                longSide < 4990 -> 2
+                longSide in 4991..10239 -> 4
+                // Luban 在长边恰好为 4990 或达到 10240 时按长边计算
+                else -> longSide / 1280
+            }
+        }
+
+        /**
+         * 按指定质量编码, 超出目标大小时使用同一张 Bitmap 逐步降低质量
+         * @param imageFile   Compressor 缓存文件
+         * @param bitmap      待编码图片
+         * @param orientation 原图 EXIF 方向
+         * @return 压缩结果文件
+         */
+        private fun encode(
+            imageFile: File,
+            bitmap: Bitmap,
+            orientation: Int
+        ): File {
+            val lossless = format == Bitmap.CompressFormat.PNG ||
+                    (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
+                            format == Bitmap.CompressFormat.WEBP_LOSSLESS)
+            val limit = config.maxFileSize
+            val retries = if (lossless || limit == null) 0 else config.maxIteration
+            val keepOrientation = orientation in
+                    ExifInterface.ORIENTATION_FLIP_HORIZONTAL..ExifInterface.ORIENTATION_ROTATE_270
+            var result = imageFile
+            var quality = config.quality
+            for (iteration in 0..retries) {
+                if (iteration > 0) {
+                    quality = (quality - config.stepSize).coerceAtLeast(config.minQuality)
+                }
+                result = overWrite(result, bitmap, format, quality)
+                // 只写入旋转、镜像标记, 文件大小统计包含方向信息
+                if (keepOrientation) {
+                    ExifInterface(result).apply {
+                        setAttribute(ExifInterface.TAG_ORIENTATION, orientation.toString())
+                        saveAttributes()
+                    }
+                }
+                if (limit == null || result.length() <= limit || quality <= config.minQuality) break
+            }
+            return result
+        }
     }
 
     // ==========
