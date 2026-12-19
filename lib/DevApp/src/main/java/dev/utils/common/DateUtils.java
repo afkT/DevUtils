@@ -2337,7 +2337,7 @@ public final class DateUtils {
                 // 判断是否小于 0
                 if (hour < 0) {
                     return -1;
-                } else if (hour > 24) {
+                } else if (hour >= 24) {
                     return -1;
                 }
 
